@@ -27,7 +27,12 @@ export function formatPassageText(text: string): string[] {
 export function formatMathAndChem(text: string): string {
   if (!text) return '';
   
-  let formatted = text;
+  // 0. Keep option/question images hosted on our own VPS (R81/R89 picture PYQs) as real <img> tags.
+  const keptImgs: string[] = [];
+  let formatted = String(text).replace(/<img\s+[^>]*src=["'](https:\/\/187-127-191-163\.sslip\.io\/images\/q\/[A-Za-z0-9_\-\/\.]+)["'][^>]*>/g, (_m, src) => {
+    keptImgs.push(src);
+    return `@@KEEPIMG${keptImgs.length - 1}@@`;
+  });
 
   // 1. Escape HTML entities first to prevent breaking rendering with math inequalities (e.g. < or >)
   formatted = formatted
@@ -110,6 +115,8 @@ export function formatMathAndChem(text: string): string {
     formatted = formatted.replace(new RegExp(key, 'g'), val);
   });
 
+  // Restore kept VPS images
+  formatted = formatted.replace(/@@KEEPIMG(\d+)@@/g, (_m, n) => `<img src="${keptImgs[Number(n)]}" alt="" class="inline-block max-h-28 max-w-full bg-white rounded p-1 align-middle" loading="lazy" />`);
   return formatted;
 }
 
