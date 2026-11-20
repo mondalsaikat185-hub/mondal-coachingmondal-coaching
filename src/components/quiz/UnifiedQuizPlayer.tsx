@@ -116,7 +116,7 @@ export function formatMathAndChem(text: string): string {
   });
 
   // Restore kept VPS images
-  formatted = formatted.replace(/@@KEEPIMG(\d+)@@/g, (_m, n) => `<img src="${keptImgs[Number(n)]}" alt="" class="inline-block max-h-28 max-w-full bg-white rounded p-1 align-middle" loading="lazy" />`);
+  formatted = formatted.replace(/@@KEEPIMG(\d+)@@/g, (_m, n) => `<img src="${keptImgs[Number(n)]}" alt="" class="inline-block max-h-28 max-w-full bg-white rounded p-1 align-middle" />`);
   return formatted;
 }
 
