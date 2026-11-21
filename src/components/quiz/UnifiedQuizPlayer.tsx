@@ -34,6 +34,78 @@ export function formatMathAndChem(text: string): string {
     return `@@KEEPIMG${keptImgs.length - 1}@@`;
   });
 
+  // 0b. (R97) Clean imported HTML/LaTeX leftovers so they never show as raw text.
+  // (R97) repair LaTeX commands whose backslash was eaten by JSON escapes (\t, \f, \r, \b, \n)
+  formatted = formatted
+    .replace(/\f(rac)/g, '\\f$1')
+    .replace(/\t(imes|heta|an(?![a-zA-Z])|ext\{|riangle|au(?![a-zA-Z]))/g, '\\t$1')
+    .replace(/\r(ightarrow|ho(?![a-zA-Z])|ight(?![a-zA-Z]))/g, '\\r$1')
+    .replace(/\x08(eta|ar\{|ecause)/g, '\\b$1')
+    .replace(/\n(eq(?![a-z])|u(?![a-zA-Z])|abla)/g, '\\n$1');
+  // (R97) $...$ math wrappers that hold a simple formula, and stray single $ after a formula
+  formatted = formatted
+    .replace(/\$([^$\n]{1,80}?)\$/g, (m, x) => (/^\S(.*\S)?$/.test(x) && /[=^_\\+\-*\/<>()]|^[a-zA-Z]$/.test(x)) ? x : m)
+    .replace(/([0-9a-zA-Z)])\$(?![\s0-9]|$)/g, '$1').replace(/([0-9a-zA-Z)])\$(?=[\s,.;:)]*(\s|$|[\u0980-\u09ff]))(?![\s]*[0-9])/g, '$1')
+    .replace(/(^|[\s(\[:])\$(?=[a-zA-Z(\\][^$\n]{0,60}[=⇒])/g, '$1');
+  formatted = formatted
+    .replace(/\\?&amp;(?=[a-zA-Z#][a-zA-Z0-9]*;)/g, '&').replace(/\\(&[a-zA-Z]+;)/g, '$1').replace(/&ang;/g, '∠')
+    .replace(/&alpha;/g, 'α').replace(/&beta;/g, 'β').replace(/&gamma;/g, 'γ').replace(/&delta;/g, 'δ').replace(/&euro;/g, '€').replace(/&pound;/g, '£').replace(/&rupee;/g, '₹')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d+);/g, (_m, d) => String.fromCharCode(Number(d)))
+    .replace(/&rsquo;|&lsquo;/g, "'").replace(/&rdquo;|&ldquo;/g, '"')
+    .replace(/&hellip;/g, '…').replace(/&deg;/g, '°').replace(/&minus;/g, '−').replace(/&rarr;/g, '→')
+    .replace(/&frac12;/g, '½').replace(/&frac14;/g, '¼').replace(/&frac34;/g, '¾').replace(/&radic;/g, '√')
+    .replace(/&le;/g, '≤').replace(/&ge;/g, '≥').replace(/&ne;/g, '≠').replace(/&theta;/g, 'θ').replace(/&pi;/g, 'π')
+    .replace(/\\implies/g, '⇒').replace(/\\iff/g, '⇔').replace(/\\cdots|\\ldots|\\dots/g, '…')
+    .replace(/\\ne(?![a-zA-Z])/g, '≠').replace(/\\sim(?![a-zA-Z])/g, '∼').replace(/\\propto/g, '∝')
+    .replace(/\\parallel/g, '∥').replace(/\\perp/g, '⊥').replace(/\\cong/g, '≅').replace(/\\equiv/g, '≡')
+    .replace(/\\in(?![a-zA-Z])/g, '∈').replace(/\\cup/g, '∪').replace(/\\cap/g, '∩').replace(/\\square/g, '□')
+    .replace(/\\(mathbf|mathit|boldsymbol|overline|bar|vec|hat)\{([^{}]*)\}/g, '$2')
+    .replace(/\\displaystyle|\\limits/g, '').replace(/\\[dt]frac/g, '\\frac')
+    .replace(/\{\\rm\{([^{}]*)\}\}/g, '$1').replace(/\\rm\{([^{}]*)\}/g, '$1').replace(/\\rm(?![a-zA-Z])\s*/g, '')
+    .replace(/\\(max|min|gcd|lcm|deg)(?![a-zA-Z])/g, '$1')
+    .replace(/\\rho/g, 'ρ').replace(/\\tau/g, 'τ').replace(/\\Omega/g, 'Ω').replace(/\\omega/g, 'ω').replace(/\\Sigma/g, 'Σ').replace(/\\nu(?![a-zA-Z])/g, 'ν').replace(/\\Phi/g, 'Φ').replace(/\\Theta/g, 'Θ')
+    .replace(/\\frac\s*(\d)\s*(\d)(?!\d)/g, '\\frac{$1}{$2}')
+    .replace(/\\frac\s+\{/g, '\\frac{')
+    .replace(/\\frac\{([^{}]+)\}(\d)(?!\d)/g, '\\frac{$1}{$2}')
+    .replace(/\\sqrt\[3\]\{([^{}]+)\}/g, '∛($1)').replace(/\\operatorname\{([^{}]*)\}/g, '$1').replace(/\\mathrm\{~?([^{}]*)\}/g, '$1')
+    .replace(/\{\{([^{}]*)\}\}/g, '{$1}')
+    .replace(/\{([^{}]+)\}\s*\\over\s*\{?([^{}\s]+)\}?/g, '($1)/($2)')
+    .replace(/\s*\\over\s*/g, '/')
+    .replace(/&#39;|&#039;|&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&ndash;/g, '-')
+    .replace(/&mdash;/g, '—')
+    .replace(/&times;/g, '×')
+    .replace(/&divide;/g, '÷')
+    .replace(/<br\s*\/?>/gi, '@@BR@@')
+    .replace(/<\/p>\s*<p[^>]*>/gi, '@@BR@@')
+    .replace(/<sup>(.*?)<\/sup>/gi, '^{$1}')
+    .replace(/<sub>(.*?)<\/sub>/gi, '_{$1}')
+    .replace(/<\/?(p|span|div|b|strong|i|em|u|font)(\s[^>]*)?>/gi, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\^\{\\circ\}|\^\\circ/g, '°')
+    .replace(/\\circ/g, '°')
+    .replace(/\\left(?![a-zA-Z])|\\right(?![a-zA-Z])/g, '')
+    .replace(/\\[,;:!]|\\quad|\\qquad/g, ' ')
+    .replace(/\\%/g, '%')
+    .replace(/\\\{/g, '{').replace(/\\\}/g, '}')
+    .replace(/\\cdot/g, '·')
+    .replace(/\\therefore/g, '∴').replace(/\\because/g, '∵')
+    .replace(/\\angle/g, '∠').replace(/\\triangle/g, '△')
+    .replace(/\\(sin|cos|tan|cot|sec|cosec|csc|log|ln)(?![a-zA-Z])/g, '$1');
+  // \sqrt{...} -> √x or √(x+y); \sqrt 3 -> √3
+  {
+    let prevS;
+    do {
+      prevS = formatted;
+      formatted = formatted.replace(/\\sqrt\{([^{}]+)\}/g, (_m, x) => /^[A-Za-z0-9.]+$/.test(x.trim()) ? `√${x.trim()}` : `√(${x.trim()})`);
+    } while (formatted !== prevS);
+    formatted = formatted.replace(/\\sqrt\s*/g, '√');
+  }
+
   // 1. Escape HTML entities first to prevent breaking rendering with math inequalities (e.g. < or >)
   formatted = formatted
     .replace(/&/g, '&amp;')
@@ -53,6 +125,15 @@ export function formatMathAndChem(text: string): string {
   formatted = formatted.replace(/\\mathrm\{([^\}]+)\}/g, '<span class="font-sans">$1</span>');
   formatted = formatted.replace(/\\text\{([^\}]+)\}/g, '<span>$1</span>');
 
+  // 4b. (R97) Resolve inner super/subscripts and redundant brace pairs first, so nested \frac{...} can match.
+  if (/\\[a-zA-Z]|\^\{|_\{/.test(String(text))) {
+    let prevB;
+    do {
+      prevB = formatted;
+      formatted = formatted.replace(/\^\{([^{}]+)\}/g, '<sup>$1</sup>').replace(/_\{([^{}]+)\}/g, '<sub>$1</sub>');
+      formatted = formatted.replace(/\{\{([^{}]*)\}\}/g, '{$1}').replace(/(^|[^a-zA-Z}])\{([^{}]*)\}(?!\{)/g, (m, a, b) => /\\frac$/.test(a) ? m : `${a}${b}`);
+    } while (formatted !== prevB);
+  }
   // 5. Fractions: \frac{a}{b} -> structured fractions
   let prev;
   do {
@@ -115,6 +196,10 @@ export function formatMathAndChem(text: string): string {
     formatted = formatted.replace(new RegExp(key, 'g'), val);
   });
 
+  if (/\\[a-zA-Z]/.test(String(text))) {
+    formatted = formatted.replace(/\\ /g, ' ').replace(/[{}]/g, '');
+  }
+  formatted = formatted.replace(/@@BR@@/g, '<br/>');
   // Restore kept VPS images
   formatted = formatted.replace(/@@KEEPIMG(\d+)@@/g, (_m, n) => `<img src="${keptImgs[Number(n)]}" alt="" class="inline-block max-h-28 max-w-full bg-white rounded p-1 align-middle" />`);
   return formatted;
