@@ -641,7 +641,7 @@ function getMockDB(): MockDB {
       {
         id: "notif_1",
         title: "কলাসের সময় পরিবর্তন",
-        message: "আগামীকালের সকালের ব্যাচের ক্লাস সকাল ৮টার পরিবর্তে সকাল ৭:৩০ মিনিটে শুরু হবে।",
+        message: "আগামীকালের সকালের ব্যাচের ক্লাস সকাল 8টার পরিবর্তে সকাল 7:30 মিনিটে শুরু হবে।",
         batchId: "batch_morning",
         senderId: "admin_uid",
         createdAt: new Date().toISOString()
@@ -1994,7 +1994,7 @@ export const api = {
       if (idx === -1) return { success: false, error: "ব্যবহারকারী পাওয়া যায়নি।" };
       const stored = db.users[idx].passcode || cleanPhone(db.users[idx].phone || '');
       if (stored !== currentPasscode.trim()) return { success: false, error: "বর্তমান passcode ভুল।" };
-      if (newPasscode.trim().length < 4) return { success: false, error: "নতুন passcode কমপক্ষে ৪ অক্ষরের হতে হবে।" };
+      if (newPasscode.trim().length < 4) return { success: false, error: "নতুন passcode কমপক্ষে 4 অক্ষরের হতে হবে।" };
       db.users[idx].passcode = newPasscode.trim();
       db.users[idx].updatedAt = new Date().toISOString();
       saveMockDB(db);
@@ -2031,7 +2031,7 @@ export const api = {
       const user = db.users.find(u => cleanPhone(u.phone || '') === cleanPhone(phone));
       if (!user) return { success: false, error: "ব্যাহারকারী পাওয়া যায়নি।" };
       if ((user as any).otpCode !== otp) return { success: false, error: "ভুল OTP! আবার চেষ্টা করুন।" };
-      if (newPasscode.trim().length < 4) return { success: false, error: "নতুন passcode কমপক্ষে ৪ অক্ষরের হতে হবে।" };
+      if (newPasscode.trim().length < 4) return { success: false, error: "নতুন passcode কমপক্ষে 4 অক্ষরের হতে হবে।" };
       user.passcode = newPasscode.trim();
       (user as any).otpCode = "";
       saveMockDB(db);

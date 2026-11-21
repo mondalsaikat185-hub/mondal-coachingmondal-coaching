@@ -460,7 +460,7 @@ export function StudentLibrary() {
 
       setDownloadMessage({
         title: '✅ Download শুরু হয়েছে!',
-        body: `PDF টি আপনার ব্রাউজারে ডাউনলোড হচ্ছে।\n\nপিডিএফটি খোলার পাসওয়ার্ড (Password): ${password}\n(এটি আপনার ১০-ডিজিটের ফোন নম্বর)`,
+        body: `PDF টি আপনার ব্রাউজারে ডাউনলোড হচ্ছে।\n\nপিডিএফটি খোলার পাসওয়ার্ড (Password): ${password}\n(এটি আপনার 10-ডিজিটের ফোন নম্বর)`,
         isWarning: false
       });
 

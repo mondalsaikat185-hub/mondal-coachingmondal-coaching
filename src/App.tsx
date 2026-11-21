@@ -171,7 +171,7 @@ function ForgotPasscodeModal({ onClose }: { onClose: () => void }) {
     e.preventDefault();
     setErrMsg("");
     if (!otp.trim()) { setErrMsg("OTP দিন।"); return; }
-    if (newPasscode.trim().length < 4) { setErrMsg("নতুন passcode কমপক্ষে ৪ অক্ষরের হতে হবে।"); return; }
+    if (newPasscode.trim().length < 4) { setErrMsg("নতুন passcode কমপক্ষে 4 অক্ষরের হতে হবে।"); return; }
     if (newPasscode.trim() !== confirmPasscode.trim()) { setErrMsg("দুটি passcode মিলছে না।"); return; }
     setLoading(true);
     try {
@@ -219,9 +219,9 @@ function ForgotPasscodeModal({ onClose }: { onClose: () => void }) {
           <>
             <h3 className="text-2xl font-black uppercase mb-2 text-zinc-900 dark:text-white">OTP যাচাই করুন</h3>
             <p className="text-sm text-zinc-500 dark:text-zinc-400 font-bold mb-1">
-              <span className="text-emerald-600 dark:text-emerald-400">{maskedEmail}</span> email-এ ৬-ডিজিটের OTP পাঠানো হয়েছে।
+              <span className="text-emerald-600 dark:text-emerald-400">{maskedEmail}</span> email-এ 6-ডিজিটের OTP পাঠানো হয়েছে।
             </p>
-            <p className="text-xs text-zinc-400 dark:text-zinc-500 font-bold mb-6">OTP ১০ মিনিটের জন্য বৈধ। Spam folder চেক করুন।</p>
+            <p className="text-xs text-zinc-400 dark:text-zinc-500 font-bold mb-6">OTP 10 মিনিটের জন্য বৈধ। Spam folder চেক করুন।</p>
             {errMsg && <p className="mb-4 p-3 bg-red-50 dark:bg-red-950/30 border-2 border-red-400 text-red-700 dark:text-red-400 text-sm font-bold">{errMsg}</p>}
             <form onSubmit={handleVerifyAndReset} className="flex flex-col gap-4">
               <div>
@@ -697,7 +697,7 @@ function Login() {
         <div className="mt-8 border-t-2 border-dashed border-zinc-200 dark:border-zinc-800 pt-6 text-center text-xs font-bold text-zinc-500 dark:text-zinc-400">
           <p className="mb-2 text-yellow-600 dark:text-yellow-400">⚠️ নির্দেশিকা (Instructions):</p>
           <ul className="list-disc list-inside space-y-1.5 text-left max-w-[320px] mx-auto text-[11px] font-medium leading-relaxed">
-            <li>ছাত্রদের ডিফল্ট পাসকোড হলো তাদের <span className="underline decoration-yellow-500 decoration-2">১০-ডিজিটের ফোন নম্বর</span>।</li>
+            <li>ছাত্রদের ডিফল্ট পাসকোড হলো তাদের <span className="underline decoration-yellow-500 decoration-2">10-ডিজিটের ফোন নম্বর</span>।</li>
             <li>যদি আপনার ফোন নম্বর নিবন্ধিত না থাকে, তবে আপনার শিক্ষকের সাথে যোগাযোগ করে রেজিস্ট্রেশন সম্পন্ন করুন।</li>
           </ul>
         </div>
@@ -856,7 +856,7 @@ function TopNav() {
     e.preventDefault();
     if (!user) return;
     setCpError("");
-    if (cpNew.trim().length < 4) { setCpError("নতুন passcode কমপক্ষে ৪ অক্ষরের হতে হবে।"); return; }
+    if (cpNew.trim().length < 4) { setCpError("নতুন passcode কমপক্ষে 4 অক্ষরের হতে হবে।"); return; }
     if (cpNew.trim() !== cpConfirm.trim()) { setCpError("নতুন passcode দুটি মিলছে না।"); return; }
     setCpLoading(true);
     try {
@@ -1123,7 +1123,7 @@ function TopNav() {
                 ) : (
                   <form onSubmit={handleChangePasscode} className="space-y-4">
                     <p className="text-xs font-bold text-zinc-500 dark:text-zinc-400 bg-zinc-50 dark:bg-zinc-800 p-3 border border-zinc-200 dark:border-zinc-700">
-                      💡 নতুন passcode কমপক্ষে ৪ অক্ষরের হতে হবে।
+                      💡 নতুন passcode কমপক্ষে 4 অক্ষরের হতে হবে।
                     </p>
                     {cpError && (
                       <div className="p-3 bg-red-50 dark:bg-red-950/30 border-2 border-red-400 text-red-700 dark:text-red-400 text-sm font-bold">{cpError}</div>
@@ -1139,7 +1139,7 @@ function TopNav() {
                       <label className="block text-xs font-bold uppercase mb-1 text-zinc-500">নতুন Passcode</label>
                       <input type="password" required minLength={4} value={cpNew}
                         onChange={e => setCpNew(e.target.value)}
-                        placeholder="নতুন passcode (৪+ অক্ষর)"
+                        placeholder="নতুন passcode (4+ অক্ষর)"
                         className="w-full border-2 border-zinc-900 dark:border-zinc-100 p-3 bg-transparent focus:outline-none font-mono text-sm" />
                     </div>
                     <div>

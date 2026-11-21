@@ -256,7 +256,7 @@ export function StudentPayments() {
     if (mode === 'upi') {
       finalUtr = utrNumber.trim();
       if (finalUtr && !/^\d{12}$/.test(finalUtr)) {
-        window.dispatchEvent(new CustomEvent("show-custom-alert", { detail: "সঠিক ১২ সংখ্যার UTR / ট্রানজাকশন নম্বর লিখুন (Must be exactly 12 numeric digits)." }));
+        window.dispatchEvent(new CustomEvent("show-custom-alert", { detail: "সঠিক 12 সংখ্যার UTR / ট্রানজাকশন নম্বর লিখুন (Must be exactly 12 numeric digits)." }));
         return;
       }
     }
@@ -482,7 +482,7 @@ export function StudentPayments() {
                         maxLength={12}
                         className="w-full border-2 border-zinc-900 dark:border-zinc-100 p-2 text-sm font-mono bg-white dark:bg-zinc-800 dark:text-white focus:outline-none"
                      />
-                     <p className="text-[10px] text-zinc-500 mt-1">পেমেন্ট করার পর UPI অ্যাপের রসিদ থেকে ১২ সংখ্যার UTR / Ref No বসান।</p>
+                     <p className="text-[10px] text-zinc-500 mt-1">পেমেন্ট করার পর UPI অ্যাপের রসিদ থেকে 12 সংখ্যার UTR / Ref No বসান।</p>
                   </div>
 
                   {/* Optional Screenshot */}

@@ -194,7 +194,7 @@ export function AdminDashboard() {
             <span className="bg-red-600 text-white text-xs px-2 py-0.5 font-black">{absentFlags.length}</span>
           </h3>
           <p className="text-sm font-medium text-red-700 dark:text-red-300 mb-3">
-            নিচের ছাত্রছাত্রীরা পরপর ৩টি exam-এ অনুপস্থিত ছিল:
+            নিচের ছাত্রছাত্রীরা পরপর 3টি exam-এ অনুপস্থিত ছিল:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
             {absentFlags.map((f, i) => (
@@ -202,7 +202,7 @@ export function AdminDashboard() {
                 <div>
                   <div className="flex justify-between items-start gap-1">
                     <span className="font-black text-sm">{f.name}</span>
-                    <span className="bg-red-600 text-white text-[9px] px-1.5 py-0.5 font-bold uppercase leading-none">পরপর ৩টি মিস</span>
+                    <span className="bg-red-600 text-white text-[9px] px-1.5 py-0.5 font-bold uppercase leading-none">পরপর 3টি মিস</span>
                   </div>
                   <div className="text-red-600 dark:text-red-400 font-bold mt-1">মোবাইল: {f.phone}</div>
                   <div className="text-zinc-500 text-[10px] mt-0.5">ব্যাচ: {f.batchName}</div>
@@ -451,7 +451,7 @@ export function AdminDashboard() {
             </h3>
             
             <p className="text-sm font-bold text-zinc-800 dark:text-zinc-200 mb-4 leading-relaxed">
-              <strong className="text-red-600 dark:text-red-400">{selectedAbsentee.name}</strong> পরপর ৩টি পরীক্ষায় অনুপস্থিত ছিল। অনুগ্রহ করে নিচের যেকোনো একটি ব্যবস্থা গ্রহণ করুন:
+              <strong className="text-red-600 dark:text-red-400">{selectedAbsentee.name}</strong> পরপর 3টি পরীক্ষায় অনুপস্থিত ছিল। অনুগ্রহ করে নিচের যেকোনো একটি ব্যবস্থা গ্রহণ করুন:
             </p>
 
             <div className="flex flex-col gap-3">
