@@ -667,6 +667,9 @@ function libSummary(item) {
     type: itemType,
     parentId: item.parentId || null,
     isFolder: isFolder,
+    // R108: an empty new folder is shown only on the side it was created for (Notes/Exams);
+    // without this field every newly created folder stayed invisible in the admin library.
+    folderMode: isFolder ? String(item.folderMode || "").toUpperCase() : "",
     isEncrypted: item.isEncrypted === true || item.isEncrypted === "true",
     isChunked: item.isChunked === true || item.isChunked === "true",
     chunkCount: item.chunkCount ? Number(item.chunkCount) : 0,
@@ -868,7 +871,10 @@ function apiSetNoteExamLink(noteId, linkedExamIds, noExamNeeded, session) {
 
 function apiSaveLibraryItem(itemData) {
   try {
-    if (itemData) {
+    // R108: a partial update (e.g. {id, title} for a rename, or {id, allowMultipleAttempts}) must not
+    // touch the item's kind. Before, such an update turned folders and exams into notes.
+    const isPartialUpdate = itemData && itemData.id && !('type' in itemData) && !('isFolder' in itemData);
+    if (itemData && !isPartialUpdate) {
       const isFolder = itemData.isFolder === true || itemData.isFolder === "true" || itemData.type === "folder";
       itemData.isFolder = isFolder;
       if (isFolder) itemData.type = "folder";

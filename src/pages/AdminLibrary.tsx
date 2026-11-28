@@ -237,6 +237,7 @@ export function AdminLibrary() {
   const [dragOverFileId, setDragOverFileId] = useState<string | null>(null);
   const [uploadProgress, setUploadProgress] = useState('');
   const [folderName, setFolderName] = useState('');
+  const [renameFolderId, setRenameFolderId] = useState<string | null>(null);
   
   const [editItemId, setEditItemId] = useState<string | null>(null);
   const [editItemTitle, setEditItemTitle] = useState('');
@@ -545,6 +546,15 @@ export function AdminLibrary() {
      try {
        setSubmitting(true);
        const name = folderName.trim();
+       if (renameFolderId) {
+         // R108: rename an existing folder (only the title changes; type and folderMode stay)
+         await api.saveLibraryItem({ id: renameFolderId, title: name } as any);
+         setRenameFolderId(null);
+         setIsFolderModalOpen(false);
+         setFolderName('');
+         handleRefreshFolder();
+         return;
+       }
        
        await api.saveLibraryItem({
           title: name,
@@ -811,6 +821,13 @@ export function AdminLibrary() {
   };
 
   const handleEditItemClick = async (item: LibraryItem) => {
+     if (item.type === 'folder' || (item as any).isFolder === true || String((item as any).isFolder) === 'true') {
+       // R108: folders are renamed in the folder dialog, not in the note/exam upload form
+       setRenameFolderId(item.id);
+       setFolderName(item.title || '');
+       setIsFolderModalOpen(true);
+       return;
+     }
      setLoading(true);
      try {
        // If it's an exam, we need to fetch full details so we get quizData
@@ -1028,6 +1045,7 @@ export function AdminLibrary() {
         setSubmitting(true);
         await api.saveLibraryItem({ 
            id: item.id, 
+           type: 'exam',
            allowMultipleAttempts: !(item as any).allowMultipleAttempts 
         } as any);
         handleRefreshFolder();
@@ -1207,7 +1225,7 @@ export function AdminLibrary() {
         </h3>
         <div className="flex gap-2 w-full sm:w-auto">
           <button 
-             onClick={() => setIsFolderModalOpen(true)}
+             onClick={() => { setRenameFolderId(null); setFolderName(''); setIsFolderModalOpen(true); }}
              className="flex-1 sm:flex-none justify-center bg-zinc-100 text-zinc-900 border-2 border-zinc-900 dark:bg-zinc-800 dark:text-zinc-100 dark:border-zinc-100 font-bold px-4 py-2 uppercase text-xs shadow-[4px_4px_0px_0px_rgba(161,161,170,1)] hover:-translate-y-0.5 transition-transform flex items-center gap-2"
           >
              <FolderPlus className="w-4 h-4" /> New Folder
@@ -1378,8 +1396,8 @@ export function AdminLibrary() {
       {isFolderModalOpen && (
          <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
             <div className="bg-white dark:bg-zinc-900 border-2 border-zinc-900 dark:border-zinc-100 w-full max-w-md p-6 relative">
-               <button onClick={() => setIsFolderModalOpen(false)} className="absolute top-4 right-4 bg-zinc-100 text-zinc-900 hover:bg-zinc-200 dark:bg-zinc-800 dark:text-white border-2 border-zinc-900 dark:border-zinc-100 font-black px-2.5 py-0.5">X</button>
-               <h2 className="text-xl font-black uppercase mb-4">Create Folder</h2>
+               <button onClick={() => { setIsFolderModalOpen(false); setRenameFolderId(null); }} className="absolute top-4 right-4 bg-zinc-100 text-zinc-900 hover:bg-zinc-200 dark:bg-zinc-800 dark:text-white border-2 border-zinc-900 dark:border-zinc-100 font-black px-2.5 py-0.5">X</button>
+               <h2 className="text-xl font-black uppercase mb-4">{renameFolderId ? 'Rename Folder' : 'Create Folder'}</h2>
                
                <form onSubmit={handleCreateFolder} className="space-y-4">
                   <div>
@@ -1388,7 +1406,7 @@ export function AdminLibrary() {
                   </div>
                   <div className="pt-2 flex justify-end">
                      <button type="submit" disabled={submitting} className="bg-zinc-900 dark:bg-zinc-100 text-zinc-100 dark:text-zinc-900 font-black uppercase tracking-wide border-2 border-zinc-900 dark:border-zinc-100 px-6 py-2 shadow-[2px_2px_0px_0px_rgba(161,161,170,1)] hover:-translate-y-0.5 transition-transform flex items-center gap-2 disabled:opacity-50">
-                        {submitting && <Loader2 className="w-4 h-4 animate-spin" />} Create
+                        {submitting && <Loader2 className="w-4 h-4 animate-spin" />} {renameFolderId ? 'Save' : 'Create'}
                      </button>
                   </div>
                </form>
