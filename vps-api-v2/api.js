@@ -1283,6 +1283,7 @@ function seriesNext(batch, lib) {
 
 // Unscheduled recent exams for a batch: exams shared to the batch without a start time,
 // plus exams linked directly (linkedExamIds) or matching title. Newest class day first. Regular series excluded.
+function isVerifiedTitleSrv(t) { return /—\s*Verified\s*\(/i.test(String(t || '')) ? 1 : 0; }
 function examCandidates(batch, nowMs, libIn, out, opts = {}) {
   const assigned = parseMap(batch.assignedItemsMap), scheduled = parseMap(batch.scheduledStartTimeMap);
   const lib = libIn || readSheet('library');
@@ -1395,7 +1396,8 @@ function examCandidates(batch, nowMs, libIn, out, opts = {}) {
   return Object.values(best)
     .map(x => ({ id: String(x.exam.id), title: x.exam.title || '', examType: x.exam.examType || '', folder: (byId[String(x.exam.parentId)] || {}).title || '', note: x.fromNote, classDate: istDateStr(x.ms), ms: x.ms }))
     .filter(x => x.classDate >= minDate)
-    .sort((a, b) => (b.classDate.localeCompare(a.classDate)) || (b.ms - a.ms) || a.title.localeCompare(b.title))
+    // R110: within the same class day the teacher's "— Verified (N Qs)" set comes first
+    .sort((a, b) => (b.classDate.localeCompare(a.classDate)) || (isVerifiedTitleSrv(b.title) - isVerifiedTitleSrv(a.title)) || (b.ms - a.ms) || a.title.localeCompare(b.title))
     .map(x => { delete x.ms; return x; });
 }
 
@@ -1430,7 +1432,7 @@ function getAllExamsList(libList) {
   const libById = {};
   for (const it of lib) libById[String(it.id)] = it;
 
-  const bankRegex = /bank|banking|ibps|sbi|rbi|slst/i;
+  const bankRegex = /banking ca|ibps|slst/i;
   const list = [];
   for (const it of lib) {
     if (!it.quizData) continue;
@@ -1450,14 +1452,15 @@ function getAllExamsList(libList) {
     const folderPath = folderParts.join(' / ');
     const fullPath = parts.join(' / ');
 
-    if (!folderPath.startsWith("STUDENT'S EXAM") && !folderPath.startsWith("Math's Sheet")) {
+    const inNotesGk = folderPath.startsWith("Only PDF Notes");
+    if (!folderPath.startsWith("STUDENT'S EXAM") && !folderPath.startsWith("Math's Sheet") && !inNotesGk) {
       continue;
     }
     if (bankRegex.test(fullPath) || bankRegex.test(String(it.title || ''))) {
       continue;
     }
 
-    const subject = folderParts[0] === "Math's Sheet" ? 'Math' : (folderParts[1] || 'Other');
+    const subject = folderParts[0] === "Math's Sheet" ? 'Math' : (inNotesGk ? 'GK' : (folderParts[1] || 'Other'));
     list.push({
       id: String(it.id),
       title: String(it.title || ''),

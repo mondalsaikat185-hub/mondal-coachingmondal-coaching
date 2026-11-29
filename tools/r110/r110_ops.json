@@ -1,0 +1,1385 @@
+[
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 1,
+  "k": "A0810",
+  "fields": {
+   "question_en": "Who among the following is related to the musical instrument Santoor?",
+   "question_bn": "নিচের কে সন্তুর বাদ্যযন্ত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Pandit Ravishankar Prasad",
+    "Pandit Shivkumar Sharma",
+    "Pandit Hariprasad Chaurasia",
+    "Pandit Jasraj"
+   ],
+   "options_bn": [
+    "পণ্ডিত রবিশঙ্কর প্রসাদ",
+    "পণ্ডিত শিবকুমার শর্মা",
+    "পণ্ডিত হরিপ্রসাদ চৌরাসিয়া",
+    "পণ্ডিত যশরাজ"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Pandit Shivkumar Sharma was a legendary Indian classical musician who popularized the Santoor worldwide.",
+   "explanation_bn": "পণ্ডিত শিবকুমার শর্মা ছিলেন একজন কিংবদন্তি ভারতীয় শাস্ত্রীয় সঙ্গীতশিল্পী যিনি বিশ্বজুড়ে সন্তুর বাদ্যযন্ত্রকে জনপ্রিয় করে তোলেন।",
+   "qhash": "3a40908136e45bd6a2e3f22587ae83c49f18dba8",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 2,
+  "k": "A0811",
+  "fields": {
+   "question_en": "Sundaram Balachander has been the main player of which of the following musical instruments?",
+   "question_bn": "সুন্দরম বালাচন্দর মূলত কোন বাদ্যযন্ত্রের শিল্পী ছিলেন?",
+   "options_en": [
+    "Mridangam",
+    "Bansuri",
+    "Veena",
+    "Santoor"
+   ],
+   "options_bn": [
+    "মৃদঙ্গম",
+    "বাঁশি",
+    "বীণা",
+    "সন্তুর"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Sundaram Balachander was an acclaimed Indian veena player and filmmaker.",
+   "explanation_bn": "সুন্দরম বালাচন্দর ছিলেন একজন খ্যাতনামা ভারতীয় বীণা বাদক ও চলচ্চিত্র নির্মাতা।",
+   "qhash": "2be6c5c06e1c6e2241b859f7b38e648eec69e8c7",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 4,
+  "k": "A0813",
+  "fields": {
+   "question_en": "Asad Ali Khan is best known for his mastery over which of the given musical instruments?",
+   "question_bn": "আসাদ আলি খান কোন বাদ্যযন্ত্রে দক্ষতার জন্য সবচেয়ে বিখ্যাত?",
+   "options_en": [
+    "Rudra Veena",
+    "Surbahar",
+    "Violin",
+    "Tabla"
+   ],
+   "options_bn": [
+    "রুদ্রবীণা",
+    "সুরবাহার",
+    "বেহালা",
+    "তবলা"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Ustad Asad Ali Khan was a master of the Rudra Veena, playing in the dhrupad style.",
+   "explanation_bn": "উস্তাদ আসাদ আলি খান ধ্রুপদ শৈলীতে রুদ্র বীণা বাজানোর দক্ষতার জন্য বিখ্যাত ছিলেন।",
+   "qhash": "6b8a5a9d7a0f154489ebf21c7e53778e0ff9c570",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 8,
+  "k": "A0817",
+  "fields": {
+   "question_en": "Vilayat Khan is associated with which musical instrument?",
+   "question_bn": "বিলায়েৎ খান কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Sitar",
+    "Tabla",
+    "Bansuri",
+    "Santoor"
+   ],
+   "options_bn": [
+    "সেতার",
+    "তবলা",
+    "বাঁশি",
+    "সন্তুর"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Ustad Vilayat Khan was one of the greatest sitar virtuosos of Indian classical music.",
+   "explanation_bn": "উস্তাদ বিলায়ত খান ছিলেন ভারতীয় শাস্ত্রীয় সঙ্গীতের সর্বকালের অন্যতম সেরা সেতার বাদক।",
+   "qhash": "7b9f8a454e28c407a5198c0b902f20f7b5a1b070",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 9,
+  "k": "A0818",
+  "fields": {
+   "question_en": "Budhaditya Mukherjee is associated with which of the following musical instruments?",
+   "question_bn": "বুধাদিত্য মুখোপাধ্যায় কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Veena",
+    "Sitar",
+    "Sarangi",
+    "Violin"
+   ],
+   "options_bn": [
+    "বীণা",
+    "সেতার",
+    "সারেঙ্গি",
+    "বেহালা"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Pandit Budhaditya Mukherjee is an internationally acclaimed sitar and surbahar maestro.",
+   "explanation_bn": "পণ্ডিত বুধাদিত্য মুখোপাধ্যায় আন্তর্জাতিক খ্যাতিসম্পন্ন একজন সেতার ও সুরবাহার শিল্পী।",
+   "qhash": "b43d13bfe1a0c50a46ec3090b89ef80226127b84",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 10,
+  "k": "A0819",
+  "fields": {
+   "question_en": "Which musical instrument Dr APJ Abdul Kalam, former President of India, used to play?",
+   "question_bn": "ভারতের প্রাক্তন রাষ্ট্রপতি ড. এ.পি.জে. আব্দুল কালাম কোন বাদ্যযন্ত্র বাজাতেন?",
+   "options_en": [
+    "Guitar",
+    "Sarod",
+    "Veena",
+    "Piano"
+   ],
+   "options_bn": [
+    "গিটার",
+    "সরোদ",
+    "বীণা",
+    "পিয়ানো"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Dr. APJ Abdul Kalam, former President of India, was fond of playing the Veena.",
+   "explanation_bn": "ভারতের প্রাক্তন রাষ্ট্রপতি ডঃ এপিজে আব্দুল কালাম বীণা বাজাতে ভালোবাসতেন।",
+   "qhash": "af44e394450e3a81968068c767faa7e21a4f33de",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 11,
+  "k": "A0820",
+  "fields": {
+   "question_en": "TH Vinayakram is associated with which musical instrument?",
+   "question_bn": "টি.এইচ. বিনায়করাম কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Dholak",
+    "Sarod",
+    "Tabla",
+    "Ghatam"
+   ],
+   "options_bn": [
+    "ঢোলক",
+    "সরোদ",
+    "তবলা",
+    "ঘটম"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "Thetakudi Harihara Vinayakram is a Grammy Award-winning Indian percussionist famous for playing the Ghatam.",
+   "explanation_bn": "থেতাকুড়ি হরিহর বিনায়করাম হলেন গ্র্যামি পুরস্কার বিজয়ী একজন বিশিষ্ট ঘটম বাদক।",
+   "qhash": "6b3d66ba0800c297db9326cea36cd395b83932f1",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 12,
+  "k": "A0821",
+  "fields": {
+   "question_en": "Annapurna Devi, the legendary musician awarded with Padma Bhushan in 1977, was associated with which of the following musical instruments?",
+   "question_bn": "1977 সালে পদ্মভূষণ প্রাপ্ত কিংবদন্তি শিল্পী অন্নপূর্ণা দেবী কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত ছিলেন?",
+   "options_en": [
+    "Surbahar",
+    "Violin",
+    "Veena",
+    "Flute"
+   ],
+   "options_bn": [
+    "সুরবাহার",
+    "বেহালা",
+    "বীণা",
+    "বাঁশি"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Annapurna Devi was a legendary Indian classical musician who played the Surbahar (bass sitar).",
+   "explanation_bn": "অন্নপূর্ণা দেবী ছিলেন ভারতীয় শাস্ত্রীয় সঙ্গীতের কিংবদন্তি সুরবাহার শিল্পী।",
+   "qhash": "36e2b418684a84062aaf893abb07d6303a1f0bc9",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 13,
+  "k": "A0822",
+  "fields": {
+   "question_en": "Totaram Sharma is associated with which of the following instruments?",
+   "question_bn": "তোতারাম শর্মা কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Tanpura",
+    "Pakhawaj",
+    "Panchavadyam",
+    "Sarangi"
+   ],
+   "options_bn": [
+    "তানপুরা",
+    "পাখোয়াজ",
+    "পঞ্চবাদ্যম",
+    "সারেঙ্গি"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Totaram Sharma is an acclaimed Indian classical percussionist known for playing the Pakhawaj.",
+   "explanation_bn": "তোতারাম শর্মা পাখোয়াজ বাদনের জন্য পরিচিত একজন বিখ্যাত ভারতীয় শাস্ত্রীয় সঙ্গীতশিল্পী।",
+   "qhash": "bc168bda867f154dbb2ce45f68bf56da75587988",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 14,
+  "k": "A0823",
+  "fields": {
+   "question_en": "Brij Bhushan Kabra is associated with which of the following musical instruments?",
+   "question_bn": "ব্রিজ ভূষণ কাবরা কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Shehnai",
+    "Violin",
+    "Guitar",
+    "Flute"
+   ],
+   "options_bn": [
+    "সানাই",
+    "বেহালা",
+    "গিটার",
+    "বাঁশি"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Brij Bhushan Kabra popularized the Hawaiian guitar in Indian classical music.",
+   "explanation_bn": "ব্রিজ ভূষণ কাবরা ভারতীয় শাস্ত্রীয় সঙ্গীতে হাওয়াইয়ান গিটারকে জনপ্রিয় করে তোলেন।",
+   "qhash": "e6997065d88e5820dcad9b48e177cc272be3de66",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 15,
+  "k": "A0824",
+  "fields": {
+   "question_en": "Umayalpuram K Sivaraman is an eminent musician associated with which of the following musical instruments?",
+   "question_bn": "উমায়ালপুরম কে. শিবরামন কোন বাদ্যযন্ত্রের প্রখ্যাত শিল্পী?",
+   "options_en": [
+    "Sitar",
+    "Guitar",
+    "Dhol",
+    "Mridangam"
+   ],
+   "options_bn": [
+    "সেতার",
+    "গিটার",
+    "ঢোল",
+    "মৃদঙ্গম"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "Umayalpuram K. Sivaraman is an eminent Carnatic musician and Padma Vibhushan awardee known for playing the Mridangam.",
+   "explanation_bn": "উমায়ালপুরম কে শিবরামন কর্ণাটকী সঙ্গীতের একজন বিশিষ্ট পদ্মবিভূষণ প্রাপ্ত মৃদঙ্গম বাদক।",
+   "qhash": "8bd5340624c467cef7baadd3193e3ea1ee4a513e",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 16,
+  "k": "A0825",
+  "fields": {
+   "question_en": "Pt Hariprasad Chaurasia is a well-known:",
+   "question_bn": "পণ্ডিত হরিপ্রসাদ চৌরাসিয়া একজন প্রখ্যাত —",
+   "options_en": [
+    "flutist",
+    "tabla-player",
+    "sitarist",
+    "vocalist"
+   ],
+   "options_bn": [
+    "বংশীবাদক (বাঁশি)",
+    "তবলাবাদক",
+    "সেতারবাদক",
+    "কণ্ঠশিল্পী"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Pandit Hariprasad Chaurasia is an internationally renowned Indian classical flautist (Bansuri player).",
+   "explanation_bn": "পণ্ডিত হরিপ্রসাদ চৌরাসিয়া হলেন বিশ্ববিখ্যাত ভারতীয় শাস্ত্রীয় বাঁশিবাদক।",
+   "qhash": "2c1f83e32985765a7f11fc9a304276b41c0ed1a2",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 17,
+  "k": "A0826",
+  "fields": {
+   "question_en": "Ustad Amjad Ali Khan, a renowned musician from India is known for playing which of the following instruments?",
+   "question_bn": "উস্তাদ আমজাদ আলি খান কোন বাদ্যযন্ত্র বাজানোর জন্য বিখ্যাত?",
+   "options_en": [
+    "Jaltarang",
+    "Sarod",
+    "Sarangi",
+    "Veena"
+   ],
+   "options_bn": [
+    "জলতরঙ্গ",
+    "সরোদ",
+    "সারেঙ্গি",
+    "বীণা"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Ustad Amjad Ali Khan is an internationally acclaimed Indian classical sarod maestro.",
+   "explanation_bn": "উস্তাদ আমজাদ আলি খান হলেন একজন বিশ্বখ্যাত ভারতীয় শাস্ত্রীয় সরোদ শিল্পী।",
+   "qhash": "e84c9dee8e5fc1326e744920806387696d950ce3",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 18,
+  "k": "A0827",
+  "fields": {
+   "question_en": "Pandit Ram Narayan was associated with which of the following musical instruments?",
+   "question_bn": "পণ্ডিত রামনারায়ণ কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত ছিলেন?",
+   "options_en": [
+    "Sarod",
+    "Rudra veena",
+    "Sarangi",
+    "Mohan veena"
+   ],
+   "options_bn": [
+    "সরোদ",
+    "রুদ্রবীণা",
+    "সারেঙ্গি",
+    "মোহনবীণা"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Pandit Ram Narayan popularized the Sarangi as a solo concert instrument in Indian classical music.",
+   "explanation_bn": "পণ্ডিত রাম নারায়ণ ভারতীয় শাস্ত্রীয় সঙ্গীতে একক কনসার্ট বাদ্যযন্ত্র হিসেবে সারেঙ্গিকে প্রতিষ্ঠিত করেন।",
+   "qhash": "ee07e7b8768c6468a6fe6b3b62d32e26d39f9409",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 19,
+  "k": "A0828",
+  "fields": {
+   "question_en": "Alla Rakha is famous for playing which of the following musical instruments?",
+   "question_bn": "আল্লারাখা কোন বাদ্যযন্ত্র বাজানোর জন্য বিখ্যাত?",
+   "options_en": [
+    "Damaru",
+    "Bansuri",
+    "Shehnai",
+    "Tabla"
+   ],
+   "options_bn": [
+    "ডমরু",
+    "বাঁশি",
+    "সানাই",
+    "তবলা"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "Ustad Alla Rakha was an iconic Indian classical tabla player belonging to the Punjab gharana.",
+   "explanation_bn": "উস্তাদ আল্লারাখা ছিলেন পাঞ্জাব ঘরানার একজন কিংবদন্তি ভারতীয় শাস্ত্রীয় তবলা বাদক।",
+   "qhash": "b8aa93b4f8a7278bc2d44c07aa984ed3e34024f2",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 0,
+  "k": "A0857",
+  "fields": {
+   "question_en": "One of the Important Institutes associated with green revolution Is the Indian Agriculture Research Institute. Where is it located?",
+   "question_bn": "সবুজ বিপ্লবের সঙ্গে যুক্ত ভারতীয় কৃষি গবেষণা প্রতিষ্ঠান (IARI) কোথায় অবস্থিত?",
+   "options_en": [
+    "New Delhi",
+    "Mumbai",
+    "Ludhiana",
+    "Patna"
+   ],
+   "options_bn": [
+    "নতুন দিল্লি",
+    "মুম্বাই",
+    "লুধিয়ানা",
+    "পাটনা"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "The Indian Agricultural Research Institute (IARI), known as Pusa Institute, is located in New Delhi.",
+   "explanation_bn": "ভারতীয় কৃষি গবেষণা ইনস্টিটিউট (IARI) নতুন দিল্লিতে অবস্থিত।",
+   "qhash": "af7de14b6ae9fe5daff3b0396e2d77a5c9904bc9",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 1,
+  "k": "A0858",
+  "fields": {
+   "question_en": "National Dairy Research Institute is located at ______ .",
+   "question_bn": "জাতীয় দুগ্ধ গবেষণা প্রতিষ্ঠান (NDRI) কোথায় অবস্থিত?",
+   "options_en": [
+    "Anand",
+    "Karnal",
+    "Lucknow",
+    "Palampur"
+   ],
+   "options_bn": [
+    "আনন্দ",
+    "কর্নাল",
+    "লখনউ",
+    "পালামপুর"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "The National Dairy Research Institute (NDRI) is located in Karnal, Haryana.",
+   "explanation_bn": "জাতীয় দুগ্ধ গবেষণা ইনস্টিটিউট (NDRI) হরিয়ানার কারনাল-এ অবস্থিত।",
+   "qhash": "8cf72a3e300a07221c6610c1809824c820d74459",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 3,
+  "k": "A0860",
+  "fields": {
+   "question_en": "In which city is the Forest Research Institute of India located?",
+   "question_bn": "ভারতের বন গবেষণা প্রতিষ্ঠান (FRI) কোন শহরে অবস্থিত?",
+   "options_en": [
+    "New Delhi",
+    "Hyderabad",
+    "Shimla",
+    "Dehradun"
+   ],
+   "options_bn": [
+    "নতুন দিল্লি",
+    "হায়দরাবাদ",
+    "সিমলা",
+    "দেরাদুন"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "The Forest Research Institute (FRI) of India is located in Dehradun, Uttarakhand.",
+   "explanation_bn": "ভারতের বন গবেষণা ইনস্টিটিউট (FRI) উত্তরাখণ্ডের দেরাদুনে অবস্থিত।",
+   "qhash": "7d9b8756d6f7b1226c8f101e30b33d9ceb7e6686",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 4,
+  "k": "A0861",
+  "fields": {
+   "question_en": "Central Rice Research Institute is located in",
+   "question_bn": "কেন্দ্রীয় ধান গবেষণা প্রতিষ্ঠান কোথায় অবস্থিত?",
+   "options_en": [
+    "Cuttack",
+    "Dhanbad",
+    "Kanpur",
+    "Coimbatore"
+   ],
+   "options_bn": [
+    "কটক",
+    "ধানবাদ",
+    "কানপুর",
+    "কোয়েম্বাটুর"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "The Central Rice Research Institute (CRRI, now NRRI) is located in Cuttack, Odisha.",
+   "explanation_bn": "কেন্দ্রীয় ধান গবেষণা ইনস্টিটিউট (CRRI) ওড়িশার কটক-এ অবস্থিত।",
+   "qhash": "98bf29f446358788565a347c54368266684c9224",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 5,
+  "k": "A0862",
+  "fields": {
+   "question_en": "The headquarters of the National Institute of Oceanography of India is located at _______ .",
+   "question_bn": "ভারতের জাতীয় সমুদ্রবিজ্ঞান প্রতিষ্ঠানের (NIO) সদর দপ্তর কোথায়?",
+   "options_en": [
+    "New Delhi",
+    "Goa",
+    "Hyderabad",
+    "Kanyakumari"
+   ],
+   "options_bn": [
+    "নতুন দিল্লি",
+    "গোয়া",
+    "হায়দরাবাদ",
+    "কন্যাকুমারী"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "The National Institute of Oceanography (NIO) is headquartered at Dona Paula, Goa.",
+   "explanation_bn": "জাতীয় সমুদ্রবিজ্ঞান ইনস্টিটিউট (NIO)-এর সদর দপ্তর গোয়ায় অবস্থিত।",
+   "qhash": "7b282eee8a88026a832509a81f20eddd9dab7f39",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 6,
+  "k": "A0863",
+  "fields": {
+   "question_en": "Where is the headquarters of the Indian Council of Agricultural Research (ICAR) located?",
+   "question_bn": "ভারতীয় কৃষি গবেষণা পরিষদের (ICAR) সদর দপ্তর কোথায়?",
+   "options_en": [
+    "Amritsar",
+    "Surat",
+    "New Delhi",
+    "Lucknow"
+   ],
+   "options_bn": [
+    "অমৃতসর",
+    "সুরাট",
+    "নতুন দিল্লি",
+    "লখনউ"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "The Indian Council of Agricultural Research (ICAR) is headquartered in New Delhi.",
+   "explanation_bn": "ভারতীয় কৃষি গবেষণা পরিষদ (ICAR)-এর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+   "qhash": "91fbf23758298b177017d0311fbb2f50f48a522c",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 7,
+  "k": "A0864",
+  "fields": {
+   "question_en": "Where is ICAR-Central Potato Research Institute (CPRI) located?",
+   "question_bn": "ICAR-কেন্দ্রীয় আলু গবেষণা প্রতিষ্ঠান (CPRI) কোথায় অবস্থিত?",
+   "options_en": [
+    "Lucknow",
+    "Jalandhar",
+    "Thiruvananthapuram",
+    "Shimla"
+   ],
+   "options_bn": [
+    "লখনউ",
+    "জলন্ধর",
+    "তিরুবনন্তপুরম",
+    "সিমলা"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "The Central Potato Research Institute (CPRI) is located in Shimla, Himachal Pradesh.",
+   "explanation_bn": "কেন্দ্রীয় আলু গবেষণা ইনস্টিটিউট (CPRI) হিমাচল প্রদেশের শিমলায় অবস্থিত।",
+   "qhash": "aca49349f7bcc88262f2789ba0a2c38ebab42f22",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 9,
+  "k": "A0866",
+  "fields": {
+   "question_en": "Netaji Subhas National Institute of Sports is located at __________.",
+   "question_bn": "নেতাজি সুভাষ জাতীয় ক্রীড়া প্রতিষ্ঠান (NSNIS) কোথায় অবস্থিত?",
+   "options_en": [
+    "Ranchi",
+    "Patiala",
+    "Bangalore",
+    "Mohali"
+   ],
+   "options_bn": [
+    "রাঁচি",
+    "পাতিয়ালা",
+    "বেঙ্গালুরু",
+    "মোহালি"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "The Netaji Subhas National Institute of Sports (NIS) is located in Patiala, Punjab.",
+   "explanation_bn": "নেতাজি সুভাষ জাতীয় ক্রীড়া ইনস্টিটিউট (NIS) পাঞ্জাবের পাতিয়ালায় অবস্থিত।",
+   "qhash": "04ca72e553add05ecc778083581d51f70e6b5c8d",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 10,
+  "k": "A0867",
+  "fields": {
+   "question_en": "National Environment Engineering Research Institute is situated at",
+   "question_bn": "জাতীয় পরিবেশ প্রযুক্তি গবেষণা প্রতিষ্ঠান (NEERI) কোথায় অবস্থিত?",
+   "options_en": [
+    "Pune",
+    "Lucknow",
+    "Nagpur",
+    "New Delhi"
+   ],
+   "options_bn": [
+    "পুনে",
+    "লখনউ",
+    "নাগপুর",
+    "নতুন দিল্লি"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "The National Environmental Engineering Research Institute (NEERI) is situated in Nagpur, Maharashtra.",
+   "explanation_bn": "জাতীয় পরিবেশ প্রকৌশল গবেষণা ইনস্টিটিউট (NEERI) মহারাষ্ট্রের নাগপুরে অবস্থিত।",
+   "qhash": "43ef59907122396668d6934316c884f3111f05ea",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 12,
+  "k": "A0869",
+  "fields": {
+   "question_en": "The Arid Forest Research Institute is located in ______.",
+   "question_bn": "শুষ্ক অরণ্য গবেষণা প্রতিষ্ঠান (AFRI) কোথায় অবস্থিত?",
+   "options_en": [
+    "Jodhpur",
+    "Jaipur",
+    "Dehradun",
+    "Ahmedabad"
+   ],
+   "options_bn": [
+    "যোধপুর",
+    "জয়পুর",
+    "দেরাদুন",
+    "আমেদাবাদ"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "The Arid Forest Research Institute (AFRI) is situated in Jodhpur, Rajasthan.",
+   "explanation_bn": "শুষ্ক বন গবেষণা ইনস্টিটিউট (AFRI) রাজস্থানের যোধপুরে অবস্থিত।",
+   "qhash": "ef1edda462584d54d2f6d2dafccdabb1d350407e",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 14,
+  "k": "A0871",
+  "fields": {
+   "question_en": "The National Institute of Nutrition is located in ________.",
+   "question_bn": "জাতীয় পুষ্টি প্রতিষ্ঠান (NIN) কোথায় অবস্থিত?",
+   "options_en": [
+    "Indore",
+    "Shillong",
+    "Hyderabad",
+    "Mumbai"
+   ],
+   "options_bn": [
+    "ইন্দোর",
+    "শিলং",
+    "হায়দরাবাদ",
+    "মুম্বাই"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "The National Institute of Nutrition (NIN) is located in Hyderabad, Telangana.",
+   "explanation_bn": "জাতীয় পুষ্টি ইনস্টিটিউট (NIN) তেলেঙ্গানার হায়দ্রাবাদে অবস্থিত।",
+   "qhash": "047bd003299915a6fec9951fe68502f95fc8b8d2",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 15,
+  "k": "A0872",
+  "fields": {
+   "question_en": "The headquarters of ISRO is situated in which of the following cities?",
+   "question_bn": "ইসরো (ISRO)-র সদর দপ্তর কোন শহরে?",
+   "options_en": [
+    "Thiruvananthapuram",
+    "Sriharikota",
+    "Delhi",
+    "Bengaluru"
+   ],
+   "options_bn": [
+    "তিরুবনন্তপুরম",
+    "শ্রীহরিকোটা",
+    "দিল্লি",
+    "বেঙ্গালুরু"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "The headquarters of the Indian Space Research Organisation (ISRO) is located in Bengaluru, Karnataka.",
+   "explanation_bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা (ISRO)-এর সদর দপ্তর কর্ণাটকের বেঙ্গালুরুতে অবস্থিত।",
+   "qhash": "776db2cc1624ca0f8aa32878ff4a3962ccd1682c",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 16,
+  "k": "A0873",
+  "fields": {
+   "question_en": "The Bhabha Atomic Research Centre (BARC) is located in which city?",
+   "question_bn": "ভাবা পরমাণু গবেষণা কেন্দ্র (BARC) কোন শহরে অবস্থিত?",
+   "options_en": [
+    "Mumbai",
+    "Bengaluru",
+    "Hyderabad",
+    "Kolkata"
+   ],
+   "options_bn": [
+    "মুম্বাই",
+    "বেঙ্গালুরু",
+    "হায়দরাবাদ",
+    "কলকাতা"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "The Bhabha Atomic Research Centre (BARC) is located in Trombay, Mumbai, Maharashtra.",
+   "explanation_bn": "ভাবা পরমাণু গবেষণা কেন্দ্র (BARC) মহারাষ্ট্রের মুম্বাইয়ের ট্রম্বে-তে অবস্থিত।",
+   "qhash": "ff8d19550591d6a3b9e631e6310171303a991c49",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 18,
+  "k": "A0875",
+  "fields": {
+   "question_en": "Headquarters of DRDO is in ________.",
+   "question_bn": "ডিআরডিও (DRDO)-র সদর দপ্তর কোথায়?",
+   "options_en": [
+    "Lucknow",
+    "Dhanbad",
+    "New Delhi",
+    "Dehradun"
+   ],
+   "options_bn": [
+    "লখনউ",
+    "ধানবাদ",
+    "নতুন দিল্লি",
+    "দেরাদুন"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "The Defence Research and Development Organisation (DRDO) is headquartered in New Delhi.",
+   "explanation_bn": "ডিফেন্স রিসার্চ অ্যান্ড ডেভেলপমেন্ট অর্গানাইজেশন (DRDO)-এর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+   "qhash": "5ffb64d482f86e793c277612679b32c9c9f3a5a7",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 0,
+  "k": "A0877",
+  "fields": {
+   "question_en": "Who wrote 'Discovery of India'?",
+   "question_bn": "'ডিসকভারি অফ ইন্ডিয়া' কে লিখেছেন?",
+   "options_en": [
+    "Jawaharlal Nehru",
+    "Bal Gangadhar Tilak",
+    "Mahatma Gandhi",
+    "APJ Abdul Kalam"
+   ],
+   "options_bn": [
+    "জওহরলাল নেহরু",
+    "বাল গঙ্গাধর তিলক",
+    "মহাত্মা গান্ধী",
+    "এ.পি.জে. আব্দুল কালাম"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "'The Discovery of India' was written by India's first Prime Minister, Jawaharlal Nehru, during his imprisonment at Ahmednagar fort.",
+   "explanation_bn": "'দ্য ডিসকভারি অফ ইন্ডিয়া' গ্রন্থটি ভারতের প্রথম প্রধানমন্ত্রী জওহরলাল নেহেরু আহমেদনগর দুর্গে বন্দিদশায় রচনা করেছিলেন।",
+   "qhash": "e90468dcea3b3af2a098f6c97fbbfbce502f42f1",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 1,
+  "k": "A0878",
+  "fields": {
+   "question_en": "Who is the author of the book 'Wings of Fire'?",
+   "question_bn": "'উইংস অফ ফায়ার' বইটির লেখক কে?",
+   "options_en": [
+    "Manmohan Singh",
+    "Dr. A. P. J. Abdul Kalam",
+    "Dr. P. C. Alexander",
+    "Khushwant Singh"
+   ],
+   "options_bn": [
+    "মনমোহন সিং",
+    "ড. এ.পি.জে. আব্দুল কালাম",
+    "ড. পি.সি. আলেকজান্ডার",
+    "খুশবন্ত সিং"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "'Wings of Fire' is the inspirational autobiography of former President of India, Dr. A.P.J. Abdul Kalam.",
+   "explanation_bn": "'উইংস অফ ফায়ার' হলো ভারতের প্রাক্তন রাষ্ট্রপতি ডঃ এ.পি.জে. আব্দুল কালামের অনুপ্রেরণামূলক আত্মজীবনী।",
+   "qhash": "2766d032f23c26b1e894e943eada1181ab0a4006",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 2,
+  "k": "A0879",
+  "fields": {
+   "question_en": "Which of the following individuals is the author of the book Anandamath?",
+   "question_bn": "'আনন্দমঠ' বইটির লেখক কে?",
+   "options_en": [
+    "Rabindranath Tagore",
+    "Munshi Premchand",
+    "Bankimchandra Chatterji",
+    "Dr. Rajendra Prasad"
+   ],
+   "options_bn": [
+    "রবীন্দ্রনাথ ঠাকুর",
+    "মুন্সি প্রেমচাঁদ",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+    "ড. রাজেন্দ্র প্রসাদ"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "'Anandamath' was written by Bankim Chandra Chattopadhyay in 1882, featuring the national song 'Vande Mataram'.",
+   "explanation_bn": "'আনন্দমঠ' উপন্যাসটি 1882 সালে বঙ্কিমচন্দ্র চট্টোপাধ্যায় রচনা করেন, যাতে জাতীয় স্তোত্র 'বন্দে মাতরম' অন্তর্ভুক্ত রয়েছে।",
+   "qhash": "eedc7da64b7c04478e962864c5844777e417be79",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 3,
+  "k": "A0880",
+  "fields": {
+   "question_en": "Who among the following authors wrote 'Train to Pakistan'?",
+   "question_bn": "'ট্রেন টু পাকিস্তান' কে লিখেছেন?",
+   "options_en": [
+    "Kiran Desai",
+    "RK Narayan",
+    "Arundhati Roy",
+    "Khushwant Singh"
+   ],
+   "options_bn": [
+    "কিরণ দেশাই",
+    "আর.কে. নারায়ণ",
+    "অরুন্ধতী রায়",
+    "খুশবন্ত সিং"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "'Train to Pakistan' is a famous historical novel written by Khushwant Singh, published in 1956.",
+   "explanation_bn": "'ট্রেন টু পাকিস্তান' হলো 1956 সালে প্রকাশিত খুশবন্ত সিং-এর একটি বিখ্যাত ঐতিহাসিক উপন্যাস।",
+   "qhash": "4843f72dfe91e99a67183f3a17463dd131403fd5",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 4,
+  "k": "A0881",
+  "fields": {
+   "question_en": "Who is the author of the book named \"Malgudi Days\"?",
+   "question_bn": "'মালগুডি ডেজ' বইটির লেখক কে?",
+   "options_en": [
+    "R.K. Narayan",
+    "Jim Corbett",
+    "Lewis Carroll",
+    "M. K. Gandhi"
+   ],
+   "options_bn": [
+    "আর.কে. নারায়ণ",
+    "জিম করবেট",
+    "লুইস ক্যারল",
+    "এম.কে. গান্ধী"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "'Malgudi Days' is a celebrated collection of short stories by R.K. Narayan set in the fictional town of Malgudi.",
+   "explanation_bn": "'মালগুডি ডেজ' হলো আর কে নারায়ণ রচিত একটি কাল্পনিক শহরের পটভূমিতে বিখ্যাত ছোটগল্পের সংকলন।",
+   "qhash": "63624fad0ca027667848a277062719826df74dfb",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 5,
+  "k": "A0882",
+  "fields": {
+   "question_en": "\"The God of Small Things\" is the novel written by which of the following famous author ?",
+   "question_bn": "'দ্য গড অফ স্মল থিংস' উপন্যাসটি কে লিখেছেন?",
+   "options_en": [
+    "Suryakant Tripathi",
+    "Arundhati Roy",
+    "Salman Rushdie",
+    "Amish Tripathi"
+   ],
+   "options_bn": [
+    "সূর্যকান্ত ত্রিপাঠী",
+    "অরুন্ধতী রায়",
+    "সলমন রুশদি",
+    "অমীশ ত্রিপাঠী"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "'The God of Small Things' was written by Arundhati Roy and won the Booker Prize in 1997.",
+   "explanation_bn": "'দ্য গড অফ স্মল থিংস' অরুন্ধতী রায় রচনা করেন এবং এটি 1997 সালে বুকার পুরস্কার লাভ করে।",
+   "qhash": "4727a5946770cbef4162e6a0fa6a4114d946f2e4",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 6,
+  "k": "A0883",
+  "fields": {
+   "question_en": "From the following authors, who created 'Midnight's Children'?",
+   "question_bn": "'মিডনাইটস চিলড্রেন' কে লিখেছেন?",
+   "options_en": [
+    "Raj Kamal Jha",
+    "Kiran Nagarkar",
+    "Salman Rushdie",
+    "Upamanyu Chatterjee"
+   ],
+   "options_bn": [
+    "রাজ কমল ঝা",
+    "কিরণ নাগরকর",
+    "সলমন রুশদি",
+    "উপমন্যু চট্টোপাধ্যায়"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "'Midnight's Children' is a Booker Prize-winning novel written by Salman Rushdie.",
+   "explanation_bn": "'মিডনাইটস চিলড্রেন' হলো সালমান রুশদি রচিত একটি বিশ্বখ্যাত বুকার পুরস্কার বিজয়ী উপন্যাস।",
+   "qhash": "0c75357bf1c7186412449678e69b6225776291e0",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 8,
+  "k": "A0885",
+  "fields": {
+   "question_en": "Who among the following authored 'Poverty and Un-British Rule in India'?",
+   "question_bn": "'পভার্টি অ্যান্ড আন-ব্রিটিশ রুল ইন ইন্ডিয়া' বইটি কে লিখেছেন?",
+   "options_en": [
+    "Dadabhai Naoroji",
+    "Jawaharlal Nehru",
+    "Mahatma Gandhi",
+    "Rabindranath Tagore"
+   ],
+   "options_bn": [
+    "দাদাভাই নওরোজি",
+    "জওহরলাল নেহরু",
+    "মহাত্মা গান্ধী",
+    "রবীন্দ্রনাথ ঠাকুর"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "'Poverty and Un-British Rule in India' was authored by Dadabhai Naoroji, expounding the 'drain of wealth' theory.",
+   "explanation_bn": "'পভার্টি অ্যান্ড আন-ব্রিটিশ রুল ইন ইন্ডিয়া' বইটি দাদাভাই নওরোজি রচনা করেন, যাতে 'সম্পদ নিষ্কাশন' তত্ত্ব ব্যাখ্যা করা হয়েছে।",
+   "qhash": "18c168f647bfbaa46ce0313feb9cb1e0b22bbb8b",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 9,
+  "k": "A0886",
+  "fields": {
+   "question_en": "The famous book Geet Govind was written by",
+   "question_bn": "বিখ্যাত গ্রন্থ 'গীতগোবিন্দ' কে রচনা করেন?",
+   "options_en": [
+    "Kalidas",
+    "Jayadev",
+    "Banabhatta",
+    "Mirabai"
+   ],
+   "options_bn": [
+    "কালিদাস",
+    "জয়দেব",
+    "বাণভট্ট",
+    "মীরাবাঈ"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "'Geet Govind' was composed by the 12th-century poet Jayadeva, describing the relationship between Krishna and Radha.",
+   "explanation_bn": "'গীতগোবিন্দ' দ্বাদশ শতকের কবি জয়দেব কর্তৃক রচিত কৃষ্ণ ও রাধার প্রেমমূলক একটি বিখ্যাত সংস্কৃত কাব্য।",
+   "qhash": "c7a82f0805ae6b22f737b7ec8029b5cd2b5e3df1",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 12,
+  "k": "A0889",
+  "fields": {
+   "question_en": "'Panchatantra' was originally written by:",
+   "question_bn": "'পঞ্চতন্ত্র' মূলত কে রচনা করেন?",
+   "options_en": [
+    "Vishnu Sharma",
+    "Kalidasa",
+    "Tulsidas",
+    "Raidas"
+   ],
+   "options_bn": [
+    "বিষ্ণু শর্মা",
+    "কালিদাস",
+    "তুলসীদাস",
+    "রায়দাস"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "'Panchatantra' is an ancient Indian collection of interrelated animal fables composed by Pandit Vishnu Sharma.",
+   "explanation_bn": "'পঞ্চতন্ত্র' হলো পণ্ডিত বিষ্ণু শর্মা রচিত প্রাচীন ভারতের বিখ্যাত শিক্ষামূলক নীতিগল্পের সংকলন।",
+   "qhash": "ac1ec8a3579e9d1a5f724fd63319c767088c649b",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 13,
+  "k": "A0890",
+  "fields": {
+   "question_en": "Who wrote the 'Ramayana'?",
+   "question_bn": "'রামায়ণ' কে রচনা করেন?",
+   "options_en": [
+    "Surdaas",
+    "Valmiki",
+    "Kalidas",
+    "Ved Byas"
+   ],
+   "options_bn": [
+    "সুরদাস",
+    "বাল্মীকি",
+    "কালিদাস",
+    "বেদব্যাস"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "The epic 'Ramayana' was originally composed in Sanskrit by Sage Valmiki.",
+   "explanation_bn": "মহাকাব্য 'রামায়ণ' মূল সংস্কৃতে রচনা করেছিলেন মহর্ষি বাল্মীকি।",
+   "qhash": "1afe957e0a66b99bc824bebc262e30f217cd9ce5",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 15,
+  "k": "A0892",
+  "fields": {
+   "question_en": "The book 'Rajatarangini', written in the 12th century CE, is about the history of which region?",
+   "question_bn": "12শ শতাব্দীতে রচিত 'রাজতরঙ্গিনী' গ্রন্থটি কোন অঞ্চলের ইতিহাস নিয়ে লেখা?",
+   "options_en": [
+    "Bengal",
+    "Sindh",
+    "Assam",
+    "Kashmir"
+   ],
+   "options_bn": [
+    "বাংলা",
+    "সিন্ধু",
+    "অসম",
+    "কাশ্মীর"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "'Rajatarangini', composed by Kalhana, is a historical chronicle of the kings of Kashmir.",
+   "explanation_bn": "'রাজতরঙ্গিনী' হলো কাশ্মীরের রাজাদের ইতিহাস সম্পর্কিত সংস্কৃত গ্রন্থ, যা কলহন রচনা করেছিলেন।",
+   "qhash": "ddd072b2f523d585f00dfd5b263d3059d4c13b76",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 16,
+  "k": "A0893",
+  "fields": {
+   "question_en": "Who is the author of \"Abhigyan Shakuntala\"?",
+   "question_bn": "'অভিজ্ঞান শকুন্তলম' কে লিখেছেন?",
+   "options_en": [
+    "Kalidas",
+    "Tulsidas",
+    "Vishnu Sharma",
+    "Soordas"
+   ],
+   "options_bn": [
+    "কালিদাস",
+    "তুলসীদাস",
+    "বিষ্ণু শর্মা",
+    "সুরদাস"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "'Abhigyan Shakuntalam' is a masterpiece Sanskrit play composed by the legendary poet Kalidasa.",
+   "explanation_bn": "'অভিজ্ঞান শকুন্তলম' হলো মহাকবি কালিদাস রচিত একটি বিশ্ববিখ্যাত সংস্কৃত নাটক।",
+   "qhash": "f36583d59a488bb3ffa040e466b3791f4444ea84",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 17,
+  "k": "A0894",
+  "fields": {
+   "question_en": "Who wrote the \"Harshacharita\", a biography of Harshavardhana?",
+   "question_bn": "হর্ষবর্ধনের জীবনী 'হর্ষচরিত' কে লিখেছেন?",
+   "options_en": [
+    "Harisena",
+    "Banabhatta",
+    "Ravikirti",
+    "Xuan Zang"
+   ],
+   "options_bn": [
+    "হরিষেণ",
+    "বাণভট্ট",
+    "রবিকীর্তি",
+    "হিউয়েন সাং"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "'Harshacharita' is the biography of King Harshavardhana written in Sanskrit by his court poet Banabhatta.",
+   "explanation_bn": "'হর্ষচরিত' হলো রাজা হর্ষবর্ধনের জীবনীমূলক গ্রন্থ, যা তাঁর সভাকবি বাণভট্ট রচনা করেন।",
+   "qhash": "20153621fb798ded449101393b25f3763e5842ad",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 18,
+  "k": "A0895",
+  "fields": {
+   "question_en": "The book 'Gitanjali' is authored by:",
+   "question_bn": "'গীতাঞ্জলি' বইটির লেখক কে?",
+   "options_en": [
+    "Devaki Nandan Khatri",
+    "Harivansh Rai Bachchan",
+    "Rabindranath Tagore",
+    "Ganga Das"
+   ],
+   "options_bn": [
+    "দেবকীনন্দন খত্রী",
+    "হরিবংশ রাই বচ্চন",
+    "রবীন্দ্রনাথ ঠাকুর",
+    "গঙ্গাদাস"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "'Gitanjali' is a collection of poems by Rabindranath Tagore, for which he received the Nobel Prize in Literature in 1913.",
+   "explanation_bn": "'গীতাঞ্জলি' হলো রবীন্দ্রনাথ ঠাকুরের একটি বিখ্যাত কাব্যগ্রন্থ, যার জন্য তিনি 1913 সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন।",
+   "qhash": "1b75a6a732e259e75b8544857ff8cc5ac4b6265b",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "pos": 19,
+  "k": "A0896",
+  "fields": {
+   "question_en": "Who is the author of the ancient Sanskrit grammar book 'Ashtadhyayi'?",
+   "question_bn": "প্রাচীন সংস্কৃত ব্যাকরণ গ্রন্থ 'অষ্টাধ্যায়ী'-র রচয়িতা কে?",
+   "options_en": [
+    "Sushruta",
+    "Jaydev",
+    "Surdas",
+    "Paṇini"
+   ],
+   "options_bn": [
+    "সুশ্রুত",
+    "জয়দেব",
+    "সুরদাস",
+    "পাণিনি"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "'Ashtadhyayi' is an ancient Sanskrit treatise on grammar written by the revered grammarian Panini.",
+   "explanation_bn": "'অষ্টাধ্যায়ী' হলো প্রাচীন সংস্কৃত ব্যাকরণ গ্রন্থ, যা ব্যাকরণবিদ পাণিনি রচনা করেছিলেন।",
+   "qhash": "3621883bfa8de0c087a25a95a4370c27ea8d65b0",
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "pos": 5,
+  "k": "A0814",
+  "fields": {
+   "question_en": "Ustad Bismillah Khan is associated with which musical instrument?",
+   "question_bn": "উস্তাদ বিসমিল্লাহ খান কোন বাদ্যযন্ত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Sitar",
+    "Shehnai",
+    "Sarod",
+    "Santoor"
+   ],
+   "options_bn": [
+    "সেতার",
+    "সানাই",
+    "সরোদ",
+    "সন্তুর"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Ustad Bismillah Khan (Bharat Ratna, 2001) made the shehnai famous on the classical concert stage.",
+   "explanation_bn": "উস্তাদ বিসমিল্লাহ খান (ভারতরত্ন, 2001) সানাইকে শাস্ত্রীয় সঙ্গীতের মঞ্চে জনপ্রিয় করেন।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "pos": 11,
+  "k": "A0868",
+  "fields": {
+   "correctIndex": 1,
+   "explanation_en": "Poverty lines in India were estimated by the Planning Commission and are now estimated by its successor, NITI Aayog, using consumption data collected by the NSSO.",
+   "explanation_bn": "ভারতে দারিদ্র্যসীমা আগে যোজনা কমিশন নির্ধারণ করত, এখন তার উত্তরসূরি নীতি আয়োগ নির্ধারণ করে; তথ্য সংগ্রহ করে NSSO।"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "c96882ba-48b5-41d0-bb23-1ee8c15d005b",
+  "pos": 13,
+  "k": "B1794",
+  "fields": {
+   "correctIndex": 2,
+   "explanation_en": "Both statements are correct. Nagarjuna Sagar Dam is on the Krishna on the Andhra Pradesh–Telangana border; Krishna Raja Sagara (Karnataka) and Mettur (Tamil Nadu) are both on the Cauvery.",
+   "explanation_bn": "দুটি বিবৃতিই সঠিক। নাগার্জুন সাগর বাঁধ অন্ধ্রপ্রদেশ–তেলেঙ্গানা সীমানায় কৃষ্ণা নদীর উপর; কৃষ্ণরাজ সাগর (কর্ণাটক) ও মেত্তুর (তামিলনাড়ু) বাঁধ দুটিই কাবেরী নদীর উপর।"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "53883e30-2570-4d32-9bbf-8a8df2351953",
+  "pos": 7,
+  "k": "B1808",
+  "fields": {
+   "question_en": "Under which West Bengal scheme is a one-time grant of 25,000 rupees given for the marriage of adult daughters of poor families?",
+   "question_bn": "পশ্চিমবঙ্গের কোন প্রকল্পে দরিদ্র পরিবারের প্রাপ্তবয়স্ক কন্যার বিবাহের জন্য এককালীন 25,000 টাকা অনুদান দেওয়া হয়?",
+   "options_en": [
+    "Rupashree",
+    "Kanyashree",
+    "Sabooj Sathi",
+    "Lakshmir Bhandar"
+   ],
+   "options_bn": [
+    "রূপশ্রী",
+    "কন্যাশ্রী",
+    "সবুজ সাথী",
+    "লক্ষ্মীর ভাণ্ডার"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Rupashree Prakalpa (2018) gives a one-time grant of 25,000 rupees for the marriage of adult daughters of families with annual income up to 1.5 lakh rupees. Kanyashree is for girls' education, Sabooj Sathi gives bicycles, and Lakshmir Bhandar gives monthly support to women.",
+   "explanation_bn": "রূপশ্রী প্রকল্প (2018) বার্ষিক আয় 1.5 লক্ষ টাকা পর্যন্ত পরিবারের প্রাপ্তবয়স্ক কন্যার বিবাহে এককালীন 25,000 টাকা দেয়। কন্যাশ্রী মেয়েদের শিক্ষার জন্য, সবুজ সাথী সাইকেল দেয়, আর লক্ষ্মীর ভাণ্ডার মহিলাদের মাসিক সহায়তা দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "53883e30-2570-4d32-9bbf-8a8df2351953",
+  "pos": 15,
+  "k": "B1816",
+  "fields": {
+   "question_en": "Under West Bengal's 'Swasthya Sathi' scheme, what is the basic health cover per family per year?",
+   "question_bn": "পশ্চিমবঙ্গের 'স্বাস্থ্য সাথী' প্রকল্পে প্রতি পরিবার প্রতি বছর মৌলিক স্বাস্থ্য বিমার পরিমাণ কত?",
+   "options_en": [
+    "1 lakh rupees",
+    "2 lakh rupees",
+    "3 lakh rupees",
+    "5 lakh rupees"
+   ],
+   "options_bn": [
+    "1 লক্ষ টাকা",
+    "2 লক্ষ টাকা",
+    "3 লক্ষ টাকা",
+    "5 লক্ষ টাকা"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "Swasthya Sathi (launched 2016) gives every enrolled family a basic health cover of 5 lakh rupees per year, and the card is issued in the name of the female head of the family.",
+   "explanation_bn": "স্বাস্থ্য সাথী প্রকল্প (2016) প্রতিটি নথিভুক্ত পরিবারকে বছরে 5 লক্ষ টাকা পর্যন্ত মৌলিক স্বাস্থ্য বিমা দেয়, আর কার্ডটি পরিবারের মহিলা প্রধানের নামে দেওয়া হয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "rename",
+  "id": "b9a5e9a2-8b52-4cd7-99df-2e7cfaa6b153",
+  "title": "অর্থনীতি: মুদ্রা ও ব্যাংকিং ব্যবস্থা (Money & Banking) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "c96882ba-48b5-41d0-bb23-1ee8c15d005b",
+  "title": "ভূগোল: উপদ্বীপীয় নদনদী (Peninsular River) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "53883e30-2570-4d32-9bbf-8a8df2351953",
+  "title": "Scheme A — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "d8aec283-cbf5-44d2-b9eb-1fb26ab1956f",
+  "title": "Scheme B — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "4384bbd5-5a3b-48ee-af75-5d3aacafc50b",
+  "title": "রাষ্ট্রবিজ্ঞান: রাজ্য আইনসভা (State Legislature) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "7b624afe-256d-4cb8-89e7-e999b237c0de",
+  "title": "ইতিহাস: বিজয়নগর ও বাহমনি সাম্রাজ্য (Vijayanagara & Bahmani Empire) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "1e953bfe-504f-48ce-a4aa-8242914cf948",
+  "title": "ভূগোল: ভারতের বাঁধ, হ্রদ ও জলপ্রপাত (Dams, Lakes & Waterfalls) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "a2eaa3bf-8c2f-4458-83ad-a8f53ce477df",
+  "title": "রাষ্ট্রবিজ্ঞান: ভারতীয় সংবিধান রচনা ও গণপরিষদ (Making of Constitution) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "c8a47013-c62c-46b9-a262-fc1aa0525a25",
+  "title": "অর্থনীতি: রিজার্ভ ব্যাংকের আর্থিক নীতি (Monetary Policy Tools) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "b7aaa5e6-b4cd-47cc-a92d-ada26be12807",
+  "title": "কম্পিউটার: সংগঠন ও স্থাপত্য — ১ম পর্ব (Organization of Computer Part 1) - Mock Test — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "bdc30632-3e4b-4b2f-ae03-7c67257f6f41",
+  "title": "Musical Instruments — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "852e4df9-ad81-4dd5-bfed-3f54a17f9ed3",
+  "title": "National Organizations — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "82b470ef-0d17-403b-96cf-e68390a9b26e",
+  "title": "Books and Authors — Verified (20 Qs)"
+ }
+]

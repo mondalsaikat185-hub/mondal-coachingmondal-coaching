@@ -5,7 +5,7 @@ import { PageHeader } from './Pages';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import { Loader2, Plus, Eye, Share2, Trash2, FileText, FileDown, BookOpen, Folder, FolderPlus, ChevronRight, Pencil, GripVertical } from 'lucide-react';
 import { useAuth } from '../components/AuthProvider';
-import { sideOf, visibleIds, buildSide } from '../lib/library-split';
+import { sideOf, visibleIds, buildSide , verifiedFirst } from '../lib/library-split';
 import { UnifiedQuizPlayer } from '../components/quiz/UnifiedQuizPlayer';
 import { showToast } from '../lib/toast';
 import { confirmAsync } from '../lib/confirmDialog';
@@ -930,6 +930,8 @@ export function AdminExams() {
   };
 
   const sortItems = (a: any, b: any) => {
+     const vf = verifiedFirst(a, b); // R110: Verified sets on top
+     if (vf) return vf;
      const seqA = typeof a.sequence === 'number' ? a.sequence : -getMs(a.createdAt);
      const seqB = typeof b.sequence === 'number' ? b.sequence : -getMs(b.createdAt);
      if (seqA !== seqB) return seqA - seqB;

@@ -324,3 +324,13 @@ export function buildSide(
 
   return { folders, files };
 }
+
+/** R110: a set whose title carries "— Verified (N Qs)" is the teacher's checked test set. */
+export function isVerifiedTitle(title?: string | null): boolean {
+  return /—\s*Verified\s*\(/i.test(String(title || ''));
+}
+
+/** R110: comparator part — Verified sets come first; returns 0 when both or neither are Verified. */
+export function verifiedFirst(a: { title?: string | null }, b: { title?: string | null }): number {
+  return (isVerifiedTitle(b?.title) ? 1 : 0) - (isVerifiedTitle(a?.title) ? 1 : 0);
+}

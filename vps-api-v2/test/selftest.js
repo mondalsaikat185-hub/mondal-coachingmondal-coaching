@@ -784,7 +784,8 @@ const PUB = 'MondalCoachingSecureToken2026!';
     _internal.invalidateLibraryCache();
 
     // 2. Student creates request with 1 hw exam and 1 non-hw exam -> both scheduled
-    const sunDate71 = '2026-11-15';
+    // next Sunday (IST) so this test never falls into the past (was hard-coded 2026-11-15)
+    const sunDate71 = (() => { const d = new Date(Date.now() + 19800000); d.setUTCDate(d.getUTCDate() + ((7 - d.getUTCDay()) % 7 || 7)); return d.toISOString().slice(0, 10); })();
     r = await call('apiCreateExamNotification', [{
       batchId: 'bR71',
       examDate: sunDate71,

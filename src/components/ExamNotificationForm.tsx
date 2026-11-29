@@ -3,6 +3,7 @@ import { Loader2, X, AlertTriangle, CalendarDays, Clock } from 'lucide-react';
 import { api, ExamRequestOptions } from '../lib/api';
 import { showToast } from '../lib/toast';
 import { useBackStep } from '../lib/useBackStep';
+import { isVerifiedTitle, verifiedFirst } from '../lib/library-split';
 
 // "Add / Edit Notification for Exam": date (DD/MM/YYYY) -> batch -> exam checkboxes -> preview -> Post / Update.
 // The server stores {batchId, examDate, examStartTime, examIds[]} and schedules the start time itself.
@@ -147,6 +148,7 @@ export function ExamNotificationForm({ user, batches, editNotification, onClose,
         }
         return true;
       })
+      .sort(verifiedFirst) // R110: Verified sets first
       .slice(0, 50);
   }, [opts?.allExams, searchQuery, selectedSubject]);
 
@@ -338,7 +340,7 @@ export function ExamNotificationForm({ user, batches, editNotification, onClose,
                   {g.items.map(ex => (
                     <label key={ex.id} className="flex items-start gap-2 bg-white dark:bg-zinc-900 border-2 border-zinc-300 dark:border-zinc-700 p-2 cursor-pointer">
                       <input type="checkbox" className="mt-1 w-4 h-4" checked={selected.includes(ex.id)} onChange={() => toggle(ex.id)} />
-                      <span className="text-sm font-bold">{ex.title}{ex.note ? <span className="block text-[10px] font-medium text-zinc-500">📄 {ex.note}</span> : ex.folder ? <span className="block text-[10px] font-medium text-zinc-500">📁 {ex.folder}</span> : null}</span>
+                      <span className="text-sm font-bold">{ex.title}{isVerifiedTitle(ex.title) && <span className="ml-1 inline-block align-middle text-[10px] font-black uppercase tracking-wide bg-emerald-100 text-emerald-800 border border-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 dark:border-emerald-400 px-1.5 py-0.5">✓ Verified</span>}{ex.note ? <span className="block text-[10px] font-medium text-zinc-500">📄 {ex.note}</span> : ex.folder ? <span className="block text-[10px] font-medium text-zinc-500">📁 {ex.folder}</span> : null}</span>
                     </label>
                   ))}
                 </div>
@@ -398,7 +400,7 @@ export function ExamNotificationForm({ user, batches, editNotification, onClose,
                         onChange={() => toggle(ex.id)}
                       />
                       <div className="flex flex-col min-w-0">
-                        <span className="text-sm font-bold leading-snug">{ex.title}</span>
+                        <span className="text-sm font-bold leading-snug">{ex.title}{isVerifiedTitle(ex.title) && <span className="ml-1 inline-block align-middle text-[10px] font-black uppercase tracking-wide bg-emerald-100 text-emerald-800 border border-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 dark:border-emerald-400 px-1.5 py-0.5">✓ Verified</span>}</span>
                         <span className="text-[10px] font-medium text-zinc-500 truncate">
                           {ex.subject ? `[${ex.subject}] ` : ''}{ex.folderPath}
                         </span>
