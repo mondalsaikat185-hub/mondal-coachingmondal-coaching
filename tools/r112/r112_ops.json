@@ -1,0 +1,2119 @@
+[
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 2,
+  "k": "B3403",
+  "fields": {
+   "bengali": {
+    "question": "সমধাতুজ কর্ম সম্পর্কে নিচের কোন বক্তব্যটি সবচেয়ে যথাযথ এবং নিখুঁত?\n1. যে কর্মপদ এবং ক্রিয়াপদ একই ধাতু বা মূল থেকে উৎপন্ন হয়, তাকে সমধাতুজ কর্ম বলে।\n2. 'সে একচোট হাসি হাসল' বাক্যে 'হাসি' সমধাতুজ কর্ম।\n3. যেমন—'সে এক দুর্দান্ত খেল দেখাল' বাক্যে 'খেল' শব্দটি সমধাতুজ কর্মের উদাহরণ।\nনিচের বিকল্পগুলি থেকে সঠিক উত্তরটি বেছে নিন:",
+    "options": {
+     "A": "কেবল 1 এবং 2",
+     "B": "কেবল 2 এবং 3",
+     "C": "কেবল 1 এবং 3",
+     "D": "1, 2 এবং 3"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 ও 2 সঠিক: ক্রিয়া ও কর্ম একই ধাতু থেকে এলে তা সমধাতুজ কর্ম, যেমন 'হাসি হাসল'। বিবৃতি 3 ভুল: 'খেল' আর 'দেখাল' এক ধাতু থেকে আসেনি।"
+   },
+   "english": {
+    "question": "Which of the following statements about cognate object (Samadhatuj Korma) is most accurate?\n1. An object and a verb derived from the same root/dhatu are called a cognate object.\n2. In 'Se ekchot hasi hasla' (He laughed a hearty laugh), 'hasi' is a cognate object.\n3. For example, in 'He showed a great game (khel)', 'khel' is a strict cognate object.\nChoose the correct option:",
+    "options": {
+     "A": "1 and 2 only",
+     "B": "2 and 3 only",
+     "C": "1 and 3 only",
+     "D": "1, 2 and 3"
+    },
+    "answer": "A",
+    "explanation": "Statements 1 and 2 are correct: when the object and the verb come from the same root it is a cognate object, e.g. 'hasi hasla'. Statement 3 is wrong: 'khel' and 'dekhal' do not come from the same root."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 4,
+  "k": "B3405",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলো বিশ্লেষণ করুন:\n1. 'সে ছাদে বসে আছে' — এখানে 'ছাদে' পদটি করণকারক।\n2. 'টাকায় কি না হয়' — এখানে 'টাকায়' পদটি করণকারক কারণ টাকা হলো কার্যসাধনের মাধ্যম বা উপায়।\n3. 'বাপের মুখ উজ্জ্বল করল' — এখানে 'বাপের' পদটি সম্বন্ধ পদ, কোনো কারক নয় কারণ এর সরাসরি ক্রিয়াপদের সাথে কোনো অন্বয় নেই।\nউপরে প্রদত্ত বিবৃতিগুলির মধ্যে কোনটি বা কোনগুলি সঠিক?",
+    "options": {
+     "A": "কেবল 2 এবং 3",
+     "B": "কেবল 1 এবং 2",
+     "C": "কেবল 1 এবং 3",
+     "D": "1, 2 এবং 3"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 ভুল: 'ছাদে' স্থান বোঝায়, তাই অধিকরণ কারক। বিবৃতি 2 সঠিক: 'টাকায় কি না হয়' — করণে সপ্তমী। বিবৃতি 3 সঠিক: 'বাপের' সম্বন্ধ পদ, ক্রিয়ার সঙ্গে সরাসরি অন্বয় নেই।"
+   },
+   "english": {
+    "question": "Analyze the following sentences:\n1. 'Se chhade bose achhe' (He is sitting on the roof) — 'chhade' here is an instrumental case (Karan Karok).\n2. 'What cannot money do?' — 'money' here is an instrumental case (Karan Karok) because money serves as the instrument or means of action.\n3. 'Brightened the father's face' — 'father's' is a genitive relation (Sommondho Pod), not a karok, because it lacks direct relation to the verb.\nWhich of the given statements are correct?",
+    "options": {
+     "A": "2 and 3 only",
+     "B": "1 and 2 only",
+     "C": "1 and 3 only",
+     "D": "1, 2 and 3"
+    },
+    "answer": "A",
+    "explanation": "Statement 1 is wrong: 'chhade' shows place, so it is the locative case (adhikaran). Statement 2 is correct: in 'Takay ki na hoy', 'takay' is instrumental. Statement 3 is correct: 'baper' is a genitive with no direct link to the verb."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 12,
+  "k": "B3413",
+  "fields": {
+   "bengali": {
+    "question": "বাক্যের ক্রিয়াপদের সাথে নামপদের সরাসরি সম্পর্ক না থাকার কারণে 'সম্বন্ধ পদ' কেন কারক পদ হিসেবে গণ্য হয় না? নিচের সঠিক কারণগুলি চিহ্নিত করুন:\n1. কারক হওয়ার প্রাথমিক শর্ত হলো ক্রিয়ার সাথে পদের সরাসরি অন্বয় থাকা, যা সম্বন্ধ পদের ক্ষেত্রে অনুপস্থিত।\n2. সম্বন্ধ পদের পদগুলি ক্রিয়ার সাথে নয়, বরং অন্য কোনো বিশেষ্য পদের সাথে যুক্ত থাকে (যেমন: 'রহিমের বই'-এ রহিমের সাথে বইয়ের সম্পর্ক)।\n3. সম্বন্ধ পদে কখনো কোনো বিভক্তি যুক্ত হয় না।\nনিচের বিকল্পগুলি থেকে সঠিক উত্তরটি নির্বাচন করুন:",
+    "options": {
+     "A": "কেবল 1 এবং 2",
+     "B": "কেবল 2 এবং 3",
+     "C": "কেবল 1 এবং 3",
+     "D": "1, 2 এবং 3 তিনটিই"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 ও 2 সঠিক: কারক হতে হলে ক্রিয়ার সঙ্গে সরাসরি অন্বয় চাই; সম্বন্ধ পদ অন্য নামপদের সঙ্গে যুক্ত থাকে (রহিমের বই)। বিবৃতি 3 ভুল: সম্বন্ধ পদে সাধারণত ষষ্ঠী বিভক্তি 'র/এর' যুক্ত হয়।"
+   },
+   "english": {
+    "question": "Why is the genitive relation ('Sommondho Pod') not considered a Karok due to the lack of direct relation with the verb? Identify the correct reasons:\n1. The primary condition for being a Karok is a direct connection with the verb, which is absent in a genitive relation.\n2. Genitive words connect with another noun rather than the verb (e.g., 'Rahim's book' connects Rahim to the book).\n3. A genitive word never takes any inflection.\nSelect the correct option from below:",
+    "options": {
+     "A": "1 and 2 only",
+     "B": "2 and 3 only",
+     "C": "1 and 3 only",
+     "D": "1, 2 and 3"
+    },
+    "answer": "A",
+    "explanation": "Statements 1 and 2 are correct: a karak needs a direct link with the verb, and a genitive is linked to another noun ('Rahimer boi'). Statement 3 is wrong: a genitive usually takes the sixth inflection 'r/er'."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 13,
+  "k": "B3414",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলির কারক ও বিভক্তি সংক্রান্ত বিশ্লেষণগুলো বিচার করুন:\n1. 'পাগলে কিনা বলে' — এখানে 'পাগলে' হলো কর্তৃকারকে সপ্তমী বিভক্তি।\n2. 'এ কলমে ভালো লেখা হয়' — এখানে 'কলমে' পদটি করণকারক।\n3. 'বনে বাঘ থাকে' — এটি অধিকরণ কারকের উদাহরণ।\nউপরে প্রদত্ত বিবৃতিগুলির মধ্যে কোনটি বা কোনগুলি সঠিক?",
+    "options": {
+     "A": "কেবল 1 এবং 2",
+     "B": "কেবল 2 এবং 3",
+     "C": "কেবল 1 এবং 3",
+     "D": "1, 2 এবং 3 তিনটিই"
+    },
+    "answer": "D",
+    "explanation": "তিনটি বিবৃতিই সঠিক: 'পাগলে' — কর্তৃকারকে সপ্তমী (এ বিভক্তি); 'কলমে' — করণে সপ্তমী; 'বনে' — অধিকরণ কারক।"
+   },
+   "english": {
+    "question": "Examine the following analyses regarding karok and inflections:\n1. 'What does a madman not say' — 'madman (pagale)' here is in the nominative case with seventh inflection.\n2. 'This pen writes well' — 'pen (kolame)' here is in the instrumental case (Karan Karok).\n3. 'Tigers live in the forest' — this is an example of the locative case (Adhikoron Karok).\nWhich of the statements given above are correct?",
+    "options": {
+     "A": "1 and 2 only",
+     "B": "2 and 3 only",
+     "C": "1 and 3 only",
+     "D": "1, 2 and 3"
+    },
+    "answer": "D",
+    "explanation": "All three are correct: 'pagle' is the nominative with the seventh inflection; 'kalame' is instrumental; 'bane' is locative."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 14,
+  "k": "B3415",
+  "fields": {
+   "bengali": {
+    "question": "কোন বাক্যে 'করণকারক'-এর সাথে অনুসর্গের সঠিক এবং প্রাতিষ্ঠানিক প্রয়োগ ঘটেছে?\n1. 'লাঠি দিয়ে সাপ মারা হয়' — এখানে 'লাঠি দিয়ে' করণকারক।\n2. 'সে বাড়ি থেকে এল' — এখানে 'বাড়ি থেকে' করণকারক।\n3. 'দ্বারা' ও 'দিয়া/দিয়ে' সাধারণত করণকারকের অনুসর্গ হিসেবে ব্যবহৃত হয়।\nনিচের বিকল্পগুলি থেকে সঠিক উত্তরটি বেছে নিন:",
+    "options": {
+     "A": "কেবল 1 এবং 2",
+     "B": "কেবল 2 এবং 3",
+     "C": "কেবল 1 এবং 3",
+     "D": "1, 2 এবং 3 তিনটিই"
+    },
+    "answer": "C",
+    "explanation": "বিবৃতি 1 সঠিক: 'লাঠি দিয়ে' করণকারক। বিবৃতি 2 ভুল: 'বাড়ি থেকে' অপাদান কারক। বিবৃতি 3 সঠিক: 'দ্বারা' ও 'দিয়া/দিয়ে' করণকারকের অনুসর্গ।"
+   },
+   "english": {
+    "question": "In which sentence does the postposition for the instrumental case (Karan Karok) appear correctly and institutionally?\n1. 'Snake is killed using a stick' — 'using a stick' is an instrumental case.\n2. 'Se bari theke elo' (He came from home) — 'bari theke' is an instrumental case.\n3. 'Dwara' and 'diya/diye' are typically used as postpositions for the instrumental case.\nChoose the correct option:",
+    "options": {
+     "A": "1 and 2 only",
+     "B": "2 and 3 only",
+     "C": "1 and 3 only",
+     "D": "1, 2 and 3"
+    },
+    "answer": "C",
+    "explanation": "Statement 1 is correct: 'lathi diye' is instrumental. Statement 2 is wrong: 'bari theke' is the ablative (apadan). Statement 3 is correct: 'dwara' and 'diya/diye' are postpositions of the instrumental case."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 15,
+  "k": "B3416",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলি লক্ষ করুন:\n1. 'সকালে সূর্য ওঠে' — সময় নির্দেশ করার কারণে এটি কালাধিকরণ কারক।\n2. 'পুকুরে মাছ আছে' — স্থান নির্দেশ করার কারণে এটি স্থানাধিকরণ কারক।\n3. 'অংকে কাঁচা' — নির্দিষ্ট বিষয় বা ক্ষেত্রে দক্ষতা বোঝানোর কারণে এটি বিষয়াধিকরণ কারক।\nউপরে প্রদত্ত বাক্যগুলির ক্ষেত্রে অধিকরণ কারকের উপবিভাগগুলির সঠিকতা বিচার করে সঠিক বিকল্পটি নির্বাচন করুন:",
+    "options": {
+     "A": "1, 2 এবং 3 তিনটিই",
+     "B": "কেবল 1 এবং 2",
+     "C": "কেবল 1 এবং 3",
+     "D": "কেবল 2 এবং 3"
+    },
+    "answer": "A",
+    "explanation": "তিনটিই সঠিক: 'সকালে' কালাধিকরণ, 'পুকুরে' স্থানাধিকরণ (আধারাধিকরণ), 'অংকে' বিষয়াধিকরণ।"
+   },
+   "english": {
+    "question": "Observe the following sentences:\n1. 'The sun rises in the morning' — this is a temporal locative (Kaladhikoron) due to the indication of time.\n2. 'Fish exist in the pond' — this is a spatial locative (Sthanadhikoron) due to the indication of place.\n3. 'Weak in math' — this is a domain locative (Bishayadhikoron) due to specification of a field of proficiency.\nEvaluate the accuracy of the locative subcategories in these sentences and select the correct option:",
+    "options": {
+     "A": "1, 2 and 3",
+     "B": "1 and 2 only",
+     "C": "1 and 3 only",
+     "D": "2 and 3 only"
+    },
+    "answer": "A",
+    "explanation": "All three are correct: 'sakale' is time-locative, 'pukure' is place-locative and 'anke' is subject-locative."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 16,
+  "k": "B3417",
+  "fields": {
+   "bengali": {
+    "question": "বাংলা ব্যাকরণে 'কর্তৃকারক'-এর বিভিন্ন রূপ এবং বাচ্য পরিবর্তনের প্রভাব সম্পর্কে নিচের কোন বক্তব্যটি সত্য?\n1. কর্তৃকারকের মূল কর্তা নিজে সরাসরি ক্রিয়া সম্পাদন করলে তাকে মুখ্য কর্তা বলে।\n2. কর্মবাচ্যে কর্তা পরিবর্তিত হয়ে কখনো কখনো অনুসর্গযুক্ত হয়ে তৃতীয়া বিভক্তির রূপ ধারণ করে।\n3. বাচ্য পরিবর্তন হলেও মূল বাক্যস্থিত কাজটি যে করছে, সেই আসল কর্তা অপরিবর্তিত থাকে।\nনিচের বিকল্পগুলি থেকে সঠিক উত্তরটি নির্বাচন করুন:",
+    "options": {
+     "A": "1, 2 এবং 3 তিনটিই",
+     "B": "কেবল 1 এবং 2",
+     "C": "কেবল 1 এবং 3",
+     "D": "কেবল 2 এবং 3"
+    },
+    "answer": "A",
+    "explanation": "তিনটিই সঠিক: নিজে কাজ করলে মুখ্য কর্তা; কর্মবাচ্যে কর্তায় 'দ্বারা/কর্তৃক' যুক্ত হয়ে তৃতীয়ার রূপ নেয়; বাচ্য বদলালেও আসল কর্তা একই থাকে।"
+   },
+   "english": {
+    "question": "Which of the following statements is true regarding the various forms of the nominative case (Kartri Karok) and the impact of voice changes in Bengali grammar?\n1. When the principal subject performs the action directly, it is called the primary subject (Mukhya Korta).\n2. In passive voice, the subject sometimes takes a postposition reflecting a third-case inflection.\n3. Even if the voice changes, the actual doer of the action in the core context remains unchanged.\nSelect the correct option:",
+    "options": {
+     "A": "1, 2 and 3",
+     "B": "1 and 2 only",
+     "C": "1 and 3 only",
+     "D": "2 and 3 only"
+    },
+    "answer": "A",
+    "explanation": "All three are correct: the doer who acts directly is the main subject; in passive voice the subject takes 'dwara/kartrik' (third inflection); the real doer does not change with voice."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 17,
+  "k": "B3418",
+  "fields": {
+   "bengali": {
+    "question": "কারক নির্ণয় প্রক্রিয়ার গোয়েন্দা পদ্ধতি বা কৌশল সম্পর্কে নিচের কোন বা কোনগুলি সঠিক?\n1. বাক্যস্থিত ক্রিয়াপদকে নির্দিষ্ট প্রশ্ন করে কারক নির্ণয় করা হয় (যেমন: কে? কাকে? কী দিয়ে? কোথায়?)।\n2. 'সূর্য' যেমন সৌরজগতের কেন্দ্র এবং গ্রহগুলি তার চারপাশে ঘোরে, তেমনই বাক্যের 'ক্রিয়া' হলো কেন্দ্রবিন্দু এবং কারকগুলি তার সাথে সম্পর্কিত নামপদ।\n3. কারক নির্ণয়ের সময় প্রথমে ক্রিয়াপদকে চিহ্নিত করা অত্যন্ত আবশ্যিক।\nনিচের বিকল্পগুলি থেকে সঠিক উত্তরটি বেছে নিন:",
+    "options": {
+     "A": "1, 2 এবং 3 তিনটিই",
+     "B": "কেবল 1 এবং 2",
+     "C": "কেবল 1 এবং 3",
+     "D": "কেবল 2 এবং 3"
+    },
+    "answer": "A",
+    "explanation": "তিনটিই সঠিক: ক্রিয়াকে কে/কাকে/কী দিয়ে/কোথায় প্রশ্ন করে কারক নির্ণয় হয়; ক্রিয়াই বাক্যের কেন্দ্র; তাই আগে ক্রিয়াপদ চিহ্নিত করতে হয়।"
+   },
+   "english": {
+    "question": "Which of the following statements regarding the detective method or technique of identifying Karoks is correct?\n1. Karoks are identified by questioning the verb in the sentence with specific interrogatives (e.g., who? whom? with what? where?).\n2. Just like the 'Sun' is the center of the solar system with planets revolving around it, the 'Verb' is the focal point of a sentence with Karoks acting as connected nominals.\n3. Identifying the verb first is absolutely essential when determining Karoks.\nChoose the correct option:",
+    "options": {
+     "A": "1, 2 and 3",
+     "B": "1 and 2 only",
+     "C": "1 and 3 only",
+     "D": "2 and 3 only"
+    },
+    "answer": "A",
+    "explanation": "All three are correct: the karak is found by asking the verb who/whom/with what/where; the verb is the centre of the sentence; so the verb must be found first."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 18,
+  "k": "B3419",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলির মধ্যে কোনটিতে 'অপাদান কারক' এবং 'অধিকরণ কারক'-এর পার্থক্য সবচেয়ে স্পষ্ট?\n1. 'গাছ থেকে ফল পড়ে' — এটি অপাদান কারক কারণ এখানে ফল গাছ থেকে বিচ্ছিন্ন বা দূরে সরে যাচ্ছে।\n2. 'গাছে ফল ধরেছে' — এটি অধিকরণ কারক কারণ এখানে ফল গাছের গায়ে স্থিরভাবে অবস্থান করছে।\n3. 'পুকুরে মাছ আছে' — এটি অধিকরণ কারক।\nনিচের বিকল্পগুলি থেকে সঠিক উত্তরটি নির্বাচন করুন:",
+    "options": {
+     "A": "1, 2 এবং 3 তিনটিই",
+     "B": "কেবল 1 এবং 2",
+     "C": "কেবল 2 এবং 3",
+     "D": "কেবল 1 এবং 3"
+    },
+    "answer": "A",
+    "explanation": "তিনটিই সঠিক: 'গাছ থেকে' (বিচ্যুতি) অপাদান; 'গাছে' ও 'পুকুরে' (অবস্থান) অধিকরণ।"
+   },
+   "english": {
+    "question": "In which of the following sentences is the distinction between 'Ablative case (Opadan Karok)' and 'Locative case (Adhikoron Karok)' most clearly demonstrated?\n1. 'Fruit falls from the tree' — this is Opadan Karok because the fruit separates/moves away from the tree.\n2. 'Fruit has grown on the tree' — this is Adhikoron Karok because the fruit is statically positioned on the tree.\n3. 'Fish exist in the pond' — this is Adhikoron Karok.\nSelect the correct option from below:",
+    "options": {
+     "A": "1, 2 and 3",
+     "B": "1 and 2 only",
+     "C": "2 and 3 only",
+     "D": "1 and 3 only"
+    },
+    "answer": "A",
+    "explanation": "All three are correct: 'gachh theke' (separation) is ablative; 'gachhe' and 'pukure' (place) are locative."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "pos": 19,
+  "k": "B3420",
+  "fields": {
+   "bengali": {
+    "question": "বাংলা ব্যাকরণের কারক অধ্যায় সম্পর্কে নিচের কোন সিদ্ধান্তগুলি চূড়ান্তভাবে সত্য?\n1. কারক হলো বাক্যস্থিত ক্রিয়াপদের সাথে অন্যান্য নামপদের সম্পর্ক।\n2. কারক মূলত ছয় প্রকার — কর্তৃ, কর্ম, করণ, সম্প্রদান, অপাদান ও অধিকরণ।\n3. সম্বন্ধ পদের সাথে ক্রিয়ার সরাসরি কোনো অন্বয় না থাকায় তা ব্যাকরণগতভাবে কোনো কারক পদ নয়।\nনিচের বিকল্পগুলি থেকে সঠিক উত্তরটি বেছে নিন:",
+    "options": {
+     "A": "1, 2 এবং 3 তিনটিই",
+     "B": "কেবল 1 এবং 2",
+     "C": "কেবল 2 এবং 3",
+     "D": "কেবল 1 এবং 3"
+    },
+    "answer": "A",
+    "explanation": "তিনটিই সঠিক: ক্রিয়ার সঙ্গে নামপদের সম্পর্কই কারক; কারক ছয় প্রকার; সম্বন্ধ পদ কারক নয়।"
+   },
+   "english": {
+    "question": "Which of the following conclusions regarding the chapter on Karok in Bengali grammar are definitively true?\n1. Karok is the relationship between the finite verb and other nominal terms in a sentence.\n2. Karoks are fundamentally of six types — Kartri, Korma, Karan, Somprodan, Opadan, and Adhikoron.\n3. Since a genitive relation lacks a direct link with the verb, it is grammatically not a Karok.\nChoose the correct option:",
+    "options": {
+     "A": "1, 2 and 3",
+     "B": "1 and 2 only",
+     "C": "2 and 3 only",
+     "D": "1 and 3 only"
+    },
+    "answer": "A",
+    "explanation": "All three are correct: karak is the relation of nouns with the verb; there are six karaks; the genitive is not a karak."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "439c4f9d-79fc-4ea5-aaee-a2b436f2886c",
+  "pos": 0,
+  "k": "B3460",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলির পরিপ্রেক্ষিতে সঠিক সমাস নির্ণয় সংক্রান্ত বিবৃতিগুলি বিবেচনা করুন:\n1. 'মা-বাবা' শব্দটির ব্যাসবাক্য 'মা ও বাবা' এবং এটি দ্বন্দ্ব সমাস।\n2. 'অহিনকুল' শব্দটিতে বিরোধার্থক সম্পর্ক প্রকাশ পাওয়ায় এটি নিত্য দ্বন্দ্ব সমাসের অন্তর্ভুক্ত হয়।\nউপরে প্রদত্ত বিবৃতিগুলির মধ্যে কোনটি/কোনগুলি সঠিক?",
+    "options": {
+     "A": "কেবল 2 (2 only)",
+     "B": "কেবল 1 (1 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "1 বা 2 কোনোটিই নয় (Neither 1 nor 2)"
+    },
+    "answer": "B",
+    "explanation": "বিবৃতি 1 সঠিক: 'মা-বাবা' = মা ও বাবা — দ্বন্দ্ব সমাস। বিবৃতি 2 ভুল: 'অহিনকুল' (অহি ও নকুল) বিরোধার্থক দ্বন্দ্ব সমাস, নিত্য সমাস নয়।"
+   },
+   "english": {
+    "question": "Consider the following statements regarding Bengali compound words (Somas):\n1. The word 'Ma-baba' has the expansion 'Ma o baba' and is a Dwandwa compound.\n2. The word 'Ahinikul' belongs to Nitya Somas because it expresses an adversarial relationship.\nWhich of the statements given above is/are correct?",
+    "options": {
+     "A": "2 only",
+     "B": "1 only",
+     "C": "Both 1 and 2",
+     "D": "Neither 1 nor 2"
+    },
+    "answer": "B",
+    "explanation": "Statement 1 is correct: 'ma-baba' = ma o baba is a Dwandwa compound. Statement 2 is wrong: 'ahinakul' (ahi o nakul) is a Dwandwa of opposites, not a Nitya compound."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "439c4f9d-79fc-4ea5-aaee-a2b436f2886c",
+  "pos": 14,
+  "k": "B3474",
+  "fields": {
+   "bengali": {
+    "question": "নিচের কোন সমস্তপদটি 'সমানাধিকরণ বহুব্রীহি' সমাসের সঠিক উদাহরণ?",
+    "options": {
+     "A": "নিষ্ফল (Nishphala)",
+     "B": "দুর্গন্ধ (Durgandha)",
+     "C": "চিরকুমার (Chirakumara)",
+     "D": "নীলকণ্ঠ (Nilakantha)"
+    },
+    "answer": "D",
+    "explanation": "'নীলকণ্ঠ' = নীল কণ্ঠ যার — পূর্বপদ বিশেষণ ও পরপদ বিশেষ্য, তাই সমানাধিকরণ বহুব্রীহি। 'নিষ্ফল' নঞ বহুব্রীহি, 'দুর্গন্ধ' ও 'চিরকুমার' কর্মধারয়।"
+   },
+   "english": {
+    "question": "Which of the following compound words is a correct example of 'Samanadhikarana Bahuvrihi' Somas?",
+    "options": {
+     "A": "Nishphala",
+     "B": "Durgandha",
+     "C": "Chirakumara",
+     "D": "Nilakantha"
+    },
+    "answer": "D",
+    "explanation": "'Nilakantha' = one whose throat is blue: the first part is an adjective and the second a noun, so it is Samanadhikarana Bahuvrihi. 'Nishphala' is a negative Bahuvrihi; 'durgandha' and 'chirakumar' are Karmadharaya."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "439c4f9d-79fc-4ea5-aaee-a2b436f2886c",
+  "pos": 19,
+  "k": "B3479",
+  "fields": {
+   "bengali": {
+    "question": "বাক্য ও সমাস নির্ণয়ের জটিলতা সংক্রান্ত নিচের বিবৃতিগুলি বিবেচনা করুন:\n1. 'বিলাতফেরত' সমস্তপদটি অপাদান বা পঞ্চমী তৎপুরুষ সমাসের উদাহরণ (বিলাত হইতে ফেরত)।\n2. 'দোলনা' শব্দটির ব্যাসবাক্য 'দোলক না যে' বা সমার্থক গঠনে নঞ তৎপুরুষের আওতায় পড়ে।\nউপরে প্রদত্ত বিবৃতিগুলির মধ্যে কোনটি/কোনগুলি সঠিক?",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "1 বা 2 কোনোটিই নয় (Neither 1 nor 2)"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 সঠিক: 'বিলাতফেরত' = বিলাত থেকে ফেরত — পঞ্চমী (অপাদান) তৎপুরুষ। বিবৃতি 2 ভুল: 'দোলনা' (দোল + না প্রত্যয়) কোনো সমাস নয়।"
+   },
+   "english": {
+    "question": "Consider the following statements regarding sentence expansion and Somas determination complexity:\n1. The compound 'Bilatferot' is an example of Panchami/Apadana Tatpurusha (Bilat hoite ferot).\n2. The word 'Dolna' falls under contextual root/Nan formations based on traditional structural analysis.\nWhich of the statements given above is/are correct?",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "Neither 1 nor 2"
+    },
+    "answer": "A",
+    "explanation": "Statement 1 is correct: 'bilatpherat' = returned from England, an ablative Tatpurusha. Statement 2 is wrong: 'dolna' (dol + suffix -na) is not a compound at all."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "pos": 4,
+  "k": "B3524",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলির মধ্যে কোনটিতে কর্মবাচ্যের সঠিক রূপান্তর লক্ষ করা যায় যেখানে কর্তায় 'কর্তৃক' অনুসর্গযুক্ত হয়েছে?",
+    "options": {
+     "A": "শিক্ষক মহাশয়ের দ্বারা ছাত্ররা পঠিত হইতেছে।",
+     "B": "শিক্ষকের দ্বারা ব্যাকরণ পড়ানো হয়।",
+     "C": "ছাত্রদের দ্বারা মাঠে ফুটবল খেলা হয়।",
+     "D": "পিতা কর্তৃক পুত্র তিরস্কৃত হইল।"
+    },
+    "answer": "D",
+    "explanation": "'পিতা কর্তৃক পুত্র তিরস্কৃত হইল' — কর্মবাচ্যে কর্তায় 'কর্তৃক' অনুসর্গ। বাকিগুলিতে 'দ্বারা' ব্যবহৃত হয়েছে।"
+   },
+   "english": {
+    "question": "Among the following sentences, which one exhibits the correct transformation into passive voice using the postposition indicating agency?",
+    "options": {
+     "A": "Students are being taught by the respected teacher.",
+     "B": "Grammar is taught by the teacher.",
+     "C": "Football is played on the field by the students (dwara).",
+     "D": "The son was rebuked by the father."
+    },
+    "answer": "D",
+    "explanation": "'Pita kartrik putra tiraskrita hoilo' uses the agent postposition 'kartrik'. The other options use 'dwara'."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "pos": 5,
+  "k": "B3525",
+  "fields": {
+   "bengali": {
+    "question": "বাচ্য পরিবর্তনের ক্ষেত্রে নিচের কোন রূপান্তরটি ব্যাকরণগতভাবে সঠিক বা গ্রহণযোগ্য নয়?",
+    "options": {
+     "A": "কর্তৃবাচ্য: 'সে গান গাইছে' $\\to$ কর্মবাচ্য: 'তার দ্বারা গান গাওয়া হচ্ছে'",
+     "B": "কর্তৃবাচ্য: 'আমি বই পড়ছি' $\\to$ কর্মবাচ্য: 'আমার দ্বারা বই পড়া হচ্ছে'",
+     "C": "কর্তৃবাচ্য: 'আমরা মাঠে ফুটবল খেলি' $\\to$ কর্মবাচ্য: 'আমাদের দ্বারা মাঠে ফুটবল খেলা হয়'",
+     "D": "কর্তৃবাচ্য: 'সকালে শিশির পড়ে' $\\to$ কর্মবাচ্য: 'সকালে শিশির দ্বারা পড়া হয়'"
+    },
+    "answer": "D",
+    "explanation": "'পড়া' এখানে অকর্মক ক্রিয়া (শিশির পড়ে), তাই কর্মবাচ্য হয় না; 'শিশির দ্বারা পড়া হয়' অশুদ্ধ। বাকি তিনটি সকর্মক ক্রিয়ার শুদ্ধ কর্মবাচ্য।"
+   },
+   "english": {
+    "question": "Which of the following transformations in terms of voice change is grammatically incorrect or unacceptable?",
+    "options": {
+     "A": "Active: 'He is singing a song' $\\to$ Passive: 'A song is being sung by him'",
+     "B": "Active: 'I am reading a book' $\\to$ Passive: 'A book is being read by me'",
+     "C": "Active: 'We play football in the field' $\\to$ Passive: 'Football is played in the field by us'",
+     "D": "Active: 'Dew falls in the morning' $\\to$ Passive: 'Morning is fallen by dew'"
+    },
+    "answer": "D",
+    "explanation": "'Pora' (to fall) here is intransitive, so it has no passive; 'shishir dwara pora hoy' is wrong. The other three are correct passives of transitive verbs."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "pos": 13,
+  "k": "B3533",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলির বাচ্য পরিবর্তন লক্ষ্য করুন:\nকর্তৃবাচ্য: 'পুলিশ চোরটিকে ধরেছে' $\\to$ কর্মবাচ্য: 'পুলিশ কর্তৃক চোর ধরা হয়েছে'।\nএই রূপান্তরে কর্মপদ 'চোরটিকে'-র ক্ষেত্রে কী পরিবর্তন ঘটেছে?",
+    "options": {
+     "A": "কর্মপদটি দ্বিতীয় বিভক্তি হারিয়ে প্রথমা বা শূন্য বিভক্তি লাভ করেছে।",
+     "B": "কর্মপদটি সম্পূর্ণভাবে বিলুপ্ত হয়েছে।",
+     "C": "কর্মপদটি ষষ্ঠী বিভক্তি গ্রহণ করেছে।",
+     "D": "কর্মপদটি সম্বোধন পদে পরিণত হয়েছে।"
+    },
+    "answer": "A",
+    "explanation": "কর্মবাচ্যে কর্ম প্রধান হয়ে প্রথমা (শূন্য) বিভক্তি পায়: 'চোরটিকে' (দ্বিতীয়া) → 'চোর' (প্রথমা)।"
+   },
+   "english": {
+    "question": "Observe the voice transformation:\nActive: 'Police caught the thief' $\\to$ Passive: 'The thief has been caught by the police'.\nWhat change has occurred to the object in this transformation?",
+    "options": {
+     "A": "The object has lost its secondary case marker and taken the nominative or zero case.",
+     "B": "The object has been completely deleted.",
+     "C": "The object has taken the genitive case marker.",
+     "D": "The object has transformed into a vocative address."
+    },
+    "answer": "A",
+    "explanation": "In passive voice the object becomes the main word and takes the first (zero) inflection: 'chortike' (second) becomes 'chor' (first)."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "pos": 16,
+  "k": "B3536",
+  "fields": {
+   "bengali": {
+    "question": "নিচের কোন উদাহরণটিতে কর্তৃবাচ্য থেকে কর্মবাচ্যে রূপান্তরের সময় 'কর্তা' অনুক্ত বা উহ্য রাখা হয়েছে?",
+    "options": {
+     "A": "টাকাটি চুরি গিয়েছে।",
+     "B": "ছাত্রদের দ্বারা পাঠ সমাপ্ত হলো।",
+     "C": "রবীন্দ্রনাথ কর্তৃক গীতাঞ্জলি অনূদিত হয়েছে।",
+     "D": "পিতা কর্তৃক পুত্র শাসিত হয়।"
+    },
+    "answer": "A",
+    "explanation": "'টাকাটি চুরি গিয়েছে' — কে চুরি করেছে তা বলা নেই, অর্থাৎ কর্তা উহ্য। বাকি তিনটিতে কর্তা (ছাত্রদের দ্বারা, রবীন্দ্রনাথ কর্তৃক, পিতা কর্তৃক) উল্লেখ আছে।"
+   },
+   "english": {
+    "question": "In which of the following examples is the subject omitted or unexpressed during the conversion from active to passive voice?",
+    "options": {
+     "A": "The money has been stolen.",
+     "B": "The lesson was completed by the students.",
+     "C": "Gitanjali was translated by Rabindranath.",
+     "D": "The son is disciplined by the father."
+    },
+    "answer": "A",
+    "explanation": "'Takati churi giyechhe' does not say who stole it, so the agent is omitted. The other three name the agent."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "pos": 17,
+  "k": "B3537",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্যগুলির মধ্যে কোনটি শুদ্ধ ভাববাচ্যের বাক্য হিসেবে চিহ্নিত হবে?",
+    "options": {
+     "A": "আমার দ্বারা চিঠি লেখা হলো।",
+     "B": "তার দ্বারা গান গাওয়া হলো।",
+     "C": "এখন ঘুমাতে যাওয়া যাক।",
+     "D": "ভাত খাওয়া হলো।"
+    },
+    "answer": "C",
+    "explanation": "'এখন ঘুমাতে যাওয়া যাক' — কর্তা বা কর্ম নেই, ক্রিয়ার ভাবটিই প্রধান, তাই ভাববাচ্য। বাকি তিনটিতে কর্ম (চিঠি, গান, ভাত) প্রধান, তাই কর্মবাচ্য।"
+   },
+   "english": {
+    "question": "Which of the following sentences will be identified as a correct sentence in impersonal voice?",
+    "options": {
+     "A": "A letter was written by me.",
+     "B": "A song was sung by him.",
+     "C": "Let us go to sleep now.",
+     "D": "Rice was eaten."
+    },
+    "answer": "C",
+    "explanation": "'Ekhon ghumate jaoa jak' has neither agent nor object; the action itself is main, so it is impersonal voice. The other three make the object main, so they are passive."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "pos": 18,
+  "k": "B3538",
+  "fields": {
+   "bengali": {
+    "question": "নিচের কোন ক্ষেত্রে বাক্যের বাচ্য পরিবর্তনের ব্যাকরণগত নিয়ম লঙ্ঘিত হয়েছে বলে গণ্য করা হবে?",
+    "options": {
+     "A": "অকর্মক ক্রিয়াকে কর্মবাচ্যে রূপান্তর করার চেষ্টা করা।",
+     "B": "কর্মবাচ্যের কর্তায় 'দ্বারা' বা 'কর্তৃক' অনুসর্গ যুক্ত করা।",
+     "C": "কর্মবাচ্যের কর্মকে প্রথমা বিভক্তিতে আনা।",
+     "D": "ভাববাচ্যে অকর্মক ক্রিয়া ব্যবহার করা।"
+    },
+    "answer": "A",
+    "explanation": "অকর্মক ক্রিয়ার কর্ম নেই, তাই তার কর্মবাচ্য হয় না — এটিই নিয়ম লঙ্ঘন। কর্মবাচ্যের কর্তায় 'দ্বারা/কর্তৃক', কর্মবাচ্যে কর্মের প্রথমা বিভক্তি, আর ভাববাচ্যে অকর্মক ক্রিয়া — সবই স্বাভাবিক।"
+   },
+   "english": {
+    "question": "In which of the following scenarios would the grammatical rule of voice change be considered violated?",
+    "options": {
+     "A": "Attempting to convert an intransitive verb into passive voice.",
+     "B": "Adding 'dwara' or 'kartrik' to the agent in passive voice.",
+     "C": "Bringing the object of passive voice into the nominative case.",
+     "D": "Using an intransitive verb in impersonal voice."
+    },
+    "answer": "A",
+    "explanation": "An intransitive verb has no object, so it cannot have a passive: that breaks the rule. 'Dwara/kartrik' with the agent in passive, the first inflection for the object in passive, and an intransitive verb in impersonal voice are all normal."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "pos": 19,
+  "k": "B3539",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বিবৃতিগুলো বিবেচনা করুন:\n1. বাচ্য পরিবর্তন করলে বাক্যের গঠনগত রূপ বদলালেও তার মূল অর্থ বা সত্যতা অপরিবর্তিত থাকে।\n2. কর্মবাচ্যের ক্রিয়াপদ সবসময় যৌগিক ক্রিয়া বা সংযোগমূলক ক্রিয়ার রূপ নেয়।\nউপরে প্রদত্ত বিবৃতিগুলির মধ্যে কোনটি সঠিক?",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "1 বা 2 কোনোটিই নয় (Neither 1 nor 2)"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 সঠিক: বাচ্য বদলালে গঠন বদলায়, অর্থ একই থাকে। বিবৃতি 2 ভুল: কর্মবাচ্যের ক্রিয়া সবসময় যৌগিক হয় না, যেমন 'টাকাটি চুরি গিয়েছে'।"
+   },
+   "english": {
+    "question": "Consider the following statements:\n1. Changing the voice alters the structural form of the sentence, but its core meaning or truth value remains unchanged.\n2. The verb form in passive voice always takes the form of a compound verb or connective verbal construction.\nWhich of the statements given above is correct?",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "Neither 1 nor 2"
+    },
+    "answer": "A",
+    "explanation": "Statement 1 is correct: changing the voice changes the form, not the meaning. Statement 2 is wrong: a passive verb is not always compound, e.g. 'takati churi giyechhe'."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "a2e10375-5a25-493b-979b-4daf10a76340",
+  "pos": 1,
+  "k": "B3581",
+  "fields": {
+   "bengali": {
+    "question": "বাংলা ব্যাকরণে 'অঙ্গ-প্রত্যঙ্গ সম্পর্কিত' বাগধারার সঠিক জোড়টি নির্বাচন করুন:\n1. নাক কাটা যাওয়া (অপমানিত হওয়া)\n2. অমাবস্যার চাঁদ (দুর্লভ বস্তু)",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "কোনটিই নয় (None of these)"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 সঠিক: 'নাক কাটা যাওয়া' (অপমানিত হওয়া) — নাক অঙ্গ-সম্পর্কিত বাগধারা। বিবৃতি 2 ভুল: 'অমাবস্যার চাঁদ' (দুর্লভ বস্তু) অঙ্গ-সম্পর্কিত নয়।"
+   },
+   "english": {
+    "question": "Select the correct pair of idioms related to 'Body Parts' in Bengali grammar:\n1. Nak kata jaoa (To be disgraced)\n2. Amabasyar chand (A rare thing)",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "None of these"
+    },
+    "answer": "A",
+    "explanation": "Statement 1 is correct: 'nak kata jaoa' (to be disgraced) is a body-part idiom. Statement 2 is wrong: 'amabasyar chand' (a rare thing) is not about a body part."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "a2e10375-5a25-493b-979b-4daf10a76340",
+  "pos": 4,
+  "k": "B3584",
+  "fields": {
+   "bengali": {
+    "question": "পশু-পাখি সম্পর্কিত বাগধারার সঠিক রূপ ও অর্থ কোনটি?\n1. কুমিরের কান্না (মায়াকান্না)\n2. ব্যাঙের সর্দি (অসম্ভব ঘটনা)",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "কোনটিই নয় (None of these)"
+    },
+    "answer": "C",
+    "explanation": "দুটিই সঠিক: 'কুমিরের কান্না' — মায়াকান্না; 'ব্যাঙের সর্দি' — অসম্ভব ঘটনা।"
+   },
+   "english": {
+    "question": "Which of the following animal-related idioms has the correct form and meaning?\n1. Kumirer kanna (False tears)\n2. Byanger sardi (An impossible thing)",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "None of these"
+    },
+    "answer": "C",
+    "explanation": "Both are correct: 'kumirer kanna' means false tears; 'byanger sardi' means an impossible thing."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "a2e10375-5a25-493b-979b-4daf10a76340",
+  "pos": 15,
+  "k": "B3595",
+  "fields": {
+   "bengali": {
+    "question": "নিচের প্রবাদগুলির অর্থ বিবেচনা করুন। কোনটির/কোনগুলির অর্থ সঠিক দেওয়া আছে?\n1. দশের লাঠি একের বোঝা (সবার সহযোগিতায় কঠিন কাজ সহজ হয়)\n2. যত গর্জে তত বর্ষে না (গর্জন সার)",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "কোনটিই নয় (None of these)"
+    },
+    "answer": "C",
+    "explanation": "দুটি অর্থই সঠিক: 'দশের লাঠি একের বোঝা' — সবাই মিলে করলে কঠিন কাজ সহজ হয়; 'যত গর্জে তত বর্ষে না' — যে বেশি আস্ফালন করে, সে কাজে তত করে না।"
+   },
+   "english": {
+    "question": "Consider the meanings given for these proverbs. Which is/are correct?\n1. Dosher lathi eker bojha (Many hands make light work / collective effort)\n2. Joto gorje toto borshe na (Barking dogs seldom bite / empty vessels make much noise)",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "None of these"
+    },
+    "answer": "C",
+    "explanation": "Both meanings are correct: 'dosher lathi eker bojha' means hard work becomes easy when many share it; 'joto gorje toto borshe na' means those who boast most do the least."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "a2e10375-5a25-493b-979b-4daf10a76340",
+  "pos": 18,
+  "k": "B3598",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাগধারাগুলির অর্থ বিবেচনা করুন। কোনটির/কোনগুলির অর্থ সঠিক দেওয়া আছে?\n1. অহি-নকুল সম্পর্ক (ঘোর শত্রুতা)\n2. লেজে গোবরে অবস্থা (বিপদ বা পণ্ড হওয়া)",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "কোনটিই নয় (None of these)"
+    },
+    "answer": "C",
+    "explanation": "দুটি অর্থই সঠিক: 'অহি-নকুল সম্পর্ক' — ঘোর শত্রুতা; 'লেজে গোবরে অবস্থা' — নাজেহাল বা বিপর্যস্ত অবস্থা।"
+   },
+   "english": {
+    "question": "Consider the meanings given for these idioms. Which is/are correct?\n1. Ohi-nakul somporko (Bitter enmity)\n2. Leje gobore obostha (A total mess or complicated predicament)",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "None of these"
+    },
+    "answer": "C",
+    "explanation": "Both meanings are correct: 'ohi-nakul somporko' means bitter enmity; 'leje gobore obostha' means a total mess."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "13f3fe55-7760-4ec6-8e21-6af8cac37a64",
+  "pos": 0,
+  "k": "B3600",
+  "fields": {
+   "bengali": {
+    "question": "নিচের এক কথায় প্রকাশগুলি বিবেচনা করুন:\n1. যা নিবারণ করা যায় না - অনিবার্য\n2. যা সহজে লঙ্ঘন করা যায় না - দুর্লঙ্ঘ্য\n3. যা পূর্বে কখনো দেখা যায়নি - অদৃষ্টপূর্ব\nউপরে কোন বাক্য সংকোচনটি/কোনগুলি সঠিক?",
+    "options": {
+     "A": "কেবল 1 ও 2 (Only 1 and 2)",
+     "B": "কেবল 2 ও 3 (Only 2 and 3)",
+     "C": "1, 2 এবং 3 (1, 2 and 3)",
+     "D": "কেবল 1 ও 3 (Only 1 and 3)"
+    },
+    "answer": "C",
+    "explanation": "তিনটিই সঠিক: যা নিবারণ করা যায় না — অনিবার্য; যা সহজে লঙ্ঘন করা যায় না — দুর্লঙ্ঘ্য; যা আগে দেখা যায়নি — অদৃষ্টপূর্ব।"
+   },
+   "english": {
+    "question": "Consider the following one-word substitutions:\n1. That which cannot be prevented - Anibarja\n2. That which cannot be easily transgressed - Durlanghya\n3. That which was never seen before - Adrishtapurva\nWhich of the above word substitutions is/are correct?",
+    "options": {
+     "A": "Only 1 and 2",
+     "B": "Only 2 and 3",
+     "C": "1, 2 and 3",
+     "D": "Only 1 and 3"
+    },
+    "answer": "C",
+    "explanation": "All three are correct: anibarja, durlanghya and adrishtapurva."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "13f3fe55-7760-4ec6-8e21-6af8cac37a64",
+  "pos": 10,
+  "k": "B3610",
+  "fields": {
+   "bengali": {
+    "question": "'যার কোনো শত্রু জন্মায়নি' — এক কথায় কী বলে?",
+    "options": {
+     "A": "অজাতশত্রু",
+     "B": "শত্রুঘ্ন",
+     "C": "অরিন্দম",
+     "D": "মিত্রহীন"
+    },
+    "answer": "A",
+    "explanation": "যার কোনো শত্রু জন্মায়নি — অজাতশত্রু। 'শত্রুঘ্ন' = শত্রুকে যে বধ করে, 'অরিন্দম' = শত্রুকে যে দমন করে।"
+   },
+   "english": {
+    "question": "What is the one-word substitution for 'one who has no enemy'?",
+    "options": {
+     "A": "Ajatashatru",
+     "B": "Shatrughna",
+     "C": "Arindam",
+     "D": "Mitrahin"
+    },
+    "answer": "A",
+    "explanation": "One who has no enemy at all is 'ajatashatru'. 'Shatrughna' kills enemies and 'arindam' subdues enemies."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "13f3fe55-7760-4ec6-8e21-6af8cac37a64",
+  "pos": 15,
+  "k": "B3615",
+  "fields": {
+   "bengali": {
+    "question": "নিচের কোন সমোচ্চারিত ভিন্নার্থক শব্দজোড়ের অর্থ ভুলভাবে দেওয়া আছে?",
+    "options": {
+     "A": "দিন (দিবস) — দীন (দরিদ্র)",
+     "B": "শাড়ি (পরিধেয় বস্ত্র) — সারি (শ্রেণি)",
+     "C": "বিষ (গরল) — বিশ (কুড়ি)",
+     "D": "দীপ (দ্বীপ, জলবেষ্টিত ভূমি) — দ্বীপ (প্রদীপ)"
+    },
+    "answer": "D",
+    "explanation": "'দীপ' মানে প্রদীপ, 'দ্বীপ' মানে জলবেষ্টিত স্থলভাগ — বিকল্প D-তে অর্থ দুটি উল্টো দেওয়া আছে। বাকি তিনটির অর্থ সঠিক।"
+   },
+   "english": {
+    "question": "In which homophone pair are the meanings given wrongly?",
+    "options": {
+     "A": "Din (day) — Deen (poor)",
+     "B": "Shari (sari, garment) — Sari (row)",
+     "C": "Bish (poison) — Bish (twenty)",
+     "D": "Deep (island) — Dweep (lamp)"
+    },
+    "answer": "D",
+    "explanation": "'Deep' means a lamp and 'dweep' means an island; option D swaps them. The other three are correct."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "e945ffeb-797a-4904-99ff-482c1280d510",
+  "pos": 1,
+  "k": "B3693",
+  "fields": {
+   "bengali": {
+    "question": "একটি আদর্শ সুষম থালায় (Balanced Plate) বিভিন্ন খাদ্য গ্রুপের অনুপাত সম্পর্কে নিচের কোন তথ্যটি সঠিক?",
+    "options": {
+     "A": "অর্ধেক অংশ শস্যদানা, এক-চতুর্থাংশ ডাল ও প্রোটিন জাতীয় খাদ্য, আর বাকি অংশ শাকসবজি ও ফল",
+     "B": "অর্ধেক অংশ শাকসবজি ও ফল, এক-চতুর্থাংশ শস্যদানা এবং বাকি অংশ ডাল বা প্রোটিন",
+     "C": "সম্পূর্ণ থালার দুই-তৃতীয়াংশ ডাল এবং বাকি অংশ তেল, চর্বি ও চিনি",
+     "D": "সমস্ত খাদ্য গ্রুপ সমান অনুপাতে (প্রত্যেকটি 25% করে) ভাগ করা থাকে"
+    },
+    "answer": "B",
+    "explanation": "ICMR-NIN-এর 'My Plate for the Day' অনুযায়ী থালার প্রায় অর্ধেক শাকসবজি ও ফল, প্রায় এক-চতুর্থাংশ শস্যদানা, আর বাকি অংশ ডাল/প্রোটিন জাতীয় খাদ্য।"
+   },
+   "english": {
+    "question": "Which of the following describes the correct proportion of various food groups in a standard balanced plate?",
+    "options": {
+     "A": "Half the portion is cereals, one-fourth is pulses and protein-rich food, and the remaining portion is vegetables and fruits",
+     "B": "Half the portion is vegetables and fruits, one-fourth is cereals, and the remaining is pulses or protein",
+     "C": "Two-thirds of the total plate is pulses and the remaining is fats, oils, and sugars",
+     "D": "All food groups are divided in equal proportions (25% each)"
+    },
+    "answer": "B",
+    "explanation": "Per ICMR-NIN's 'My Plate for the Day', about half the plate is vegetables and fruits, about a quarter cereals, and the rest pulses/protein foods."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "8122739b-4325-4700-8bb7-a7baf6caabd7",
+  "pos": 4,
+  "k": "B3812",
+  "fields": {
+   "bengali": {
+    "question": "নারীর স্বাস্থ্য ও মাতৃমৃত্যু হার (MMR) পরিমাপের ক্ষেত্রে নমুনা নিবন্ধন ব্যবস্থা (SRS)-এর 2018–20 সালের তথ্য অনুযায়ী ভারতের মাতৃমৃত্যু হার কত ছিল?",
+    "options": {
+     "A": "প্রতি 1 লক্ষ জীবিত জন্মে প্রায় 97 জন",
+     "B": "প্রতি 1 লক্ষ জীবিত জন্মে প্রায় 130 জন",
+     "C": "প্রতি 1 লক্ষ জীবিত জন্মে প্রায় 150 জন",
+     "D": "প্রতি 1 লক্ষ জীবিত জন্মে প্রায় 200 জন"
+    },
+    "answer": "A",
+    "explanation": "SRS 2018–20 অনুযায়ী ভারতের মাতৃমৃত্যু হার (MMR) প্রতি 1 লক্ষ জীবিত জন্মে 97।"
+   },
+   "english": {
+    "question": "According to recent Sample Registration System (SRS) data regarding women's health and Maternal Mortality Ratio (MMR), what was India's maternal mortality ratio for 2018–20?",
+    "options": {
+     "A": "Approximately 97 per 100,000 live births",
+     "B": "Approximately 130 per 100,000 live births",
+     "C": "Approximately 150 per 100,000 live births",
+     "D": "Approximately 200 per 100,000 live births"
+    },
+    "answer": "A",
+    "explanation": "As per SRS 2018–20, India's Maternal Mortality Ratio was 97 per 100,000 live births."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "e6e14ac7-628b-443f-b90f-e0b92c6339df",
+  "pos": 1,
+  "k": "B3829",
+  "fields": {
+   "bengali": {
+    "question": "পুষ্টি উপাদান থেকে প্রাপ্ত শক্তির মাত্রা (Calorie) সম্পর্কে নিচের কোন তথ্যটি সঠিক?",
+    "options": {
+     "A": "প্রতি গ্রাম প্রোটিন থেকে 9 কিলোক্যালরি (kcal) শক্তি পাওয়া যায়।",
+     "B": "প্রতি গ্রাম ফ্যাট থেকে 9 কিলোক্যালরি (kcal) শক্তি পাওয়া যায়।",
+     "C": "প্রতি গ্রাম কার্বোহাইড্রেট থেকে 9 কিলোক্যালরি (kcal) শক্তি পাওয়া যায়।",
+     "D": "প্রতি গ্রাম ফ্যাট থেকে 4 কিলোক্যালরি (kcal) শক্তি পাওয়া যায়।"
+    },
+    "answer": "B",
+    "explanation": "প্রতি গ্রাম ফ্যাট থেকে 9 kcal, প্রোটিন ও কার্বোহাইড্রেট থেকে 4 kcal শক্তি পাওয়া যায়।"
+   },
+   "english": {
+    "question": "Which of the following facts regarding the energy yield (calories) from nutrients is correct?",
+    "options": {
+     "A": "9 kcal of energy is obtained from every gram of protein.",
+     "B": "9 kcal of energy is obtained from every gram of fat.",
+     "C": "9 kcal of energy is obtained from every gram of carbohydrate.",
+     "D": "4 kcal of energy is obtained from every gram of fat."
+    },
+    "answer": "B",
+    "explanation": "Fat gives 9 kcal per gram; protein and carbohydrate give 4 kcal per gram."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "e6e14ac7-628b-443f-b90f-e0b92c6339df",
+  "pos": 2,
+  "k": "B3830",
+  "fields": {
+   "bengali": {
+    "question": "আইসিডিএস (ICDS) ও বর্তমান প্রশাসনিক কাঠামো সম্পর্কে নিচের কোনটি সঠিক?",
+    "options": {
+     "A": "মিনি-অঙ্গনওয়াড়ি কেন্দ্রে সাধারণ কেন্দ্রের তুলনায় একাধিক সহায়িকা কাজ করেন।",
+     "B": "আইসিডিএস প্রকল্প বর্তমানে কেন্দ্রীয় সরকারের মহিলা ও শিশু উন্নয়ন মন্ত্রকের আওতাধীন নয়।",
+     "C": "বর্তমান আইসিডিএস প্রকল্পটিকে মিশন পোষণ 2.0 (Mission Poshan 2.0) নামক ছাতা প্রকল্পের অধীনে আনা হয়েছে।",
+     "D": "সিডিপিও (CDPO) পদটি ব্লক স্তরের পরিবর্তে শুধুমাত্র রাজ্য স্তরের প্রশাসনিক কাজ পরিচালনা করে।"
+    },
+    "answer": "C",
+    "explanation": "অঙ্গনওয়াড়ি পরিষেবা (ICDS) এখন 'সক্ষম অঙ্গনওয়াড়ি ও মিশন পোষণ 2.0' ছাতা প্রকল্পের অধীনে, মহিলা ও শিশু উন্নয়ন মন্ত্রকের আওতায়। CDPO ব্লক স্তরে কাজ করেন।"
+   },
+   "english": {
+    "question": "Which of the following is correct regarding ICDS and the current administrative structure?",
+    "options": {
+     "A": "Mini-Anganwadi centers have multiple helpers compared to general centers.",
+     "B": "The ICDS project is currently not under the Ministry of Women and Child Development.",
+     "C": "The current ICDS project has been brought under the umbrella scheme named 'Mission Poshan 2.0'.",
+     "D": "The CDPO position operates exclusively at the state level instead of the block level."
+    },
+    "answer": "C",
+    "explanation": "Anganwadi services (ICDS) now come under the umbrella 'Saksham Anganwadi and Mission Poshan 2.0' of the Ministry of Women and Child Development. The CDPO works at block level."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "e6e14ac7-628b-443f-b90f-e0b92c6339df",
+  "pos": 3,
+  "k": "B3831",
+  "fields": {
+   "bengali": {
+    "question": "টিকাকরণ ও রোগ প্রতিরোধ সম্পর্কিত নিচের কোন তথ্যটি সঠিক?",
+    "options": {
+     "A": "পেন্টাভ্যালেন্ট টিকার মাধ্যমে মোট তিনটি মারাত্মক রোগের সুরক্ষা দেওয়া হয়।",
+     "B": "ডিপিটি (DPT)-এর দ্বিতীয় বুস্টার ডোজ 10 থেকে 12 বছর বয়সে প্রদান করা হয়।",
+     "C": "ভারত 2005 সালে আনুষ্ঠানিকভাবে পোলিও-মুক্ত (Polio-Free) দেশ হিসেবে ঘোষিত হয়।",
+     "D": "বিসিজি (BCG) টিকা যক্ষ্মা (Tuberculosis) রোগ প্রতিরোধ করতে ব্যবহৃত হয়।"
+    },
+    "answer": "D",
+    "explanation": "BCG টিকা যক্ষ্মা প্রতিরোধ করে। Pentavalent পাঁচটি রোগ থেকে রক্ষা করে, DPT-র দ্বিতীয় বুস্টার 5–6 বছরে দেওয়া হয়, আর ভারত 2014 সালে পোলিও-মুক্ত ঘোষিত হয়।"
+   },
+   "english": {
+    "question": "Which of the following facts regarding immunization and disease prevention is correct?",
+    "options": {
+     "A": "Pentavalent vaccine provides protection against a total of three fatal diseases.",
+     "B": "The second booster dose of DPT is administered at 10 to 12 years of age.",
+     "C": "India was officially declared a Polio-Free country in 2005.",
+     "D": "BCG vaccine is used to prevent Tuberculosis."
+    },
+    "answer": "D",
+    "explanation": "BCG prevents tuberculosis. Pentavalent protects against five diseases, the second DPT booster is given at 5–6 years, and India was declared polio-free in 2014."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "e6e14ac7-628b-443f-b90f-e0b92c6339df",
+  "pos": 16,
+  "k": "B3844",
+  "fields": {
+   "bengali": {
+    "question": "খাদ্য উপাদানের শতকরা হার এবং পুষ্টি গণনার ক্ষেত্রে নিচের কোনটি সঠিক?",
+    "options": {
+     "A": "200 গ্রাম খাদ্যে 10 শতাংশ প্রোটিন থাকলে তাতে মোট 10 গ্রাম প্রোটিন থাকে।",
+     "B": "50 গ্রাম খাদ্যে 20 শতাংশ প্রোটিন থাকলে তাতে মোট 5 গ্রাম প্রোটিন থাকে।",
+     "C": "300 গ্রাম খাদ্যে 5 শতাংশ প্রোটিন থাকলে তাতে মোট 10 গ্রাম প্রোটিন থাকে।",
+     "D": "100 গ্রাম খাদ্যে 8 শতাংশ প্রোটিন থাকলে তাতে মোট প্রোটিনের পরিমাণ 8 গ্রাম হয়।"
+    },
+    "answer": "D",
+    "explanation": "100 গ্রামের 8% = 8 গ্রাম, তাই D সঠিক। 200 গ্রামের 10% = 20 গ্রাম (10 নয়), 50 গ্রামের 20% = 10 গ্রাম, 300 গ্রামের 5% = 15 গ্রাম।"
+   },
+   "english": {
+    "question": "Which of the following is correct regarding food nutrient percentages and nutritional calculations?",
+    "options": {
+     "A": "If 200 grams of food contains 10% protein, the total protein is 10 grams.",
+     "B": "If 50 grams of food contains 20% protein, the total protein is 5 grams.",
+     "C": "If 300 grams of food contains 5% protein, the total protein is 10 grams.",
+     "D": "If 100 grams of food contains 8% protein, the total protein content is 8 grams."
+    },
+    "answer": "D",
+    "explanation": "8% of 100 g = 8 g, so D is correct. 10% of 200 g = 20 g (not 10), 20% of 50 g = 10 g, 5% of 300 g = 15 g."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "f023f7ab-7c81-47c8-b83f-056fe6f8fa66",
+  "pos": 11,
+  "k": "B3743",
+  "fields": {
+   "bengali": {
+    "question": "2011 সালের জনগণনা অনুযায়ী ভারতে সাধারণ লিঙ্গ অনুপাত (Sex Ratio)-এর জাতীয় গড় কত রেকর্ড করা হয়েছিল?",
+    "options": {
+     "A": "প্রতি 1000 পুরুষে 919 জন নারী (919 females per 1000 males)",
+     "B": "প্রতি 1000 পুরুষে 943 জন নারী (943 females per 1000 males)",
+     "C": "প্রতি 1000 পুরুষে 950 জন নারী (950 females per 1000 males)",
+     "D": "প্রতি 1000 পুরুষে 962 জন নারী (962 females per 1000 males)"
+    },
+    "answer": "B",
+    "explanation": "2011 সালের জনগণনা অনুযায়ী সমগ্র ভারতে সাধারণ লিঙ্গ অনুপাত ছিল প্রতি 1000 পুরুষে 943 জন নারী।"
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "26b8a9c1-aba9-4537-98c6-d452ef25c363",
+  "pos": 13,
+  "k": "B3765",
+  "fields": {
+   "bengali": {
+    "question": "কিশোরী বয়স থেকেই আয়রনের ঘাটতি মেটাতে সাপ্তাহিক ভিত্তিতে কোন পরিপূরক ট্যাবলেট বিতরণের কর্মসূচি নেওয়া হয়?",
+    "options": {
+     "A": "সর্বভারতীয় কিশোরী স্বাস্থ্য কর্মসূচি (AIAHP)",
+     "B": "প্রধানমন্ত্রী সুরক্ষিত মাতৃত্ব অভিযান (PMSMA)",
+     "C": "সাপ্তাহিক আয়রন এবং ফলিক অ্যাসিড সাপ্লিমেন্টেশন বা WIFS (Weekly Iron and Folic Acid Supplementation)",
+     "D": "জাতীয় আয়রন পুষ্টি মিশন (NINM)"
+    },
+    "answer": "C",
+    "explanation": "কিশোরী বয়স থেকেই আয়রনের ভাণ্ডার মজবুত করতে WIFS (Weekly Iron and Folic Acid Supplementation) প্রকল্পের অধীনে সাপ্তাহিক IFA ট্যাবলেট দেওয়া হয়।"
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d2e4da48-81ab-49ce-be62-6a7c711905ca",
+  "pos": 11,
+  "k": "B3691",
+  "fields": {
+   "question_en": "Bitot's spots on the white of the eye are a sign of the deficiency of which vitamin?",
+   "question_bn": "চোখের সাদা অংশে বিটট স্পট (Bitot's spots) কোন ভিটামিনের অভাবের লক্ষণ?",
+   "options_en": [
+    "Vitamin B12",
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin K"
+   ],
+   "options_bn": [
+    "ভিটামিন B12",
+    "ভিটামিন A",
+    "ভিটামিন C",
+    "ভিটামিন K"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Bitot's spots (dry, foamy patches on the conjunctiva) are a sign of Vitamin A deficiency (xerophthalmia).",
+   "explanation_bn": "চোখের কনজাংটিভায় শুষ্ক, ফেনার মতো দাগ বা বিটট স্পট ভিটামিন A-এর অভাবজনিত জেরোফথ্যালমিয়ার লক্ষণ।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 0,
+  "k": "B3712",
+  "fields": {
+   "question_en": "Which international award did West Bengal's Kanyashree Prakalpa receive in 2017?",
+   "question_bn": "পশ্চিমবঙ্গের কন্যাশ্রী প্রকল্প 2017 সালে কোন আন্তর্জাতিক পুরস্কার পায়?",
+   "options_en": [
+    "Ramon Magsaysay Award",
+    "United Nations Public Service Award",
+    "UNESCO Literacy Prize",
+    "Nobel Peace Prize"
+   ],
+   "options_bn": [
+    "র‍্যামন ম্যাগসাইসাই পুরস্কার",
+    "রাষ্ট্রসংঘের জনপরিষেবা পুরস্কার (UN Public Service Award)",
+    "ইউনেস্কো সাক্ষরতা পুরস্কার",
+    "নোবেল শান্তি পুরস্কার"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Kanyashree Prakalpa (2013) won the United Nations Public Service Award in 2017.",
+   "explanation_bn": "কন্যাশ্রী প্রকল্প (2013) 2017 সালে রাষ্ট্রসংঘের জনপরিষেবা পুরস্কার পায়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 1,
+  "k": "B3713",
+  "fields": {
+   "question_en": "The annual scholarship (K1) of Kanyashree Prakalpa is for unmarried girls studying in which age group?",
+   "question_bn": "কন্যাশ্রী প্রকল্পের বার্ষিক বৃত্তি (K1) কোন বয়সের পড়ুয়া অবিবাহিত মেয়েদের জন্য?",
+   "options_en": [
+    "6 to 12 years",
+    "10 to 14 years",
+    "13 to 18 years",
+    "18 to 25 years"
+   ],
+   "options_bn": [
+    "6 থেকে 12 বছর",
+    "10 থেকে 14 বছর",
+    "13 থেকে 18 বছর",
+    "18 থেকে 25 বছর"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "K1 is an annual scholarship for unmarried girls aged 13–18 who are in school; K2 is a one-time grant at 18.",
+   "explanation_bn": "K1 হলো 13–18 বছরের পড়ুয়া অবিবাহিত মেয়েদের বার্ষিক বৃত্তি; K2 হলো 18 বছরে এককালীন অনুদান।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 2,
+  "k": "B3714",
+  "fields": {
+   "question_en": "What is the main aim of West Bengal's Rupashree Prakalpa?",
+   "question_bn": "পশ্চিমবঙ্গের রূপশ্রী প্রকল্পের মূল উদ্দেশ্য কী?",
+   "options_en": [
+    "One-time financial help for the marriage of adult daughters of poor families",
+    "Free bicycles for school students",
+    "Health insurance for the family",
+    "Pension for elderly farmers"
+   ],
+   "options_bn": [
+    "দরিদ্র পরিবারের প্রাপ্তবয়স্ক মেয়ের বিয়ের জন্য এককালীন আর্থিক সাহায্য",
+    "স্কুল পড়ুয়াদের বিনামূল্যে সাইকেল",
+    "পরিবারের স্বাস্থ্যবিমা",
+    "বয়স্ক কৃষকদের পেনশন"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Rupashree (2018) gives a one-time grant for the marriage of adult daughters of economically weak families.",
+   "explanation_bn": "রূপশ্রী (2018) আর্থিকভাবে দুর্বল পরিবারের প্রাপ্তবয়স্ক মেয়ের বিয়ের জন্য এককালীন অনুদান দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 3,
+  "k": "B3715",
+  "fields": {
+   "question_en": "Lakshmir Bhandar scheme of West Bengal gives monthly direct cash support to whom?",
+   "question_bn": "পশ্চিমবঙ্গের লক্ষ্মীর ভান্ডার প্রকল্পে প্রতি মাসে সরাসরি নগদ সহায়তা কারা পান?",
+   "options_en": [
+    "Unemployed young men",
+    "Women of the state aged 25 to 60 years",
+    "School students of class IX–XII",
+    "Retired government employees"
+   ],
+   "options_bn": [
+    "বেকার যুবক",
+    "রাজ্যের 25 থেকে 60 বছর বয়সী মহিলা",
+    "নবম–দ্বাদশ শ্রেণির ছাত্রছাত্রী",
+    "অবসরপ্রাপ্ত সরকারি কর্মচারী"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Lakshmir Bhandar (2021) gives monthly cash support to women of West Bengal aged 25–60.",
+   "explanation_bn": "লক্ষ্মীর ভান্ডার (2021) রাজ্যের 25–60 বছর বয়সী মহিলাদের মাসিক নগদ সহায়তা দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 4,
+  "k": "B3716",
+  "fields": {
+   "question_en": "In whose name is the Swasthya Sathi health card of West Bengal issued?",
+   "question_bn": "পশ্চিমবঙ্গের স্বাস্থ্যসাথী কার্ড কার নামে দেওয়া হয়?",
+   "options_en": [
+    "The eldest male member",
+    "The youngest child",
+    "The senior-most woman of the family",
+    "The village Panchayat Pradhan"
+   ],
+   "options_bn": [
+    "পরিবারের বয়োজ্যেষ্ঠ পুরুষ",
+    "পরিবারের সবচেয়ে ছোট সন্তান",
+    "পরিবারের সবচেয়ে প্রবীণ মহিলা",
+    "গ্রাম পঞ্চায়েতের প্রধান"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Swasthya Sathi (2016) gives family health cover, and the card is issued in the name of the senior-most woman of the family.",
+   "explanation_bn": "স্বাস্থ্যসাথী (2016) পারিবারিক স্বাস্থ্যবিমা দেয়, আর কার্ড দেওয়া হয় পরিবারের সবচেয়ে প্রবীণ মহিলার নামে।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 5,
+  "k": "B3717",
+  "fields": {
+   "question_en": "What does the Sabooj Sathi scheme of West Bengal give to students?",
+   "question_bn": "পশ্চিমবঙ্গের সবুজ সাথী প্রকল্পে ছাত্রছাত্রীদের কী দেওয়া হয়?",
+   "options_en": [
+    "Tablets",
+    "Bicycles",
+    "School uniforms",
+    "Mid-day meal"
+   ],
+   "options_bn": [
+    "ট্যাবলেট",
+    "সাইকেল",
+    "স্কুলের পোশাক",
+    "মিড-ডে মিল"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Sabooj Sathi (2015) gives bicycles to students of classes IX–XII of government and aided schools.",
+   "explanation_bn": "সবুজ সাথী (2015) সরকারি ও সাহায্যপ্রাপ্ত স্কুলের নবম–দ্বাদশ শ্রেণির ছাত্রছাত্রীদের সাইকেল দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 6,
+  "k": "B3718",
+  "fields": {
+   "question_en": "Krishak Bandhu scheme of West Bengal is meant for whom?",
+   "question_bn": "পশ্চিমবঙ্গের কৃষকবন্ধু প্রকল্প কাদের জন্য?",
+   "options_en": [
+    "Farmers",
+    "Fishermen only",
+    "Industrial workers",
+    "Teachers"
+   ],
+   "options_bn": [
+    "কৃষক",
+    "শুধুমাত্র মৎস্যজীবী",
+    "শিল্পশ্রমিক",
+    "শিক্ষক"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Krishak Bandhu (2019) gives financial assistance to farmers, and a death benefit to the family of a farmer.",
+   "explanation_bn": "কৃষকবন্ধু (2019) কৃষকদের আর্থিক সহায়তা এবং কৃষকের মৃত্যুতে পরিবারকে অনুদান দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 7,
+  "k": "B3719",
+  "fields": {
+   "question_en": "Taruner Swapna scheme of West Bengal gives money to students for what?",
+   "question_bn": "পশ্চিমবঙ্গের তরুণের স্বপ্ন প্রকল্পে ছাত্রছাত্রীদের কী কেনার জন্য টাকা দেওয়া হয়?",
+   "options_en": [
+    "Buying a bicycle",
+    "Buying a tablet or smartphone",
+    "Paying college fees abroad",
+    "Buying school books"
+   ],
+   "options_bn": [
+    "সাইকেল",
+    "ট্যাবলেট বা স্মার্টফোন",
+    "বিদেশে কলেজের ফি",
+    "স্কুলের বই"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Taruner Swapna (2021) gives students of classes XI–XII money to buy a tablet or smartphone for study.",
+   "explanation_bn": "তরুণের স্বপ্ন (2021) একাদশ–দ্বাদশ শ্রেণির ছাত্রছাত্রীদের পড়াশোনার জন্য ট্যাবলেট বা স্মার্টফোন কেনার টাকা দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 8,
+  "k": "B3720",
+  "fields": {
+   "question_en": "Jai Johar scheme of West Bengal gives old-age pension to which group?",
+   "question_bn": "পশ্চিমবঙ্গের জয় জোহার প্রকল্পে কাদের বার্ধক্য ভাতা দেওয়া হয়?",
+   "options_en": [
+    "Scheduled Tribe people aged 60 and above",
+    "Scheduled Caste people aged 60 and above",
+    "Minority students",
+    "Widows below 40"
+   ],
+   "options_bn": [
+    "60 বছর বা তার বেশি বয়সী তফসিলি উপজাতি",
+    "60 বছর বা তার বেশি বয়সী তফসিলি জাতি",
+    "সংখ্যালঘু ছাত্রছাত্রী",
+    "40 বছরের কম বয়সী বিধবা"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Jai Johar (2020) gives old-age pension to ST people aged 60+, and Taposili Bandhu does the same for SC people.",
+   "explanation_bn": "জয় জোহার (2020) 60 বছরের বেশি বয়সী তফসিলি উপজাতিদের ভাতা দেয়; তফসিলি জাতিদের জন্য একই কাজ করে তফসিলি বন্ধু।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 9,
+  "k": "B3721",
+  "fields": {
+   "question_en": "Taposili Bandhu scheme of West Bengal gives old-age pension to which group?",
+   "question_bn": "পশ্চিমবঙ্গের তফসিলি বন্ধু প্রকল্পে কাদের বার্ধক্য ভাতা দেওয়া হয়?",
+   "options_en": [
+    "Scheduled Tribe people aged 60 and above",
+    "Retired soldiers",
+    "Scheduled Caste people aged 60 and above",
+    "Unemployed graduates"
+   ],
+   "options_bn": [
+    "60 বছর বা তার বেশি বয়সী তফসিলি উপজাতি",
+    "অবসরপ্রাপ্ত সেনা",
+    "60 বছর বা তার বেশি বয়সী তফসিলি জাতি",
+    "বেকার স্নাতক"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Taposili Bandhu (2020) gives old-age pension to Scheduled Caste people aged 60 and above.",
+   "explanation_bn": "তফসিলি বন্ধু (2020) 60 বছর বা তার বেশি বয়সী তফসিলি জাতির মানুষদের বার্ধক্য ভাতা দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 10,
+  "k": "B3722",
+  "fields": {
+   "question_en": "Aikyashree scholarship of West Bengal is given to students of which community?",
+   "question_bn": "পশ্চিমবঙ্গের ঐক্যশ্রী বৃত্তি কোন সম্প্রদায়ের ছাত্রছাত্রীদের দেওয়া হয়?",
+   "options_en": [
+    "Scheduled Castes",
+    "Minority communities",
+    "Scheduled Tribes",
+    "Other Backward Classes only"
+   ],
+   "options_bn": [
+    "তফসিলি জাতি",
+    "সংখ্যালঘু সম্প্রদায়",
+    "তফসিলি উপজাতি",
+    "শুধুমাত্র অন্যান্য অনগ্রসর শ্রেণি"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Aikyashree is the West Bengal scholarship for students from minority communities.",
+   "explanation_bn": "ঐক্যশ্রী হলো সংখ্যালঘু সম্প্রদায়ের ছাত্রছাত্রীদের জন্য পশ্চিমবঙ্গের বৃত্তি প্রকল্প।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 11,
+  "k": "B3723",
+  "fields": {
+   "question_en": "In which year did West Bengal start the 'Duare Sarkar' outreach camps?",
+   "question_bn": "পশ্চিমবঙ্গে 'দুয়ারে সরকার' শিবির কোন সালে শুরু হয়?",
+   "options_en": [
+    "2016",
+    "2018",
+    "2020",
+    "2023"
+   ],
+   "options_bn": [
+    "2016",
+    "2018",
+    "2020",
+    "2023"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Duare Sarkar started on 1 December 2020 to deliver many state schemes to people through local camps.",
+   "explanation_bn": "1 ডিসেম্বর 2020 থেকে দুয়ারে সরকার শুরু হয়, যেখানে স্থানীয় শিবিরে মানুষ রাজ্যের নানা প্রকল্পের সুবিধা পান।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 12,
+  "k": "B3724",
+  "fields": {
+   "question_en": "Khadya Sathi scheme of West Bengal is related to which area?",
+   "question_bn": "পশ্চিমবঙ্গের খাদ্যসাথী প্রকল্প কোন ক্ষেত্রের সঙ্গে যুক্ত?",
+   "options_en": [
+    "Food security through subsidised ration",
+    "Free higher education",
+    "Road construction",
+    "Crop insurance"
+   ],
+   "options_bn": [
+    "ভর্তুকিযুক্ত রেশনের মাধ্যমে খাদ্য সুরক্ষা",
+    "বিনামূল্যে উচ্চশিক্ষা",
+    "রাস্তা নির্মাণ",
+    "শস্যবিমা"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Khadya Sathi (2016) gives food grains at subsidised rates through ration shops for food security.",
+   "explanation_bn": "খাদ্যসাথী (2016) রেশন দোকানের মাধ্যমে ভর্তুকিযুক্ত দামে খাদ্যশস্য দিয়ে খাদ্য সুরক্ষা নিশ্চিত করে।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 13,
+  "k": "B3725",
+  "fields": {
+   "question_en": "Where was the POSHAN Abhiyaan (National Nutrition Mission) launched on 8 March 2018?",
+   "question_bn": "8 মার্চ 2018 তারিখে পোষণ অভিযান (জাতীয় পুষ্টি মিশন) কোথা থেকে শুরু হয়?",
+   "options_en": [
+    "Panipat, Haryana",
+    "Jhunjhunu, Rajasthan",
+    "Ballia, Uttar Pradesh",
+    "Kolkata, West Bengal"
+   ],
+   "options_bn": [
+    "পানিপত, হরিয়ানা",
+    "ঝুনঝুনু, রাজস্থান",
+    "বালিয়া, উত্তরপ্রদেশ",
+    "কলকাতা, পশ্চিমবঙ্গ"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "POSHAN Abhiyaan was launched at Jhunjhunu, Rajasthan, on International Women's Day, 8 March 2018.",
+   "explanation_bn": "আন্তর্জাতিক নারী দিবসে, 8 মার্চ 2018, রাজস্থানের ঝুনঝুনু থেকে পোষণ অভিযান শুরু হয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 14,
+  "k": "B3726",
+  "fields": {
+   "question_en": "Under Pradhan Mantri Matru Vandana Yojana (PMMVY), how much maternity benefit is given for the first living child?",
+   "question_bn": "প্রধানমন্ত্রী মাতৃবন্দনা যোজনায় (PMMVY) প্রথম জীবিত সন্তানের জন্য কত টাকা মাতৃত্বকালীন সুবিধা দেওয়া হয়?",
+   "options_en": [
+    "₹1,000",
+    "₹2,500",
+    "₹5,000",
+    "₹25,000"
+   ],
+   "options_bn": [
+    "₹1,000",
+    "₹2,500",
+    "₹5,000",
+    "₹25,000"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "PMMVY (2017) gives ₹5,000 to pregnant and lactating women for the first living child, paid directly to the bank account.",
+   "explanation_bn": "PMMVY (2017) প্রথম জীবিত সন্তানের জন্য গর্ভবতী ও স্তন্যদায়ী মায়েদের ব্যাংক অ্যাকাউন্টে ₹5,000 দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 15,
+  "k": "B3727",
+  "fields": {
+   "question_en": "Where was the 'Beti Bachao Beti Padhao' scheme launched in January 2015?",
+   "question_bn": "জানুয়ারি 2015-এ 'বেটি বাঁচাও বেটি পড়াও' প্রকল্প কোথা থেকে শুরু হয়?",
+   "options_en": [
+    "Panipat, Haryana",
+    "Jhunjhunu, Rajasthan",
+    "Varanasi, Uttar Pradesh",
+    "Patna, Bihar"
+   ],
+   "options_bn": [
+    "পানিপত, হরিয়ানা",
+    "ঝুনঝুনু, রাজস্থান",
+    "বারাণসী, উত্তরপ্রদেশ",
+    "পাটনা, বিহার"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Beti Bachao Beti Padhao was launched at Panipat, Haryana, on 22 January 2015 to improve the child sex ratio and girls' education.",
+   "explanation_bn": "শিশু লিঙ্গ অনুপাত ও মেয়েদের শিক্ষার উন্নতির জন্য 22 জানুয়ারি 2015 হরিয়ানার পানিপত থেকে বেটি বাঁচাও বেটি পড়াও শুরু হয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 16,
+  "k": "B3728",
+  "fields": {
+   "question_en": "Up to what age of a girl can a Sukanya Samriddhi account be opened?",
+   "question_bn": "মেয়ের কত বছর বয়স পর্যন্ত সুকন্যা সমৃদ্ধি অ্যাকাউন্ট খোলা যায়?",
+   "options_en": [
+    "5 years",
+    "10 years",
+    "14 years",
+    "18 years"
+   ],
+   "options_bn": [
+    "5 বছর",
+    "10 বছর",
+    "14 বছর",
+    "18 বছর"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Sukanya Samriddhi Yojana (2015, under Beti Bachao Beti Padhao) allows an account for a girl child below 10 years of age.",
+   "explanation_bn": "সুকন্যা সমৃদ্ধি যোজনা (2015, বেটি বাঁচাও বেটি পড়াও-এর অংশ) — 10 বছরের কম বয়সী মেয়ের নামে অ্যাকাউন্ট খোলা যায়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 17,
+  "k": "B3729",
+  "fields": {
+   "question_en": "What is the main purpose of the One Stop Centre (Sakhi) scheme?",
+   "question_bn": "ওয়ান স্টপ সেন্টার (সখী) প্রকল্পের মূল উদ্দেশ্য কী?",
+   "options_en": [
+    "Give LPG connections",
+    "Support women affected by violence with help under one roof",
+    "Give loans to small traders",
+    "Run night schools"
+   ],
+   "options_bn": [
+    "LPG সংযোগ দেওয়া",
+    "হিংসার শিকার মহিলাদের এক ছাদের নিচে সব রকম সহায়তা দেওয়া",
+    "ছোট ব্যবসায়ীদের ঋণ দেওয়া",
+    "নৈশ বিদ্যালয় চালানো"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "One Stop Centres (2015) give women affected by violence medical, legal, police and counselling help and shelter in one place.",
+   "explanation_bn": "ওয়ান স্টপ সেন্টার (2015) হিংসার শিকার মহিলাদের এক জায়গায় চিকিৎসা, আইনি, পুলিশি সহায়তা, কাউন্সেলিং ও আশ্রয় দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 18,
+  "k": "B3730",
+  "fields": {
+   "question_en": "Pradhan Mantri Ujjwala Yojana, launched in 2016, gives what to women of poor households?",
+   "question_bn": "2016 সালে শুরু হওয়া প্রধানমন্ত্রী উজ্জ্বলা যোজনায় দরিদ্র পরিবারের মহিলাদের কী দেওয়া হয়?",
+   "options_en": [
+    "Free electricity connection",
+    "LPG gas connection",
+    "Sewing machines",
+    "Solar lamps"
+   ],
+   "options_bn": [
+    "বিনামূল্যে বিদ্যুৎ সংযোগ",
+    "LPG গ্যাস সংযোগ",
+    "সেলাই মেশিন",
+    "সৌর লণ্ঠন"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "PMUY was launched on 1 May 2016 at Ballia, Uttar Pradesh, to give LPG connections in the name of women of poor households.",
+   "explanation_bn": "1 মে 2016 উত্তরপ্রদেশের বালিয়া থেকে PMUY শুরু হয়; দরিদ্র পরিবারের মহিলাদের নামে LPG সংযোগ দেওয়া হয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "pos": 19,
+  "k": "B3731",
+  "fields": {
+   "question_en": "Mission Shakti (2022) for women has which two sub-schemes?",
+   "question_bn": "মহিলাদের জন্য মিশন শক্তি (2022)-র দুটি উপ-প্রকল্প কী কী?",
+   "options_en": [
+    "Sambal and Samarthya",
+    "Ujjwala and Saubhagya",
+    "Poshan and Saksham",
+    "Swadhar and Ujjawala"
+   ],
+   "options_bn": [
+    "সম্বল ও সামর্থ্য",
+    "উজ্জ্বলা ও সৌভাগ্য",
+    "পোষণ ও সক্ষম",
+    "স্বাধার ও উজ্জ্বলা"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Mission Shakti has 'Sambal' for safety and security of women and 'Samarthya' for their empowerment.",
+   "explanation_bn": "মিশন শক্তির দুটি অংশ: মহিলাদের সুরক্ষার জন্য 'সম্বল' এবং ক্ষমতায়নের জন্য 'সামর্থ্য'।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 0,
+  "k": "B3792",
+  "fields": {
+   "question_en": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+   "question_bn": "কোন সংবিধান সংশোধনী পঞ্চায়েতি রাজ প্রতিষ্ঠানগুলিকে সাংবিধানিক মর্যাদা দেয়?",
+   "options_en": [
+    "42nd Amendment",
+    "61st Amendment",
+    "73rd Amendment",
+    "86th Amendment"
+   ],
+   "options_bn": [
+    "42তম সংশোধনী",
+    "61তম সংশোধনী",
+    "73তম সংশোধনী",
+    "86তম সংশোধনী"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "The 73rd Amendment Act, 1992 (in force 1993) added Part IX and gave Panchayats constitutional status.",
+   "explanation_bn": "73তম সংবিধান সংশোধনী আইন, 1992 (কার্যকর 1993) নবম অংশ যোগ করে পঞ্চায়েতকে সাংবিধানিক মর্যাদা দেয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 1,
+  "k": "B3793",
+  "fields": {
+   "question_en": "Which Article reserves not less than one-third of Panchayat seats for women?",
+   "question_bn": "কোন অনুচ্ছেদে পঞ্চায়েতের অন্তত এক-তৃতীয়াংশ আসন মহিলাদের জন্য সংরক্ষিত?",
+   "options_en": [
+    "Article 243D",
+    "Article 243T",
+    "Article 330",
+    "Article 15(3)"
+   ],
+   "options_bn": [
+    "অনুচ্ছেদ 243D",
+    "অনুচ্ছেদ 243T",
+    "অনুচ্ছেদ 330",
+    "অনুচ্ছেদ 15(3)"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Article 243D reserves not less than one-third of seats in every Panchayat for women. Article 243T does the same for municipalities.",
+   "explanation_bn": "অনুচ্ছেদ 243D প্রতিটি পঞ্চায়েতে অন্তত এক-তৃতীয়াংশ আসন মহিলাদের জন্য সংরক্ষণ করে; পৌরসভার জন্য একই কাজ করে 243T।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 2,
+  "k": "B3794",
+  "fields": {
+   "question_en": "Which Article provides reservation of seats for women in municipalities?",
+   "question_bn": "কোন অনুচ্ছেদে পৌরসভায় মহিলাদের জন্য আসন সংরক্ষণের ব্যবস্থা আছে?",
+   "options_en": [
+    "Article 243D",
+    "Article 243T",
+    "Article 326",
+    "Article 39(a)"
+   ],
+   "options_bn": [
+    "অনুচ্ছেদ 243D",
+    "অনুচ্ছেদ 243T",
+    "অনুচ্ছেদ 326",
+    "অনুচ্ছেদ 39(a)"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Article 243T, added by the 74th Amendment (1992), reserves not less than one-third of municipal seats for women.",
+   "explanation_bn": "74তম সংশোধনী (1992) দ্বারা যুক্ত অনুচ্ছেদ 243T পৌরসভার অন্তত এক-তৃতীয়াংশ আসন মহিলাদের জন্য সংরক্ষণ করে।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 3,
+  "k": "B3795",
+  "fields": {
+   "question_en": "The Nari Shakti Vandan Adhiniyam, 2023 reserves one-third of seats for women in which bodies?",
+   "question_bn": "নারী শক্তি বন্দন অধিনিয়ম, 2023 কোন কোন সভায় মহিলাদের জন্য এক-তৃতীয়াংশ আসন সংরক্ষণ করে?",
+   "options_en": [
+    "Rajya Sabha and Legislative Councils",
+    "Lok Sabha and State Legislative Assemblies",
+    "Panchayats only",
+    "Supreme Court and High Courts"
+   ],
+   "options_bn": [
+    "রাজ্যসভা ও বিধান পরিষদ",
+    "লোকসভা ও রাজ্য বিধানসভা",
+    "শুধুমাত্র পঞ্চায়েত",
+    "সুপ্রিম কোর্ট ও হাইকোর্ট"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "The 106th Constitutional Amendment (Nari Shakti Vandan Adhiniyam, 2023) reserves one-third of seats in the Lok Sabha, State Assemblies and the Delhi Assembly for women.",
+   "explanation_bn": "106তম সংবিধান সংশোধনী (নারী শক্তি বন্দন অধিনিয়ম, 2023) লোকসভা, রাজ্য বিধানসভা ও দিল্লি বিধানসভায় এক-তৃতীয়াংশ আসন মহিলাদের জন্য সংরক্ষণ করে।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 4,
+  "k": "B3796",
+  "fields": {
+   "question_en": "For how many years will the women's reservation under the Nari Shakti Vandan Adhiniyam remain in force from its commencement?",
+   "question_bn": "নারী শক্তি বন্দন অধিনিয়মে মহিলা সংরক্ষণ চালু হওয়ার পর কত বছর বলবৎ থাকবে?",
+   "options_en": [
+    "5 years",
+    "10 years",
+    "15 years",
+    "Permanently"
+   ],
+   "options_bn": [
+    "5 বছর",
+    "10 বছর",
+    "15 বছর",
+    "স্থায়ীভাবে"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "The reservation will start after delimitation based on the first census after the Act, and will last 15 years (Parliament can extend it).",
+   "explanation_bn": "আইনের পরের প্রথম জনগণনার ভিত্তিতে সীমানা পুনর্নির্ধারণের পর সংরক্ষণ শুরু হবে এবং 15 বছর চলবে (সংসদ সময় বাড়াতে পারে)।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 5,
+  "k": "B3797",
+  "fields": {
+   "question_en": "Who was the first woman Prime Minister of India?",
+   "question_bn": "ভারতের প্রথম মহিলা প্রধানমন্ত্রী কে ছিলেন?",
+   "options_en": [
+    "Sarojini Naidu",
+    "Sucheta Kripalani",
+    "Indira Gandhi",
+    "Pratibha Patil"
+   ],
+   "options_bn": [
+    "সরোজিনী নাইডু",
+    "সুচেতা কৃপালনী",
+    "ইন্দিরা গান্ধী",
+    "প্রতিভা পাতিল"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Indira Gandhi became India's first woman Prime Minister in 1966.",
+   "explanation_bn": "1966 সালে ইন্দিরা গান্ধী ভারতের প্রথম মহিলা প্রধানমন্ত্রী হন।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 6,
+  "k": "B3798",
+  "fields": {
+   "question_en": "Who was the first woman President of India?",
+   "question_bn": "ভারতের প্রথম মহিলা রাষ্ট্রপতি কে ছিলেন?",
+   "options_en": [
+    "Pratibha Patil",
+    "Droupadi Murmu",
+    "Indira Gandhi",
+    "Meira Kumar"
+   ],
+   "options_bn": [
+    "প্রতিভা পাতিল",
+    "দ্রৌপদী মুর্মু",
+    "ইন্দিরা গান্ধী",
+    "মীরা কুমার"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Pratibha Patil became the first woman President of India in 2007.",
+   "explanation_bn": "2007 সালে প্রতিভা পাতিল ভারতের প্রথম মহিলা রাষ্ট্রপতি হন।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 7,
+  "k": "B3799",
+  "fields": {
+   "question_en": "Who was the first woman Chief Minister of an Indian state?",
+   "question_bn": "ভারতের কোনো রাজ্যের প্রথম মহিলা মুখ্যমন্ত্রী কে ছিলেন?",
+   "options_en": [
+    "Sucheta Kripalani",
+    "Nandini Satpathy",
+    "Jayalalithaa",
+    "Mamata Banerjee"
+   ],
+   "options_bn": [
+    "সুচেতা কৃপালনী",
+    "নন্দিনী শতপথী",
+    "জয়ললিতা",
+    "মমতা বন্দ্যোপাধ্যায়"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Sucheta Kripalani became Chief Minister of Uttar Pradesh in 1963, the first woman CM in India.",
+   "explanation_bn": "1963 সালে সুচেতা কৃপালনী উত্তরপ্রদেশের মুখ্যমন্ত্রী হন — ভারতের প্রথম মহিলা মুখ্যমন্ত্রী।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 8,
+  "k": "B3800",
+  "fields": {
+   "question_en": "Who was the first woman Chief Minister of West Bengal?",
+   "question_bn": "পশ্চিমবঙ্গের প্রথম মহিলা মুখ্যমন্ত্রী কে?",
+   "options_en": [
+    "Mamata Banerjee",
+    "Sucheta Kripalani",
+    "Ila Mitra",
+    "Geeta Mukherjee"
+   ],
+   "options_bn": [
+    "মমতা বন্দ্যোপাধ্যায়",
+    "সুচেতা কৃপালনী",
+    "ইলা মিত্র",
+    "গীতা মুখোপাধ্যায়"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Mamata Banerjee became the first woman Chief Minister of West Bengal in 2011.",
+   "explanation_bn": "2011 সালে মমতা বন্দ্যোপাধ্যায় পশ্চিমবঙ্গের প্রথম মহিলা মুখ্যমন্ত্রী হন।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 9,
+  "k": "B3801",
+  "fields": {
+   "question_en": "Who was the first woman Speaker of the Lok Sabha?",
+   "question_bn": "লোকসভার প্রথম মহিলা স্পিকার কে ছিলেন?",
+   "options_en": [
+    "Sumitra Mahajan",
+    "Meira Kumar",
+    "Sushma Swaraj",
+    "Najma Heptulla"
+   ],
+   "options_bn": [
+    "সুমিত্রা মহাজন",
+    "মীরা কুমার",
+    "সুষমা স্বরাজ",
+    "নাজমা হেপতুল্লা"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Meira Kumar became the first woman Speaker of the Lok Sabha in 2009.",
+   "explanation_bn": "2009 সালে মীরা কুমার লোকসভার প্রথম মহিলা স্পিকার হন।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 10,
+  "k": "B3802",
+  "fields": {
+   "question_en": "Who was the first woman Governor of an Indian state?",
+   "question_bn": "ভারতের কোনো রাজ্যের প্রথম মহিলা রাজ্যপাল কে ছিলেন?",
+   "options_en": [
+    "Sarojini Naidu",
+    "Vijaya Lakshmi Pandit",
+    "Padmaja Naidu",
+    "Sucheta Kripalani"
+   ],
+   "options_bn": [
+    "সরোজিনী নাইডু",
+    "বিজয়লক্ষ্মী পণ্ডিত",
+    "পদ্মজা নাইডু",
+    "সুচেতা কৃপালনী"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Sarojini Naidu became Governor of the United Provinces (Uttar Pradesh) in 1947, the first woman Governor.",
+   "explanation_bn": "1947 সালে সরোজিনী নাইডু যুক্তপ্রদেশের (উত্তরপ্রদেশ) রাজ্যপাল হন — প্রথম মহিলা রাজ্যপাল।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 11,
+  "k": "B3803",
+  "fields": {
+   "question_en": "Which Article of the Constitution allows the State to make special provisions for women and children?",
+   "question_bn": "সংবিধানের কোন অনুচ্ছেদ রাষ্ট্রকে মহিলা ও শিশুদের জন্য বিশেষ ব্যবস্থা করার অনুমতি দেয়?",
+   "options_en": [
+    "Article 14",
+    "Article 15(3)",
+    "Article 21",
+    "Article 51A"
+   ],
+   "options_bn": [
+    "অনুচ্ছেদ 14",
+    "অনুচ্ছেদ 15(3)",
+    "অনুচ্ছেদ 21",
+    "অনুচ্ছেদ 51A"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Article 15(3) says nothing in Article 15 stops the State from making special provisions for women and children; this supports reservation for women.",
+   "explanation_bn": "অনুচ্ছেদ 15(3) অনুযায়ী রাষ্ট্র মহিলা ও শিশুদের জন্য বিশেষ ব্যবস্থা করতে পারে; মহিলা সংরক্ষণের এটি অন্যতম ভিত্তি।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 12,
+  "k": "B3804",
+  "fields": {
+   "question_en": "Which Article provides for elections on the basis of adult suffrage?",
+   "question_bn": "কোন অনুচ্ছেদে প্রাপ্তবয়স্ক ভোটাধিকারের ভিত্তিতে নির্বাচনের কথা বলা হয়েছে?",
+   "options_en": [
+    "Article 324",
+    "Article 326",
+    "Article 330",
+    "Article 243K"
+   ],
+   "options_bn": [
+    "অনুচ্ছেদ 324",
+    "অনুচ্ছেদ 326",
+    "অনুচ্ছেদ 330",
+    "অনুচ্ছেদ 243K"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "Article 326 provides that elections to the Lok Sabha and State Assemblies are on the basis of adult suffrage, so every adult man and woman can vote.",
+   "explanation_bn": "অনুচ্ছেদ 326 অনুযায়ী লোকসভা ও বিধানসভার নির্বাচন প্রাপ্তবয়স্ক ভোটাধিকারের ভিত্তিতে হয়, তাই প্রত্যেক প্রাপ্তবয়স্ক নারী-পুরুষ ভোট দিতে পারেন।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 13,
+  "k": "B3805",
+  "fields": {
+   "question_en": "Which Constitutional Amendment lowered the voting age from 21 to 18 years?",
+   "question_bn": "কোন সংবিধান সংশোধনী ভোটদানের বয়স 21 থেকে কমিয়ে 18 বছর করে?",
+   "options_en": [
+    "42nd Amendment, 1976",
+    "52nd Amendment, 1985",
+    "61st Amendment, 1988",
+    "73rd Amendment, 1992"
+   ],
+   "options_bn": [
+    "42তম সংশোধনী, 1976",
+    "52তম সংশোধনী, 1985",
+    "61তম সংশোধনী, 1988",
+    "73তম সংশোধনী, 1992"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "The 61st Amendment Act, 1988 lowered the voting age from 21 to 18 years.",
+   "explanation_bn": "61তম সংশোধনী আইন, 1988 ভোটদানের বয়স 21 থেকে কমিয়ে 18 বছর করে।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 14,
+  "k": "B3806",
+  "fields": {
+   "question_en": "Under Article 243D(4), which offices in Panchayats are also reserved for women?",
+   "question_bn": "অনুচ্ছেদ 243D(4) অনুযায়ী পঞ্চায়েতের কোন পদগুলিও মহিলাদের জন্য সংরক্ষিত হয়?",
+   "options_en": [
+    "Offices of Chairpersons (such as Pradhan, Sabhapati)",
+    "Posts of government clerks",
+    "Posts of Block Development Officer",
+    "Posts of District Magistrate"
+   ],
+   "options_bn": [
+    "চেয়ারপার্সনের পদ (যেমন প্রধান, সভাপতি)",
+    "সরকারি করণিকের পদ",
+    "ব্লক উন্নয়ন আধিকারিকের পদ",
+    "জেলাশাসকের পদ"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "Article 243D(4) reserves the offices of Chairpersons at each Panchayat level for SCs, STs and women, not less than one-third for women.",
+   "explanation_bn": "অনুচ্ছেদ 243D(4) প্রতিটি স্তরের পঞ্চায়েতের চেয়ারপার্সনের পদ তফসিলি জাতি, উপজাতি ও মহিলাদের জন্য সংরক্ষণ করে; মহিলাদের জন্য অন্তত এক-তৃতীয়াংশ।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "pos": 15,
+  "k": "B3807",
+  "fields": {
+   "question_en": "Who was the first woman judge of the Supreme Court of India?",
+   "question_bn": "ভারতের সুপ্রিম কোর্টের প্রথম মহিলা বিচারপতি কে ছিলেন?",
+   "options_en": [
+    "Leila Seth",
+    "Fathima Beevi",
+    "Sujata Manohar",
+    "Indu Malhotra"
+   ],
+   "options_bn": [
+    "লীলা শেঠ",
+    "ফাতিমা বিবি",
+    "সুজাতা মনোহর",
+    "ইন্দু মালহোত্রা"
+   ],
+   "correctIndex": 1,
+   "explanation_en": "M. Fathima Beevi became the first woman judge of the Supreme Court in 1989.",
+   "explanation_bn": "1989 সালে এম. ফাতিমা বিবি সুপ্রিম কোর্টের প্রথম মহিলা বিচারপতি হন।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "rename",
+  "id": "d5090a28-60ec-4dff-8dad-e2d757419088",
+  "title": "বাংলা ব্যাকরণ: কারক ও বিভক্তি (Karok o Bibhokti) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "439c4f9d-79fc-4ea5-aaee-a2b436f2886c",
+  "title": "বাংলা ব্যাকরণ: সমাস (Somas) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "396ebae1-dd56-4853-8b3e-5b0192e9bfd4",
+  "title": "বাংলা ব্যাকরণ: বাচ্য ও বাচ্য পরিবর্তন (Bachyo) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "a2e10375-5a25-493b-979b-4daf10a76340",
+  "title": "বাংলা ব্যাকরণ: বাগধারা ও প্রবাদ প্রবচন — পর্ব ১ (Bagdhara & Probad Part 1) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "13f3fe55-7760-4ec6-8e21-6af8cac37a64",
+  "title": "বাংলা ব্যাকরণ: শব্দভাণ্ডার — পর্ব ১ (Shabdovandar Part 1) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "2fc403fe-9248-47ad-abc3-edbb2d774e63",
+  "title": "ICDS: অঙ্গনওয়াড়ি কর্মসূচি ও শিশুর সুস্থতা (Anganwadi Programme & Child Health) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "62d161c1-a17c-4da2-a32b-59777f2b2ee8",
+  "title": "ICDS: শিশুর পুষ্টি ও রোগব্যাধি (Child Nutrition & Diseases) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "103bf1e4-356e-48ca-9464-618a4074c546",
+  "title": "ICDS: গর্ভবতী ও স্তন্যদানকারী মায়ের পুষ্টি (Maternal Nutrition) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "d2e4da48-81ab-49ce-be62-6a7c711905ca",
+  "title": "ICDS: চোখের যত্ন ও ভিটামিন (Eye Care & Vitamins) — Verified (12 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "e945ffeb-797a-4904-99ff-482c1280d510",
+  "title": "ICDS: পুষ্টি বিজ্ঞান ও পরিবেশ পরিচয় (Nutritional Science & Environment) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "1107837b-f02e-4dd4-8b55-b43e9b5ec7d1",
+  "title": "ICDS: কেন্দ্রীয় ও পশ্চিমবঙ্গ সরকারের জনকল্যাণ প্রকল্প (Central & WB Schemes) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "f023f7ab-7c81-47c8-b83f-056fe6f8fa66",
+  "title": "ICDS: নারীর সামাজিক অবস্থা ও ক্ষমতায়ন নীতি (Women Empowerment & Policy) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "26b8a9c1-aba9-4537-98c6-d452ef25c363",
+  "title": "ICDS: নারীর অর্থনৈতিক ও সামাজিক ক্ষমতায়ন (Economic Empowerment of Women) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "ae205506-2ceb-4e3b-bf1f-936ab34b8ed6",
+  "title": "ICDS: নারীর আইনি অধিকার ও সচেতনতা (Legal Rights & Awareness) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "b3ed7e83-162d-47c1-bd52-2f5a6584beb4",
+  "title": "ICDS: রাজনৈতিক অংশগ্রহণ ও সংরক্ষণ নীতি (Political Participation & Reservation) — Verified (16 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "8122739b-4325-4700-8bb7-a7baf6caabd7",
+  "title": "ICDS: সর্বজনীন টিকাকরণ ও নারীর স্বাস্থ্য (Universal Immunization & Health) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "e6e14ac7-628b-443f-b90f-e0b92c6339df",
+  "title": "ICDS: সমন্বিত রিভিশন ও প্র্যাকটিস মক টেস্ট (Comprehensive Revision & Practice) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "62bf3e45-c268-42de-9360-026c0fca32d2",
+  "title": "ভূগোল: সৌরজগৎ ও মহাবিশ্ব (Solar System) — Set 2 — Verified (20 Qs)"
+ }
+]
