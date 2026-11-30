@@ -1,0 +1,828 @@
+[
+ {
+  "op": "edit",
+  "set_id": "e5ae1bb2-5466-4126-aacf-7d2e0842e662",
+  "pos": 3,
+  "k": "B2244",
+  "fields": {
+   "question_en": "Which scheme gives rural households a legal guarantee of 100 days of wage employment in a financial year?",
+   "question_bn": "কোন প্রকল্প গ্রামীণ পরিবারগুলিকে এক আর্থিক বছরে 100 দিনের মজুরিভিত্তিক কাজের আইনি নিশ্চয়তা দেয়?",
+   "options_en": [
+    "MGNREGA",
+    "PM Gram Sadak Yojana",
+    "PM Awas Yojana – Gramin",
+    "Deendayal Antyodaya Yojana – NRLM"
+   ],
+   "options_bn": [
+    "MGNREGA (মহাত্মা গান্ধী জাতীয় গ্রামীণ কর্মসংস্থান নিশ্চয়তা প্রকল্প)",
+    "প্রধানমন্ত্রী গ্রাম সড়ক যোজনা",
+    "প্রধানমন্ত্রী আবাস যোজনা – গ্রামীণ",
+    "দীনদয়াল অন্ত্যোদয় যোজনা – NRLM"
+   ],
+   "correctIndex": 0,
+   "explanation_en": "The Mahatma Gandhi National Rural Employment Guarantee Act, 2005 (MGNREGA) gives every rural household a legal right to at least 100 days of unskilled wage work in a financial year. PMGSY builds rural roads, PMAY-G builds rural houses, and NRLM supports self-help groups.",
+   "explanation_bn": "মহাত্মা গান্ধী জাতীয় গ্রামীণ কর্মসংস্থান নিশ্চয়তা আইন, 2005 (MGNREGA) প্রতিটি গ্রামীণ পরিবারকে এক আর্থিক বছরে অন্তত 100 দিনের অদক্ষ কায়িক কাজের আইনি অধিকার দেয়। PMGSY গ্রামীণ রাস্তা তৈরি করে, PMAY-G গ্রামীণ বাড়ি তৈরি করে, আর NRLM স্বনির্ভর গোষ্ঠীকে সহায়তা করে।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "e5ae1bb2-5466-4126-aacf-7d2e0842e662",
+  "pos": 9,
+  "k": "B2250",
+  "fields": {
+   "question_en": "Which district of West Bengal is known as the 'Rice Bowl of West Bengal'?",
+   "question_bn": "পশ্চিমবঙ্গের কোন জেলাকে 'পশ্চিমবঙ্গের ধানের গোলা' (Rice Bowl) বলা হয়?",
+   "options_en": [
+    "Darjeeling",
+    "Purulia",
+    "Purba Bardhaman",
+    "Kalimpong"
+   ],
+   "options_bn": [
+    "দার্জিলিং",
+    "পুরুলিয়া",
+    "পূর্ব বর্ধমান",
+    "কালিম্পং"
+   ],
+   "correctIndex": 2,
+   "explanation_en": "Purba Bardhaman (earlier part of Bardhaman district) has fertile alluvial soil of the Damodar basin and canal irrigation from the DVC system, and produces the most rice in the state. It is called the 'Rice Bowl of West Bengal'.",
+   "explanation_bn": "দামোদর অববাহিকার উর্বর পলিমাটি আর DVC-র সেচখালের জন্য পূর্ব বর্ধমান (আগে বর্ধমান জেলার অংশ) রাজ্যে সবচেয়ে বেশি ধান উৎপাদন করে। তাই একে 'পশ্চিমবঙ্গের ধানের গোলা' বলা হয়।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "e5ae1bb2-5466-4126-aacf-7d2e0842e662",
+  "pos": 19,
+  "k": "B2260",
+  "fields": {
+   "question_en": "Which river was known as the 'Sorrow of Bengal' because of its frequent devastating floods?",
+   "question_bn": "ঘন ঘন বিধ্বংসী বন্যার জন্য কোন নদীকে 'বাংলার দুঃখ' বলা হত?",
+   "options_en": [
+    "Teesta",
+    "Ajay",
+    "Rupnarayan",
+    "Damodar"
+   ],
+   "options_bn": [
+    "তিস্তা",
+    "অজয়",
+    "রূপনারায়ণ",
+    "দামোদর"
+   ],
+   "correctIndex": 3,
+   "explanation_en": "The Damodar caused repeated floods in the Bardhaman, Hooghly and Howrah region, so it was called the 'Sorrow of Bengal'. The Damodar Valley Corporation (DVC), set up in 1948, built dams on it to control floods.",
+   "explanation_bn": "দামোদর নদী বর্ধমান, হুগলি ও হাওড়া অঞ্চলে বারবার বন্যা ঘটাত, তাই একে 'বাংলার দুঃখ' বলা হত। বন্যা নিয়ন্ত্রণের জন্য 1948 সালে গঠিত দামোদর ভ্যালি কর্পোরেশন (DVC) এই নদীতে বাঁধ তৈরি করে।",
+   "qhash": null,
+   "len_type": "short"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "3427a22d-3316-4630-820a-4881bee8c028",
+  "pos": 11,
+  "k": "B2412",
+  "fields": {
+   "correctIndex": 2,
+   "explanation_en": "Statement 1 is correct: a long stretch of the US–Canada border follows the 49th parallel north. Statement 2 is correct: in 1945 Korea was divided into North and South along the 38th parallel north. So both are correct.",
+   "explanation_bn": "বিবৃতি 1 সঠিক: যুক্তরাষ্ট্র ও কানাডার সীমান্তের এক দীর্ঘ অংশ 49° উত্তর অক্ষরেখা বরাবর। বিবৃতি 2 সঠিক: 1945 সালে 38° উত্তর অক্ষরেখা বরাবর কোরিয়াকে উত্তর ও দক্ষিণে ভাগ করা হয়েছিল। তাই দুটি বিবৃতিই সঠিক।"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "3427a22d-3316-4630-820a-4881bee8c028",
+  "pos": 13,
+  "k": "B2414",
+  "fields": {
+   "correctIndex": 2,
+   "explanation_en": "Both are correct. The International Date Line mostly follows the 180° meridian but bends at several places so that no island group or country is split into two dates. Near the Bering Strait it bends so that eastern Siberia (Asia) and Alaska (North America) stay on different sides.",
+   "explanation_bn": "দুটি বিবৃতিই সঠিক। আন্তর্জাতিক তারিখ রেখা মূলত 180° দ্রাঘিমা অনুসরণ করে, তবে কোনো দ্বীপপুঞ্জ বা দেশ যাতে দুটি তারিখে ভাগ না হয়, সেজন্য কয়েক জায়গায় বেঁকে গেছে। বেরিং প্রণালীর কাছে রেখাটি বেঁকে পূর্ব সাইবেরিয়া (এশিয়া) ও আলাস্কা (উত্তর আমেরিকা)-কে আলাদা দিকে রেখেছে।"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "70a29b2b-84d6-4938-a6d8-1e258a927aad",
+  "pos": 13,
+  "k": "B2434",
+  "fields": {
+   "question_en": "Consider the following statements regarding the Vedangas and Upavedas in ancient India:\n1. The six Vedangas auxiliary to the Vedas comprise Shiksha, Kalpa, Vyakarana, Nirukta, Chhanda, and Jyotisha.\n2. Dhanurveda (science of archery and warfare) is traditionally classified as the Upaveda attached to the Rigveda.\n3. The Nirukta was authored by sage Yaska, dealing with the etymology and semantics of complex Vedic vocabulary.\nWhich of the statements given above are correct?",
+   "question_bn": "প্রাচীন ভারতে বেদাঙ্গ (Vedangas) এবং উপবেদ সম্পর্কিত নিচের বক্তব্যগুলি বিবেচনা করুন:\n1. বেদ সঠিকভাবে পাঠ ও বোঝার জন্য রচিত ছয়টি বেদাঙ্গ হলো—শিক্ষা, কল্প, ব্যাকরণ, নিরুক্ত, ছন্দ এবং জ্যোতিষ।\n2. ধনুর্বেদ (ধনুর্বিদ্যা ও যুদ্ধবিদ্যা) ঐতিহ্যগতভাবে ঋগ্বেদের উপবেদ হিসেবে বিবেচিত।\n3. নিরুক্ত বেদাঙ্গটি রচনা করেছিলেন আচার্য যাস্ক, যা বৈদিক শব্দের ব্যুৎপত্তি ও অর্থ ব্যাখ্যা করে।\nউপরের কোন বক্তব্যগুলি সঠিক?",
+   "correctIndex": 0,
+   "qhash": null,
+   "explanation_en": "Statements 1 and 3 are correct: the six Vedangas are Shiksha, Kalpa, Vyakarana, Nirukta, Chhanda and Jyotisha, and the Nirukta was written by Yaska. Statement 2 is wrong: Dhanurveda is the Upaveda of the Yajurveda, not the Rigveda.",
+   "explanation_bn": "বিবৃতি 1 ও 3 সঠিক: ছয়টি বেদাঙ্গ হলো শিক্ষা, কল্প, ব্যাকরণ, নিরুক্ত, ছন্দ ও জ্যোতিষ, আর নিরুক্ত রচনা করেন যাস্ক। বিবৃতি 2 ভুল: ধনুর্বেদ যজুর্বেদের উপবেদ, ঋগ্বেদের নয়।"
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "5f942f3d-c191-44a5-b9be-7eeeb321e743",
+  "pos": 1,
+  "k": "B2522",
+  "fields": {
+   "bengali": {
+    "question": "বাংলা স্বরবর্ণের শ্রেণিবিভাগ সম্পর্কে নিচের বিবৃতিগুলি বিচার করুন:\n1. হ্রস্বস্বরগুলির মধ্যে 'অ', 'ই', 'উ' এবং 'ঋ' অন্তর্ভুক্ত, যেগুলির উচ্চারণে দীর্ঘস্বরের তুলনায় কম সময় লাগে।\n2. যৌগিক স্বরধ্বনি বা দ্বিস্বরগুলির মধ্যে 'এ', 'ঐ', 'ও' এবং 'ঔ' অন্তর্ভুক্ত, যেগুলির উচ্চারণে মুখের অবস্থান পরিবর্তিত হয়।\nকোন বিবৃতিটি/গুলি সঠিক?",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "C": "কেবল 2 (2 only)",
+     "D": "1 বা 2 কোনোটিই নয় (Neither 1 nor 2)"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 সঠিক: হ্রস্বস্বর হলো অ, ই, উ, ঋ। বিবৃতি 2 ভুল: বাংলায় যৌগিক স্বর বা দ্বিস্বর বর্ণ মাত্র দুটি — ঐ (অ + ই) ও ঔ (অ + উ)। 'এ' ও 'ও' মৌলিক স্বর।"
+   },
+   "english": {
+    "question": "Examine the following statements regarding the classification of Bengali vowels:\n1. Short vowels include 'O', 'I', 'U', and 'Ri', which take less time to pronounce compared to long vowels.\n2. Diphthongs or compound vowels include 'E', 'Oi', 'O', and 'Ou', during the pronunciation of which the mouth position changes.\nWhich statement(s) is/are correct?",
+    "options": {
+     "A": "1 only",
+     "B": "Both 1 and 2",
+     "C": "2 only",
+     "D": "Neither 1 nor 2"
+    },
+    "answer": "A",
+    "explanation": "Statement 1 is correct: the short vowels are অ, ই, উ and ঋ. Statement 2 is wrong: Bengali has only two compound vowels (diphthongs), ঐ (অ + ই) and ঔ (অ + উ). 'এ' and 'ও' are simple vowels."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "5f942f3d-c191-44a5-b9be-7eeeb321e743",
+  "pos": 12,
+  "k": "B2533",
+  "fields": {
+   "bengali": {
+    "question": "উচ্চারণবিধি এবং যুক্তবর্ণ সংক্রান্ত নিচের বিবৃতিগুলি লক্ষ্য করুন:\n1. স্বরের ঠিক পরে 'ব' এলে অনেক সময় তা 'ও'-এর কাছাকাছি ধ্বনির মতো উচ্চারিত হয়, যেমন 'স্বাধীন' বা 'স্বপ্ন'।\n2. যুক্তবর্ণ গঠনের সময় প্রথম ব্যঞ্জনবর্ণটি প্রায়ই হসন্ত রূপে বা সংক্ষিপ্ত আকারে মিশে যায়।\nসঠিক উত্তর নির্বাচন করুন:",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 ও 2 উভয়ই (Both 1 and 2)",
+     "D": "1 বা 2 কোনোটিই নয় (Neither 1 nor 2)"
+    },
+    "answer": "B",
+    "explanation": "বিবৃতি 1 ভুল: 'স্বাধীন', 'স্বপ্ন' শব্দে 'ব' স্বরের পরে নয়, ব্যঞ্জন 'স'-এর সঙ্গে ব-ফলা হিসেবে যুক্ত, আর শব্দের শুরুতে ব-ফলা সাধারণত উচ্চারিত হয় না ('স্বাধীন' উচ্চারণ 'শাধীন')। বিবৃতি 2 সঠিক: যুক্তবর্ণে প্রথম ব্যঞ্জন প্রায়ই হসন্ত বা সংক্ষিপ্ত রূপে মিশে যায়।"
+   },
+   "english": {
+    "question": "Observe the following statements regarding pronunciation rules and conjunct consonants:\n1. When 'Ba' appears right after a vowel, it is often pronounced close to an 'O' sound, such as in 'Sadhin' or 'Swapna'.\n2. During the formation of conjunct consonants, the first consonant often blends in a clipped form.\nSelect the correct answer:",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "Neither 1 nor 2"
+    },
+    "answer": "B",
+    "explanation": "Statement 1 is wrong: in 'swadhin' and 'swapna' the 'ba' is not after a vowel; it is a ba-phala joined to the consonant 'sa', and a ba-phala at the start of a word is usually silent. Statement 2 is correct: in a conjunct, the first consonant usually joins in a halant or shortened form."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "062c1d8f-8b2a-48b5-93d1-2e57351b2a0d",
+  "pos": 3,
+  "k": "B2624",
+  "fields": {
+   "bengali": {
+    "question": "নিচের কোন শব্দে মূর্ধন্য 'ণ' ণত্ব বিধানের সাধারণ নিয়ম ছাড়াই বসেছে, অর্থাৎ 'নিপাতনে সিদ্ধ'?",
+    "options": {
+     "A": "বাণিজ্য",
+     "B": "হরিণ",
+     "C": "প্রাণ",
+     "D": "ভূষণ"
+    },
+    "answer": "A",
+    "explanation": "'বাণিজ্য' শব্দে ণ-এর আগে ঋ, র বা ষ নেই, তবু ণ বসে, তাই এটি নিপাতনে সিদ্ধ। 'হরিণ' ও 'প্রাণ' শব্দে র-এর পরে এবং 'ভূষণ' শব্দে ষ-এর পরে সাধারণ নিয়মেই ণ হয়েছে।"
+   },
+   "english": {
+    "question": "In which word is the cerebral 'ṇa' used without the general Natva rule, that is, 'nipatane siddha'?",
+    "options": {
+     "A": "banijya",
+     "B": "harin",
+     "C": "pran",
+     "D": "bhushan"
+    },
+    "answer": "A",
+    "explanation": "In 'banijya' there is no ঋ, র or ষ before the ণ, yet ণ is used, so it is nipatane siddha. In 'harin' and 'pran' ণ follows র, and in 'bhushan' it follows ষ, so they follow the general rule."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "062c1d8f-8b2a-48b5-93d1-2e57351b2a0d",
+  "pos": 7,
+  "k": "B2628",
+  "fields": {
+   "bengali": {
+    "question": "নিচের কোন শব্দে ই-কারের পরে প্রত্যয় বা উপসর্গ-সংলগ্ন 'স' পরিবর্তিত হয়ে 'ষ' হয়েছে (ষত্ব বিধান)?",
+    "options": {
+     "A": "অভিষেক",
+     "B": "বসন্ত",
+     "C": "সমস্ত",
+     "D": "আসন"
+    },
+    "answer": "A",
+    "explanation": "'অভিষেক' = অভি + সেক: 'অভি' উপসর্গের ই-কারের পরে স পরিবর্তিত হয়ে ষ হয়েছে। বাকি তিনটি শব্দে দন্ত্য স অপরিবর্তিত আছে।"
+   },
+   "english": {
+    "question": "In which word has the 'sa' after an i-kar changed into 'ṣa' (Shatva rule)?",
+    "options": {
+     "A": "abhishek",
+     "B": "basanta",
+     "C": "samasta",
+     "D": "asan"
+    },
+    "answer": "A",
+    "explanation": "'Abhishek' = abhi + sek: after the i-kar of the prefix 'abhi', স changes to ষ. In the other three words the dental স stays unchanged."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d64edbb7-ab38-4129-b72f-d37662e21e66",
+  "pos": 5,
+  "k": "B2746",
+  "fields": {
+   "correctIndex": 0,
+   "explanation_en": "Sir Henry Lawrence, the Chief Commissioner of Awadh, was mortally wounded by a shell in the Lucknow Residency on 2 July 1857 and died two days later."
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "d64edbb7-ab38-4129-b72f-d37662e21e66",
+  "pos": 8,
+  "k": "B2749",
+  "fields": {
+   "correctIndex": 0,
+   "explanation_en": "The Peel Commission (1858–59) recommended reorganising the army after 1857 and raising the ratio of European to Indian soldiers (about 1:2 in the Bengal Army and 1:3 in the Madras and Bombay Armies)."
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "62b131c2-be07-4ead-a43b-cc5f7f120336",
+  "pos": 9,
+  "k": "B2830",
+  "fields": {
+   "correctIndex": 1,
+   "explanation_en": "In the Chittagong Armoury Raid (18 April 1930) the revolutionaries captured the armouries but could not find the ammunition, which was kept in a separate magazine."
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "2add3902-a683-4195-a6f0-3a0f06e78ba6",
+  "pos": 4,
+  "k": "B3385",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্য বা শব্দগুচ্ছগুলোর মধ্যে কোনগুলো ব্যঞ্জনসন্ধির সমীভবন বা প্রাকৃতিকভাবে দ্বিত্ব হওয়ার সঠিক উদাহরণ নির্দেশ করে?",
+    "options": {
+     "A": "উৎ + ছেদ = উচ্ছেদ",
+     "B": "বাক্‌ + দান = বাদান",
+     "C": "সম্‌ + সার = সংসার (Sam + sar = Sangsar)",
+     "D": "সম্‌ + বাদ = সংবাদ"
+    },
+    "answer": "A",
+    "explanation": "'উৎ + ছেদ = উচ্ছেদ' শব্দে ৎ পরের ধ্বনির প্রভাবে চ্ হয়েছে — এটি ব্যঞ্জনের সমীভবন। 'বাক্‌ + দান' থেকে হয় 'বাগ্‌দান' (ঘোষীভবন), 'বাদান' ভুল। 'সংসার' ও 'সংবাদ'-এ ম্‌ পরিবর্তিত হয়ে ং হয়েছে, এটি সমীভবন নয়।"
+   },
+   "english": {
+    "question": "Which of the following represents a correct example of Samibhavan in consonant sandhi resulting in gemination?",
+    "options": {
+     "A": "Ut + chhed = Uchchhed",
+     "B": "Vak + dan = Badan",
+     "C": "Sam + sar = Sangsar",
+     "D": "Sam + bad = Sangbad"
+    },
+    "answer": "A",
+    "explanation": "In 'ut + chhed = uchchhed', ৎ changes to চ্ under the next sound: consonant assimilation. 'Bak + dan' gives 'bagdan' (voicing), so 'badan' is wrong. In 'sangsar' and 'sangbad', ম্ becomes ং, which is not assimilation."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "2add3902-a683-4195-a6f0-3a0f06e78ba6",
+  "pos": 19,
+  "k": "B3400",
+  "fields": {
+   "bengali": {
+    "question": "নিচের বাক্য বা শব্দগুচ্ছের বিশ্লেষণ থেকে কোন ক্ষেত্রে সমীভবন প্রক্রিয়াটি সঠিকভাবে ঘটে না?",
+    "options": {
+     "A": "উৎ + চারণ = উচ্চারণ (Ut + charan = Uchcharan)",
+     "B": "বিপদ্‌ + জাল = বিপজ্জাল (Bipad + jal = Bipajjal)",
+     "C": "সৎ + জন্ম = সজ্জন্ম (Sat + janma = Sajjanma)",
+     "D": "দিক্‌ + অন্ত = দিগন্ত (Dik + anta = Diganta)"
+    },
+    "answer": "D",
+    "explanation": "উচ্চারণ (ৎ → চ্), বিপজ্জাল (দ্‌ → জ্‌) ও সজ্জন্ম (ৎ → জ্‌)-এ পরের ব্যঞ্জনের প্রভাবে আগের ব্যঞ্জন একই রকম হয়েছে, তাই এগুলি সমীভবন। 'দিক্‌ + অন্ত = দিগন্ত'-এ স্বরের আগে ক্‌ হয়েছে গ্‌ — এটি ঘোষীভবন, সমীভবন নয়।"
+   },
+   "english": {
+    "question": "From the analysis of the following options, in which case is the process of Samibhavan NOT correctly demonstrated?",
+    "options": {
+     "A": "Ut + charan = Uchcharan",
+     "B": "Bipad + jal = Bipajjal",
+     "C": "Sat + janma = Sajjanma",
+     "D": "Dik + anta = Diganta"
+    },
+    "answer": "D",
+    "explanation": "In uchcharan (ৎ → চ্), bipajjal (দ্ → জ্) and sajjanma (ৎ → জ্), the first consonant becomes like the next one, so these are assimilation. In 'dik + anta = diganta', ক্ becomes গ্ before a vowel: that is voicing, not assimilation."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "67b7ee49-9f2e-4739-b60b-fcc430b5862f",
+  "pos": 12,
+  "k": "B3433",
+  "fields": {
+   "bengali": {
+    "question": "সংস্কৃত ব্যাকরণ থেকে বাংলা ব্যাকরণে আগত শব্দবিভক্তির সংখ্যা কত এবং তাদের পরিধি কতদূর পর্যন্ত বিস্তৃত?\n1. বাংলায় মোট শব্দবিভক্তির সংখ্যা সাতটি, যা প্রথমা থেকে সপ্তমী পর্যন্ত বিন্যস্ত।\n2. ষষ্ঠী বিভক্তিযুক্ত পদ ক্রিয়ার সঙ্গে সরাসরি যুক্ত নয়, তাই তা কারক নয়, সম্বন্ধ পদ গঠন করে।",
+    "options": {
+     "A": "কেবল 1 (1 only)",
+     "B": "কেবল 2 (2 only)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "কোনোটিই নয় (None of these)"
+    },
+    "answer": "C",
+    "explanation": "বিবৃতি 1 সঠিক: বাংলায় শব্দবিভক্তি সাতটি — প্রথমা থেকে সপ্তমী। বিবৃতি 2 সঠিক: ষষ্ঠী বিভক্তিযুক্ত পদের ক্রিয়ার সঙ্গে সরাসরি সম্পর্ক নেই, তাই তা কারক নয়, সম্বন্ধ পদ (যেমন 'রামের বই')।"
+   },
+   "english": {
+    "question": "Consider the following statements regarding the number and scope of word inflections imported into grammar from classical traditions:\n1. There are exactly seven word inflections ranging from the first to the seventh category.\n2. A word with the sixth (genitive) inflection is not directly related to the verb, so it forms a possessive (sambandha pad), not a karak.",
+    "options": {
+     "A": "1 only",
+     "B": "2 only",
+     "C": "Both 1 and 2",
+     "D": "Neither 1 nor 2"
+    },
+    "answer": "C",
+    "explanation": "Statement 1 is correct: Bengali has seven word inflections, from prathama to saptami. Statement 2 is correct: a word with the sixth inflection has no direct link with the verb, so it is a possessive (sambandha pad), not a karak (e.g. 'Ramer boi')."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "709aa971-01be-4832-bc7e-4f00ef4cef16",
+  "pos": 4,
+  "k": "B3445",
+  "fields": {
+   "bengali": {
+    "question": "বিশেষণ পদের শ্রেণিবিভাগ ও ব্যাকরণগত কার্যকারিতা সম্পর্কিত নিচের বিবৃতিগুলি বিশ্লেষণ করুন:\n1. বিশেষণ পদ সর্বদা বিশেষ্য পদের গুণ, সংখ্যা বা পরিমাণ নির্দেশ করলেও সর্বনাম পদের ক্ষেত্রে কোনোরূপ বৈশিষ্ট্য প্রকাশ করতে পারে না।\n2. 'সর্বনামীয় বিশেষণ' হলো সেই পদ যা সর্বনাম থেকে উৎপন্ন হয়ে বিশেষ্যের পূর্বে বসে তার বিশেষণ হিসেবে কাজ করে।\nউপরের বিবৃতিগুলির মধ্যে কোনটি/কোনগুলি সঠিক?",
+    "options": {
+     "A": "কেবল 2 (2 only)",
+     "B": "1 বা 2 কোনোটিই নয় (Neither 1 nor 2)",
+     "C": "1 এবং 2 উভয়ই (Both 1 and 2)",
+     "D": "কেবল 1 (1 only)"
+    },
+    "answer": "A",
+    "explanation": "বিবৃতি 1 ভুল: বিশেষণ পদ বিশেষ্যের মতো সর্বনামকেও বিশেষিত করে (যেমন 'সে খুব ভালো')। বিবৃতি 2 সঠিক: সর্বনাম থেকে তৈরি বিশেষণ বিশেষ্যের আগে বসে তাকে বিশেষিত করে (যেমন 'এই বই', 'কোন লোক') — একে সর্বনামীয় বিশেষণ বলে।"
+   },
+   "english": {
+    "question": "Analyze the following statements on adjective classifications:\n1. Adjectives exclusively qualify nouns and can never modify pronoun antecedents.\n2. Pronominal adjectives (sarbonamiyo visheshon) are derived from pronouns and act as modifiers placed before nouns.\nWhich of the above statements is/are correct?",
+    "options": {
+     "A": "2 only",
+     "B": "Neither 1 nor 2",
+     "C": "Both 1 and 2",
+     "D": "1 only"
+    },
+    "answer": "A",
+    "explanation": "Statement 1 is wrong: an adjective qualifies pronouns as well as nouns (e.g. 'se khub bhalo'). Statement 2 is correct: an adjective made from a pronoun stands before a noun and qualifies it (e.g. 'ei boi', 'kon lok'); it is called a pronominal adjective."
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "4a7d236b-8ab3-4714-a900-00d7312a7f33",
+  "pos": 4,
+  "k": "B3564",
+  "fields": {
+   "bengali": {
+    "question": "আশ্রিত খণ্ডবাক্যের ভূমিকা বা প্রকারভেদ সম্পর্কে নিচের কোন জোড়টি সঠিক নয়?",
+    "options": {
+     "A": "বিশেষ্যস্থানীয় আশ্রিত খণ্ডবাক্য — 'সে যে আসবে তা জানতাম'",
+     "B": "ক্রিয়াবিশেষণস্থানীয় আশ্রিত খণ্ডবাক্য — 'যখন বৃষ্টি থামল, তখন আমরা বের হলাম'",
+     "C": "বিশেষণস্থানীয় আশ্রিত খণ্ডবাক্য — 'যে ছেলেটি লম্বা, সে ভালো খেলে'",
+     "D": "উদ্দেশ্যস্থানীয় আশ্রিত খণ্ডবাক্য — 'যদি তুমি আসো, তবে আমি যাব'"
+    },
+    "answer": "D",
+    "explanation": "বাংলা ব্যাকরণে আশ্রিত খণ্ডবাক্য প্রধানত তিন প্রকার: বিশেষ্যস্থানীয়, বিশেষণস্থানীয় এবং ক্রিয়াবিশেষণস্থানীয়। কোনো 'উদ্দেশ্যস্থানীয়' আশ্রিত খণ্ডবাক্যের আলাদা বিভাগ ব্যাকরণে স্বীকৃত নয়; বরং শর্তসূচক খণ্ডবাক্যগুলি ক্রিয়াবিশেষণস্থানীয় খণ্ডবাক্যের অন্তর্ভুক্ত।"
+   }
+  }
+ },
+ {
+  "op": "edit",
+  "set_id": "4a7d236b-8ab3-4714-a900-00d7312a7f33",
+  "pos": 7,
+  "k": "B3567",
+  "fields": {
+   "bengali": {
+    "question": "'তুমি কি আজ বিদ্যালয়ে যাবে?' — অর্থ অনুসারে এটি কোন ধরনের বাক্য?",
+    "options": {
+     "A": "প্রশ্নবোধক বাক্য",
+     "B": "বিবৃতিমূলক বাক্য",
+     "C": "অনুজ্ঞাসূচক বাক্য",
+     "D": "আবেগসূচক বাক্য"
+    },
+    "answer": "A",
+    "explanation": "বাক্যটিতে কিছু জানতে চাওয়া হয়েছে এবং শেষে প্রশ্নচিহ্ন আছে, তাই অর্থ অনুসারে এটি প্রশ্নবোধক বাক্য।"
+   },
+   "english": {
+    "question": "'Tumi ki aaj bidyalaye jabe?' (Will you go to school today?) — by meaning, what kind of sentence is this?",
+    "options": {
+     "A": "Interrogative sentence",
+     "B": "Declarative sentence",
+     "C": "Imperative sentence",
+     "D": "Exclamatory sentence"
+    },
+    "answer": "A",
+    "explanation": "The sentence asks something and ends with a question mark, so by meaning it is an interrogative sentence."
+   }
+  }
+ },
+ {
+  "op": "rename",
+  "id": "57e1a356-bf76-4ed7-8652-02a0baa88c1b",
+  "title": "কম্পিউটার: সংগঠন ও মেমরি — ২য় পর্ব (Organization of Computer Part 2) - Mock Test — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "3dacf694-18f6-448a-bfd3-04b622569151",
+  "title": "রাষ্ট্রবিজ্ঞান: জরুরি অবস্থা ও সংবিধান সংশোধন (Emergency & Amendments) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "7456d8f0-b85c-4727-8ad3-9a0739b1a94b",
+  "title": "ইতিহাস: মুঘল সাম্রাজ্য — ১ম পর্ব (Mughal Empire Part 1) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "741ce769-d9f0-4e76-a95f-75890a8a3c7d",
+  "title": "West Bengal Panchayati Raj System — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "4f7847ec-c1d8-4809-8176-1ab5dc019a8b",
+  "title": "ভূগোল: ভারতের জলবায়ু ও মৌসুমি বায়ু (Monsoon & Climate of India) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "e303bab5-e8f0-4b90-b0bc-4e6c3e2c31da",
+  "title": "রাষ্ট্রবিজ্ঞান: ভারতের সংবিধানের মূল বৈশিষ্ট্য (Salient Features of Constitution) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "65892a75-c866-4909-82a5-6a6f05e886bf",
+  "title": "রাষ্ট্রবিজ্ঞান: সুপ্রিম কোর্ট ও হাই কোর্ট (Supreme Court & High Court) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "9defe729-1097-450d-a7d0-1e132cad7d55",
+  "title": "ভূগোল: তৃণভূমি ও স্বাভাবিক উদ্ভিদ (Forests & Grasslands) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "dde267a8-3656-45d0-bdf7-637e54588f5f",
+  "title": "রাষ্ট্রবিজ্ঞান: সংবিধানের প্রস্তাবনা (Preamble of Constitution) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "7a9008ce-862a-4ebf-b8ba-efaa7636fa43",
+  "title": "Gramin Paribesh — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "825c5246-2619-4d59-8d1b-cd15fad94286",
+  "title": "ইতিহাস: মুঘল সাম্রাজ্য — ২য় পর্ব (Mughal Empire Part 2) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "097a4e43-e985-428d-a1b2-bc16eed1151a",
+  "title": "কম্পিউটার: মেমরি ও স্টোরেজ সিস্টেম (Memory & Storage Systems) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "d8d08f4e-f2d0-4636-9e2d-cadff536a3a6",
+  "title": "ভূগোল: মৃত্তিকা ও ভারতের কৃষি (Soil & Agriculture of India) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "4859d29e-3d84-4ff2-87ee-0fe96a1445af",
+  "title": "রাষ্ট্রবিজ্ঞান: মৌলিক অধিকার (Fundamental Rights) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "e5ae1bb2-5466-4126-aacf-7d2e0842e662",
+  "title": "গ্রামীণ_ভারত_ও_পশ্চিমবঙ্গের_ভূগোল — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "c530e953-219f-4a23-846b-ec39ceafdb42",
+  "title": "ইতিহাস: মারাঠা সাম্রাজ্য ও ছত্রপতী শিবাজী (Maratha Empire & Shivaji) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "f5345eb6-4a71-47e7-a693-fdb84a354813",
+  "title": "রাষ্ট্রবিজ্ঞান: স্থানীয় স্বায়ত্তশাসন ও পঞ্চায়েতি রাজ (Local Government & Panchayati Raj) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "bc09221b-39b1-423a-a727-696ec4720424",
+  "title": "ভূগোল: সৌরজগৎ ও মহাবিশ্ব (Solar System) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "48ef82cc-e42a-4f29-8a85-79914241d1d1",
+  "title": "ইতিহাস: সিন্ধু সভ্যতা ও হরপ্পা সংস্কৃতি (Indus Valley Civilization) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "ef954dda-e8cb-4bee-b129-5e430c304ff3",
+  "title": "bangla sahityer itihas — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "0b1c0758-ecc3-4599-a320-95f64b90a1ad",
+  "title": "ইতিহাস: ভক্তিবাদ ও সুফি আন্দোলন (Bhakti & Sufi Movement) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "d5961d15-de4b-4cbf-8774-cb458c4c7bc0",
+  "title": "রাষ্ট্রবিজ্ঞান: সাংবিধানিক সংস্থা (Constitutional Bodies) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "3427a22d-3316-4630-820a-4881bee8c028",
+  "title": "ভূগোল: অক্ষাংশ ও দ্রাঘিমাংশ (Latitude & Longitude) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "70a29b2b-84d6-4938-a6d8-1e258a927aad",
+  "title": "ইতিহাস: বৈদিক সভ্যতা ও সাহিত্য (Vedic Age) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "3f113cd4-f85c-4636-a548-8e756db01e3e",
+  "title": "রাষ্ট্রবিজ্ঞান: রাষ্ট্র পরিচালনার নির্দেশমূলক নীতি ও কর্তব্য (DPSP & Fundamental Duties) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "8d7910ea-644a-46f1-99be-b8a58184a182",
+  "title": "ভূগোল: ভারতের খনিজ সম্পদ (Mineral Resources of India) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "578bb16d-63f8-4881-9b4d-3697218c8417",
+  "title": "পদার্থবিদ্যা: মহাকর্ষ ও অভিকর্ষ (Gravitation) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "ea5ebedf-7175-4193-9fff-75d80979579e",
+  "title": "রাষ্ট্রবিজ্ঞান: ভারতীয় সাংবিধানিক আইনসমূহ (Important Constitutional Acts) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "5f942f3d-c191-44a5-b9be-7eeeb321e743",
+  "title": "বাংলা ব্যাকরণ: ধ্বনি ও বর্ণ (Dhoni o Borno) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "3dad81ef-0998-4df5-bf50-5379872c48bf",
+  "title": "ইতিহাস: ইউরোপীয়দের আগমন ও ব্রিটিশ শক্তি (Advent of Europeans) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "53a2ced9-3617-4e59-b6bf-735d40487d27",
+  "title": "ভূগোল: পৃথিবীর মানচিত্র ও মহাদেশসমূহ (World Map & Continents) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "e137783e-652e-4986-b0e5-d280d29408d5",
+  "title": "রাষ্ট্রবিজ্ঞান: রাষ্ট্রপতি ও উপ-রাষ্ট্রপতি (President & Vice President) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "a9861bdb-2afa-46f0-a838-1ee4ae6ceb61",
+  "title": "ইতিহাস: ধর্মীয় ও সামাজিক সংস্কার আন্দোলন (Social & Religious Reform Movements) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "062c1d8f-8b2a-48b5-93d1-2e57351b2a0d",
+  "title": "বাংলা ব্যাকরণ: ণত্ব ও ষত্ব বিধান (Notto o Shotto Bidhan) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "f3d1eab6-3325-4b6b-995b-90b82181b123",
+  "title": "কম্পিউটার: সফটওয়্যার ও অপারেটিং সিস্টেম (Computer Software) - Mock Test — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "6fa43b57-a53c-4b5e-925b-f4cac4e89202",
+  "title": "পদার্থবিদ্যা: শব্দ ও তরঙ্গ (Sound & Waves) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "8e86fbc7-8012-4a72-b99c-3c2573b843e1",
+  "title": "জীববিদ্যা: উদ্ভিদ কলা (Plant Tissue) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "03db3006-467d-4e82-9b2f-1227ae8a73b0",
+  "title": "ইতিহাস: বৌদ্ধ ও জৈন ধর্ম (Buddhism & Jainism) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "7d9eec35-a68b-4bdb-9dc8-ec400ee9db79",
+  "title": "Earth's Interior and Plate Techtonic — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "d64edbb7-ab38-4129-b72f-d37662e21e66",
+  "title": "ইতিহাস: ১৮৫৭ এর সিপাহী বিদ্রোহ (Revolt of 1857) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "f4280c88-dd84-4766-8c80-68fd17899233",
+  "title": "ইতিহাস: ভারতীয় জাতীয় কংগ্রেস (Indian National Congress) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "35180a0e-b355-4a5e-ae86-ede826add089",
+  "title": "ইতিহাস: বঙ্গভঙ্গ ও স্বদেশী আন্দোলন (Partition of Bengal & Swadeshi Movement) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "2c2b40ed-022c-4919-9d0e-0fac138d3a03",
+  "title": "ইতিহাস: গান্ধী যুগ — রাওলাট, খিলাফত ও অসহযোগ আন্দোলন (Gandhian Era) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "62b131c2-be07-4ead-a43b-cc5f7f120336",
+  "title": "ইতিহাস: সাইমন কমিশন, সমাজতন্ত্র ও আইন অমান্য আন্দোলন (Simon Commission & CDM) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "24d23b11-0fd2-49f9-9b09-a3c300eaeca5",
+  "title": "ইতিহাস: ভারত ছাড়ো আন্দোলন ও আজাদ হিন্দ ফৌজ (Quit India Movement & INA) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "abe83e8e-7618-47ea-9893-e68db46520de",
+  "title": "ইতিহাস: মহাজনপদ ও মগধের উত্থান (Mahajanapadas & Rise of Magadha) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "27f40b67-b33f-48da-b467-05a6b38b553a",
+  "title": "ইতিহাস: মৌর্য সাম্রাজ্য ও অশোকের অনুশাসন (Mauryan Empire & Ashoka's Edicts) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "704ad027-f48c-4e2c-b467-41a9e77f0d98",
+  "title": "ইতিহাস: মৌর্যোত্তর যুগ — শুঙ্গ, কুষাণ ও সাতবাহন (Post-Mauryan Era) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "2cb824bc-e61d-4e0e-9e7e-eeaf84f58094",
+  "title": "ভূগোল: শিলা, মহাদেশ ও মহাসাগর (Rocks, Continents and Oceans) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "68900c9f-29cf-4741-8278-7cbfc5393d73",
+  "title": "ভূগোল: ভূ-প্রকৃতিবিদ্যা ও ভূমিরূপ গঠনকারী প্রক্রিয়া (Geomorphology & Landforms) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "f95f6cd0-e3ef-40f5-ab05-d91a35733d41",
+  "title": "রাষ্ট্রবিজ্ঞান: প্রধানমন্ত্রী ও কেন্দ্রীয় মন্ত্রিপরিষদ (Prime Minister & Council of Ministers) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "29f35c08-ff78-4a96-bf7f-1e44e1843569",
+  "title": "জীববিদ্যা: প্রাণীকলা (Animal Tissue) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "8396661f-ec8f-4e79-b843-9ea4b91b402f",
+  "title": "জীববিদ্যা: উদ্ভিদ রাজ্য ও শ্রেণীবিভাগ (Plant Kingdom & Classification) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "37849459-2e02-4112-b369-7aa2e4cba65c",
+  "title": "জীববিদ্যা: প্রাণী রাজ্য ও শ্রেণীবিভাগ (Animal Kingdom & Classification) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "26552409-34e9-4556-9b1b-7fb2f5873087",
+  "title": "জীববিদ্যা: হরমোন ও অন্তঃক্ষরা গ্রন্থিতন্ত্র (Hormones & Endocrine System) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "7cde167e-4c50-4ec9-b903-f663465a9a41",
+  "title": "জীববিদ্যা: স্নায়ুতন্ত্র ও সংবেদন অঙ্গ (Nervous System & Sense Organs) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "f053a8e1-3d71-486d-99e9-39ef620da8fb",
+  "title": "অর্থনীতি: অর্থনীতির মূল ভিত্তি ও ক্ষেত্রসমূহ (Basics of Economics & Sectors) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "353da74c-d7fa-4038-8d4d-ad48405de9bd",
+  "title": "অর্থনীতি: ব্যষ্টিক অর্থনীতি — চাহিদা, যোগান ও বাজার কাঠামো (Microeconomics) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "1aaee099-ed7f-4db5-aff0-b5e07d2bb5f3",
+  "title": "অর্থনীতি: জাতীয় আয় ও সামগ্রিক অর্থনৈতিক সূচকসমূহ (National Income — GDP, GNP, NNP) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "ee430ab1-d054-410d-bf03-294b05cf1266",
+  "title": "অর্থনীতি: মুদ্রার যোগান ও তারল্য (Money Supply — M1, M2, M3, M4) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "ebd1dba5-659d-4074-82b9-3eaf422095b6",
+  "title": "অর্থনীতি: লেনদেন ভারসাম্য ও দারিদ্র্য (Balance of Payments & Poverty) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "5e2880fb-d972-4f8e-8076-33eaa7a810fb",
+  "title": "অর্থনীতি: পঞ্চবার্ষিকী পরিকল্পনা ও নীতি আয়োগ (Five Year Plans & NITI Aayog) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "150b4414-0a8d-4fb6-bbc0-5012eae05752",
+  "title": "রসায়ন: অ্যাসিড, ক্ষার ও লবণ (Acids, Bases & Salts) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "7d553b95-9b97-43aa-9e11-52b651501d22",
+  "title": "রসায়ন: কার্বন ও তার যৌগ (Carbon and Its Compounds) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "b3f22d33-5454-400e-b5fa-50bb7ae443b3",
+  "title": "রসায়ন: গ্যাসের আচরণ ও গ্যাস সূত্র (Gas Laws & Ideal Gas Equation) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "de8a24c7-b86a-4173-851d-165ca4b92a1e",
+  "title": "পদার্থবিদ্যা: গতি ও স্থিতি (Motion & Kinematics) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "b9e44256-7049-4e39-97c9-af8109075c7b",
+  "title": "পদার্থবিদ্যা: বল ও নিউটনের গতিসূত্র (Force & Newton's Laws of Motion) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "da29b878-9c4b-4fe3-a492-de8edefc6175",
+  "title": "পদার্থবিদ্যা: আলোর প্রতিফলন ও প্রতিসরণ (Reflection & Refraction of Light) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "b4e3fa2d-b35d-4ec1-b284-76e1d43c4187",
+  "title": "পদার্থবিদ্যা: মানব চক্ষু ও বর্ণময় জগৎ (Human Eye & Colorful World) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "d77ffeb7-2f43-45c4-b15a-2697d05f6cc5",
+  "title": "পদার্থবিদ্যা: তড়িৎ প্রবাহ ও বর্তনী (Electric Current & Circuits) - Mock Test — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "2aa61509-2175-4c7a-b012-d90a5e6710ee",
+  "title": "পদার্থবিদ্যা: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া (Magnetic Effect of Electric Current) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "2add3902-a683-4195-a6f0-3a0f06e78ba6",
+  "title": "বাংলা ব্যাকরণ: সন্ধি (Sondhi) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "67b7ee49-9f2e-4739-b60b-fcc430b5862f",
+  "title": "বাংলা ব্যাকরণ: বিভক্তি ও অনুসর্গ (Bibhokti o Anusorgo) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "709aa971-01be-4832-bc7e-4f00ef4cef16",
+  "title": "বাংলা ব্যাকরণ: পদ প্রকরণ — ভূমিকা (Pod Prokoron Bhumika) — Verified (19 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "b79ca755-4704-4411-801d-8f29af0dd011",
+  "title": "বাংলা ব্যাকরণ: প্রকৃতি ও প্রত্যয় (Prokriti o Prottoy) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "bf521c57-5e2e-42ab-881c-b1559b860ebe",
+  "title": "বাংলা ব্যাকরণ: ধাতু ও ক্রিয়ার রূপ (Dhatu o Kriyar Rup) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "32da1f28-39a9-401e-a490-e53df39c931d",
+  "title": "বাংলা ব্যাকরণ: পদ প্রকরণ — বিস্তারিত (Pod Prokoron Bistarito) — Verified (20 Qs)"
+ },
+ {
+  "op": "rename",
+  "id": "4a7d236b-8ab3-4714-a900-00d7312a7f33",
+  "title": "বাংলা ব্যাকরণ: বাক্য ও বাক্যের শ্রেণীবিভাগ (Bakko o Shrenibibhag) — Verified (20 Qs)"
+ }
+]
